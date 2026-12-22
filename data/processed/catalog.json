@@ -1,0 +1,5868 @@
+[
+ {
+  "id": "PF-MKU-001",
+  "option": "AW26ETIRLKU00001BRICKRED",
+  "style_code": "AW26ETIRLKU00001",
+  "aw26_category": "Kurtas",
+  "aw26_category_code": "LKU",
+  "brand": "Indus Route",
+  "category": "mens_kurta",
+  "gender": "male",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "S",
+    "ean": "8909429830965",
+    "measurements": {
+     "chest": 106.7,
+     "shoulder": 45.1,
+     "length": 105.4
+    },
+    "chart": {
+     "chest": 91.4,
+     "shoulder": 39.0
+    },
+    "index": 0
+   },
+   {
+    "label": "M",
+    "ean": "8909429830958",
+    "measurements": {
+     "chest": 111.8,
+     "shoulder": 46.4,
+     "length": 106.7
+    },
+    "chart": {
+     "chest": 96.5,
+     "shoulder": 40.3
+    },
+    "index": 1
+   },
+   {
+    "label": "L",
+    "ean": "8909429830941",
+    "measurements": {
+     "chest": 116.8,
+     "shoulder": 47.6,
+     "length": 108.0
+    },
+    "chart": {
+     "chest": 101.6,
+     "shoulder": 41.5
+    },
+    "index": 2
+   },
+   {
+    "label": "XL",
+    "ean": "8909429830972",
+    "measurements": {
+     "chest": 121.9,
+     "shoulder": 48.9,
+     "length": 109.2
+    },
+    "chart": {
+     "chest": 106.7,
+     "shoulder": 42.8
+    },
+    "index": 3
+   },
+   {
+    "label": "2XL",
+    "ean": "8909429830989",
+    "measurements": {
+     "chest": 127.0,
+     "shoulder": 50.2,
+     "length": 110.5
+    },
+    "chart": {
+     "chest": 111.8,
+     "shoulder": 44.1
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Brick Red",
+  "colour_hex": "#a0442e",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1242839-31631632.jpg?w=1000&h=1000",
+  "n_colours": 100,
+  "colour_options": [
+   "AW26ETIRLKU00001BRICKRED",
+   "AW26ETIRLKU00002DESERTSAGE",
+   "AW26ETIRLKU00003SAGEGREEN",
+   "AW26ETIRLKU00004BISTROGREEN",
+   "AW26ETIRLKU00005DEEPPURPLE",
+   "AW26ETIRLKU00006DEEPPURPLE",
+   "AW26ETIRLKU00007CHALKPINK",
+   "AW26ETIRLKU00008MIDNIGHTNAVY",
+   "AW26ETIRLKU00009MIDNIGHTNAVY",
+   "AW26ETIRLKU00010BEIGE",
+   "AW26ETIRLKU00012BLACKINK",
+   "AW26ETIRLKU00013BEIGE",
+   "AW26ETIRLKU00014HONEYMUSTARD",
+   "AW26ETIRLKU00016OFFWHITE",
+   "AW26ETIRLKU00017BRICKRED",
+   "AW26ETIRLKU00018MAROON",
+   "AW26ETIRLKU00019ETRUSCANRED",
+   "AW26ETIRLKU00020DEEPTEAL",
+   "AW26ETIRLKU00021BLUEMIRAGE",
+   "AW26ETIRLKU00022DESERTSAGE",
+   "AW26ETIRLKU00023HONEYMUSTARD",
+   "AW26ETIRLKU00025MIDNIGHTNAVY",
+   "AW26ETIRLKU00027BISTROGREEN",
+   "AW26ETIRLKU00030BLUEMIRAGE",
+   "AW26ETIRLKU00032RUSTICBROWN",
+   "AW26ETIRLKU00033COFFEE",
+   "AW26ETIRLKU00034HONEYMUSTARD",
+   "AW26ETIRLKU00035AMERICANBEAUTY",
+   "AW26ETIRLKU00037DEEPTEAL",
+   "AW26ETIRLKU00041HONEYMUSTARD",
+   "AW26ETIRLKU00042AGATEGREEN",
+   "AW26ETIRLKU00044SAGEGREEN",
+   "AW26ETIRLKU00045CLOUDPINK",
+   "AW26ETIRLKU00046AQUAGREEN",
+   "AW26ETIRLKU00047SNOWWHITE",
+   "AW26ETIRLKU00049HONEYMUSTARD",
+   "AW26ETIRLKU00051MUSTARDGOLD",
+   "AW26ETIRLKU00052HONEYMUSTARD",
+   "AW26ETIRLKU00053MIDNIGHTNAVY",
+   "AW26ETIRLKU00054AMBERGREEN",
+   "AW26ETIRLKU00054MIDNIGHTNAVY",
+   "AW26ETIRLKU00055BRICKRED",
+   "AW26ETIRLKU00055MIDNIGHTNAVY",
+   "AW26ETIRLKU00056BEIGE",
+   "AW26ETIRLKU00057EARTHRED",
+   "AW26ETIRLKU00061HONEYMUSTARD",
+   "AW26ETIRLKU00062BRICKRED",
+   "AW26ETIRLKU00063BLUEINDIGO",
+   "AW26ETIRLKU00064BLACKINK",
+   "AW26ETIRLKU00067BLACKINK",
+   "AW26ETIRLKU00067BLUEINDIGO",
+   "AW26ETIRLKU00067ETRUSCANRED",
+   "AW26ETIRLKU00067SAGEGREEN",
+   "AW26ETIRLKU00072OFFWHITE",
+   "AW26ETIRLKU00074MINERALRED",
+   "AW26ETIRLKU00075CHAMPAGNE",
+   "AW26ETIRLKU00076DARKOLIVE",
+   "AW26ETIRLKU00078DARKOLIVE",
+   "AW26ETIRLKU00079DARKFOREST",
+   "AW26ETIRLKU00083HONEYPEACH",
+   "AW26ETIRLKU00085CHAMPAGNE",
+   "AW26ETIRLKU00086MARSALA",
+   "AW26ETIRLKU00088AMERICANBEAUT",
+   "AW26ETIRLKU00088BLACKINK",
+   "AW26ETIRLKU00089DEEPTEAL",
+   "AW26ETIRLKU00089ULTIMATEGREY",
+   "AW26ETIRLKU00090SAGEGREEN",
+   "AW26ETIRLKU00091BLACKINK",
+   "AW26ETIRLKU00093AQUA",
+   "AW26ETIRLKU00094CORALCLOUD",
+   "AW26ETIRLKU00095CHAMPAGNE",
+   "AW26ETIRLKU00096MIDNIGHTNAVY",
+   "AW26ETIRLKU00098BLACKINK",
+   "AW26ETIRLKU00121AMBERYELLOW",
+   "AW26ETIRLKU00121AMPAROBLUE",
+   "AW26ETIRLKU00121BEIGE",
+   "AW26ETIRLKU00121DARKFOREST",
+   "AW26ETIRLKU00121DUSTYROSE",
+   "AW26ETIRLKU00121MAROON",
+   "AW26ETIRLKU00121SAGEGREEN",
+   "AW26ETIRLKU00122BLUEASHES",
+   "AW26ETIRLKU00122DEEPTEAL",
+   "AW26ETIRLKU00122SAGEGREEN",
+   "AW26ETIRLKU00123CORALCLOUD",
+   "AW26ETIRLKU00124MIDNIGHTNAVY",
+   "AW26ETIRLKU00127BLUEASHES",
+   "AW26ETIRLKU00129MIDNIGHTNAVY",
+   "AW26ETIRLKU00130BEIGE",
+   "AW26ETIRLKU00131OFFWHITE",
+   "AW26ETIRLKU00132BIKINGRED",
+   "AW26ETIRLKU00133MIDNIGHTNAVY",
+   "AW26ETIRLKU00134BLACKINK",
+   "AW26ETIRLKU00135OFFWHITE",
+   "AW26ETIRLKU00138DARKFOREST",
+   "AW26ETIRLKU00141CHAMPAGNE",
+   "AW26ETIRLKU00142AMERICANBEAUT",
+   "AW26ETIRLKU00144ALMONDPEACH",
+   "AW26ETIRLKU00145PLUMWINE",
+   "AW26ETIRLKU00145ROYALBLUE",
+   "AW26ETIRLKU00148CORALCLOUD"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 15.200000000000003,
+   "shoulder": 6.100000000000001
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "cotton_cambric",
+  "stretch": 0.0,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Kurta",
+  "name": "Indus Route Regular Fit Kurta",
+  "category_label": "Kurtas",
+  "tags": [
+   "ethnic",
+   "festive"
+  ],
+  "price": 1599,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.13,
+   "good": 0.733,
+   "too_large": 0.137
+  },
+  "app": true,
+  "eans": [
+   "8909429830965",
+   "8909429830958",
+   "8909429830941",
+   "8909429830972",
+   "8909429830989"
+  ],
+  "barcode": "8909429830941",
+  "fabric_composition": "100% cotton cambric",
+  "care": "Gentle wash, dry in shade",
+  "description": "Regular Fit Kurta by Indus Route from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 100% cotton cambric. Care: Gentle wash, dry in shade.",
+  "aw26_id": "AW26ETIRLKU00001BRICKRED"
+ },
+ {
+  "id": "PF-MKU-002",
+  "option": "AW26ETIRSKU00001BEIGE",
+  "style_code": "AW26ETIRSKU00001",
+  "aw26_category": "Kurtas",
+  "aw26_category_code": "SKU",
+  "brand": "Indus Route",
+  "category": "mens_kurta",
+  "gender": "male",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "S",
+    "ean": "8909429781663",
+    "measurements": {
+     "chest": 106.7,
+     "shoulder": 45.1,
+     "length": 74.9
+    },
+    "chart": {
+     "chest": 91.4,
+     "shoulder": 39.0
+    },
+    "index": 0
+   },
+   {
+    "label": "M",
+    "ean": "8909429781656",
+    "measurements": {
+     "chest": 111.8,
+     "shoulder": 46.4,
+     "length": 76.2
+    },
+    "chart": {
+     "chest": 96.5,
+     "shoulder": 40.3
+    },
+    "index": 1
+   },
+   {
+    "label": "L",
+    "ean": "8909429781649",
+    "measurements": {
+     "chest": 116.8,
+     "shoulder": 47.6,
+     "length": 77.5
+    },
+    "chart": {
+     "chest": 101.6,
+     "shoulder": 41.5
+    },
+    "index": 2
+   },
+   {
+    "label": "XL",
+    "ean": "8909429781670",
+    "measurements": {
+     "chest": 121.9,
+     "shoulder": 48.9,
+     "length": 78.7
+    },
+    "chart": {
+     "chest": 106.7,
+     "shoulder": 42.8
+    },
+    "index": 3
+   },
+   {
+    "label": "2XL",
+    "ean": "8909429781687",
+    "measurements": {
+     "chest": 127.0,
+     "shoulder": 50.2,
+     "length": 80.0
+    },
+    "chart": {
+     "chest": 111.8,
+     "shoulder": 44.1
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Beige",
+  "colour_hex": "#d8c8a8",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1242084-31606925.jpg?w=1000&h=1000",
+  "n_colours": 57,
+  "colour_options": [
+   "AW26ETIRSKU00001BEIGE",
+   "AW26ETIRSKU00001FORESTGREEN",
+   "AW26ETIRSKU00002MIDNIGHTNAVY",
+   "AW26ETIRSKU00005SNOWWHITE",
+   "AW26ETIRSKU00006HONEYMUSTARD",
+   "AW26ETIRSKU00009MAROON",
+   "AW26ETIRSKU00010BLUEMOON",
+   "AW26ETIRSKU00011SNOWWHITE",
+   "AW26ETIRSKU00014MAROON",
+   "AW26ETIRSKU00015RUST",
+   "AW26ETIRSKU00019BISTROGREEN",
+   "AW26ETIRSKU00019BLACKINK",
+   "AW26ETIRSKU00019BLUEINDIGO",
+   "AW26ETIRSKU00019CHINESEYELLOW",
+   "AW26ETIRSKU00019CLOUDPINK",
+   "AW26ETIRSKU00019MAROON",
+   "AW26ETIRSKU00020BLACKINK",
+   "AW26ETIRSKU00020BRICKRED",
+   "AW26ETIRSKU00020DEEPTEAL",
+   "AW26ETIRSKU00020OFFWHITE",
+   "AW26ETIRSKU00020PLUMWINE",
+   "AW26ETIRSKU00020POWDERBLUE",
+   "AW26ETIRSKU00021BLUEASHES",
+   "AW26ETIRSKU00021DARKFOREST",
+   "AW26ETIRSKU00021MAROON",
+   "AW26ETIRSKU00021MIDNIGHTNAVY",
+   "AW26ETIRSKU00021MUSTARDGOLD",
+   "AW26ETIRSKU00021SAGEGREEN",
+   "AW26ETIRSKU00022BLACKINK",
+   "AW26ETIRSKU00024MIDNIGHTNAVY",
+   "AW26ETIRSKU00025MAROON",
+   "AW26ETIRSKU00027BLACKINK",
+   "AW26ETIRSKU00029BRONZEBROWN",
+   "AW26ETIRSKU00030AQUA",
+   "AW26ETIRSKU00032HONEYMUSTARD",
+   "AW26ETIRSKU00033AQUA",
+   "AW26ETIRSKU00035CORALCLOUD",
+   "AW26ETIRSKU00036CORALCLOUD",
+   "AW26ETIRSKU00037BEIGE",
+   "AW26ETIRSKU00038MARSALA",
+   "AW26ETIRSKU00039BEIGE",
+   "AW26ETIRSKU00040BLUEASHES",
+   "AW26ETIRSKU00040RUST",
+   "AW26ETIRSKU00041BLACKINK",
+   "AW26ETIRSKU00043BEIGE",
+   "AW26ETIRSKU00044BLUEASHES",
+   "AW26ETIRSKU00045BIKINGRED",
+   "AW26ETIRSKU00047MAROONBANNER",
+   "AW26ETIRSKU00048AMERICANBEAUT",
+   "AW26ETIRSKU00048BLACKINK",
+   "AW26ETIRSKU00048BLUEASHES",
+   "AW26ETIRSKU00048SAGEGREEN",
+   "AW26ETIRSKU00049BRONZEBROWN",
+   "AW26ETIRSKU00051ALMONDPEACH",
+   "AW26ETIRSKU00051DEEPTEAL",
+   "AW26ETIRSKU00051GREENTINT",
+   "AW26ETIRSKU00051MIDNIGHTNAVY"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 15.200000000000003,
+   "shoulder": 6.100000000000001
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "cotton_cambric",
+  "stretch": 0.0,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Kurta",
+  "name": "Indus Route Regular Fit Kurta",
+  "category_label": "Kurtas",
+  "tags": [
+   "ethnic",
+   "festive",
+   "wedding"
+  ],
+  "price": 2499,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.147,
+   "good": 0.743,
+   "too_large": 0.11
+  },
+  "app": true,
+  "eans": [
+   "8909429781663",
+   "8909429781656",
+   "8909429781649",
+   "8909429781670",
+   "8909429781687"
+  ],
+  "barcode": "8909429781649",
+  "fabric_composition": "100% cotton cambric",
+  "care": "Gentle wash, dry in shade",
+  "description": "Regular Fit Kurta by Indus Route from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 100% cotton cambric. Care: Gentle wash, dry in shade.",
+  "aw26_id": "AW26ETIRSKU00001BEIGE"
+ },
+ {
+  "id": "PF-WKU-002",
+  "option": "AW26ETMDKUR00009BLACK",
+  "style_code": "AW26ETMDKUR00009",
+  "aw26_category": "Kurtas",
+  "aw26_category_code": "KUR",
+  "brand": "Marigold Lane",
+  "category": "womens_kurta",
+  "gender": "female",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "waist",
+   "hip",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429992434",
+    "measurements": {
+     "chest": 91.4,
+     "waist": 96.5,
+     "hip": 133.3,
+     "shoulder": 35.6,
+     "length": 105.4
+    },
+    "chart": {
+     "chest": 81.3,
+     "waist": 66.0,
+     "hip": 88.9,
+     "shoulder": 33.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429992410",
+    "measurements": {
+     "chest": 96.5,
+     "waist": 101.6,
+     "hip": 138.4,
+     "shoulder": 36.8,
+     "length": 106.7
+    },
+    "chart": {
+     "chest": 86.4,
+     "waist": 71.1,
+     "hip": 94.0,
+     "shoulder": 35.1
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429992403",
+    "measurements": {
+     "chest": 101.6,
+     "waist": 106.7,
+     "hip": 143.5,
+     "shoulder": 38.1,
+     "length": 108.0
+    },
+    "chart": {
+     "chest": 91.4,
+     "waist": 76.2,
+     "hip": 99.1,
+     "shoulder": 36.4
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429992397",
+    "measurements": {
+     "chest": 106.7,
+     "waist": 111.8,
+     "hip": 148.6,
+     "shoulder": 39.4,
+     "length": 109.2
+    },
+    "chart": {
+     "chest": 96.5,
+     "waist": 81.3,
+     "hip": 104.1,
+     "shoulder": 37.7
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429992427",
+    "measurements": {
+     "chest": 114.3,
+     "waist": 119.4,
+     "hip": 156.2,
+     "shoulder": 40.6,
+     "length": 110.8
+    },
+    "chart": {
+     "chest": 101.6,
+     "waist": 86.4,
+     "hip": 109.2,
+     "shoulder": 38.9
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909429992441",
+    "measurements": {
+     "chest": 121.9,
+     "waist": 127.0,
+     "hip": 163.8,
+     "shoulder": 41.9,
+     "length": 112.4
+    },
+    "chart": {
+     "chest": 106.7,
+     "waist": 91.4,
+     "hip": 114.3,
+     "shoulder": 40.2
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Black",
+  "colour_hex": "#1f1f1f",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1240848-31596413.jpg?w=1000&h=1000",
+  "n_colours": 1,
+  "colour_options": [
+   "AW26ETMDKUR00009BLACK"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 10.199999999999996,
+   "waist": 30.5,
+   "hip": 44.45,
+   "shoulder": 1.6999999999999993
+  },
+  "fit_type": "relaxed",
+  "fit_type_inferred": true,
+  "fabric": "rayon",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Relaxed Fit Kurta",
+  "name": "Marigold Lane Relaxed Fit Kurta",
+  "category_label": "Kurtas",
+  "tags": [
+   "ethnic",
+   "everyday"
+  ],
+  "price": 1199,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.18,
+   "good": 0.593,
+   "too_large": 0.227
+  },
+  "app": true,
+  "eans": [
+   "8909429992434",
+   "8909429992410",
+   "8909429992403",
+   "8909429992397",
+   "8909429992427",
+   "8909429992441"
+  ],
+  "barcode": "8909429992397",
+  "fabric_composition": "100% rayon",
+  "care": "Gentle hand wash, dry in shade",
+  "description": "Relaxed Fit Kurta by Marigold Lane from the Pantaloons AW-26 range. Generous, easy cut with extra room through the body for all-day comfort. Fabric (assumed - not in the AW-26 measurement file): 100% rayon. Care: Gentle hand wash, dry in shade.",
+  "aw26_id": "AW26ETMDKUR00009BLACK"
+ },
+ {
+  "id": "PF-WKU-004",
+  "option": "AW26ETMDKUR00040PINK",
+  "style_code": "AW26ETMDKUR00040",
+  "aw26_category": "Kurtas",
+  "aw26_category_code": "KUR",
+  "brand": "Marigold Lane",
+  "category": "womens_kurta",
+  "gender": "female",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "waist",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909629080122",
+    "measurements": {
+     "chest": 91.4,
+     "waist": 86.4,
+     "shoulder": 35.6,
+     "length": 110.5
+    },
+    "chart": {
+     "chest": 81.3,
+     "waist": 66.0,
+     "shoulder": 33.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909629013496",
+    "measurements": {
+     "chest": 96.5,
+     "waist": 91.4,
+     "shoulder": 36.8,
+     "length": 111.8
+    },
+    "chart": {
+     "chest": 86.4,
+     "waist": 71.1,
+     "shoulder": 35.1
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909629013489",
+    "measurements": {
+     "chest": 101.6,
+     "waist": 96.5,
+     "shoulder": 38.1,
+     "length": 113.0
+    },
+    "chart": {
+     "chest": 91.4,
+     "waist": 76.2,
+     "shoulder": 36.4
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909629013472",
+    "measurements": {
+     "chest": 106.7,
+     "waist": 101.6,
+     "shoulder": 39.4,
+     "length": 114.3
+    },
+    "chart": {
+     "chest": 96.5,
+     "waist": 81.3,
+     "shoulder": 37.7
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909629013502",
+    "measurements": {
+     "chest": 114.3,
+     "waist": 109.2,
+     "shoulder": 40.6,
+     "length": 115.6
+    },
+    "chart": {
+     "chest": 101.6,
+     "waist": 86.4,
+     "shoulder": 38.9
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909629013519",
+    "measurements": {
+     "chest": 121.9,
+     "waist": 116.8,
+     "shoulder": 41.9,
+     "length": 116.8
+    },
+    "chart": {
+     "chest": 106.7,
+     "waist": 91.4,
+     "shoulder": 40.2
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Pink",
+  "colour_hex": "#e58fae",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1253767-32324869.jpg?w=1000&h=1000",
+  "n_colours": 1,
+  "colour_options": [
+   "AW26ETMDKUR00040PINK"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 10.199999999999996,
+   "waist": 20.35000000000001,
+   "shoulder": 1.6999999999999993
+  },
+  "fit_type": "relaxed",
+  "fit_type_inferred": true,
+  "fabric": "rayon",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Relaxed Fit Kurta",
+  "name": "Marigold Lane Relaxed Fit Kurta",
+  "category_label": "Kurtas",
+  "tags": [
+   "ethnic",
+   "festive",
+   "wedding"
+  ],
+  "price": 2799,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.157,
+   "good": 0.583,
+   "too_large": 0.26
+  },
+  "app": true,
+  "eans": [
+   "8909629080122",
+   "8909629013496",
+   "8909629013489",
+   "8909629013472",
+   "8909629013502",
+   "8909629013519"
+  ],
+  "barcode": "8909629013472",
+  "fabric_composition": "100% rayon",
+  "care": "Gentle hand wash, dry in shade",
+  "description": "Relaxed Fit Kurta by Marigold Lane from the Pantaloons AW-26 range. Generous, easy cut with extra room through the body for all-day comfort. Fabric (assumed - not in the AW-26 measurement file): 100% rayon. Care: Gentle hand wash, dry in shade.",
+  "aw26_id": "AW26ETMDKUR00040PINK"
+ },
+ {
+  "id": "PF-WKU-003",
+  "option": "AW26ETRMCSK00062BLUEHORIZON",
+  "style_code": "AW26ETRMCSK00062",
+  "aw26_category": "Kurtas",
+  "aw26_category_code": "CSK",
+  "brand": "Rangmanch",
+  "category": "womens_kurta",
+  "gender": "female",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "waist",
+   "hip",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909629121061",
+    "measurements": {
+     "chest": 88.9,
+     "waist": 114.3,
+     "hip": 147.3,
+     "shoulder": 30.5,
+     "length": 111.8
+    },
+    "chart": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder": 33.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909629121047",
+    "measurements": {
+     "chest": 94.0,
+     "waist": 119.4,
+     "hip": 152.4,
+     "shoulder": 31.1,
+     "length": 111.8
+    },
+    "chart": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder": 35.1
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909629121030",
+    "measurements": {
+     "chest": 99.1,
+     "waist": 124.5,
+     "hip": 157.5,
+     "shoulder": 31.8,
+     "length": 111.8
+    },
+    "chart": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder": 36.4
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909629121023",
+    "measurements": {
+     "chest": 104.1,
+     "waist": 129.5,
+     "hip": 162.6,
+     "shoulder": 33.0,
+     "length": 111.8
+    },
+    "chart": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder": 37.7
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909629121054",
+    "measurements": {
+     "chest": 111.8,
+     "waist": 137.2,
+     "hip": 170.2,
+     "shoulder": 34.3,
+     "length": 111.8
+    },
+    "chart": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder": 38.9
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909629121078",
+    "measurements": {
+     "chest": 119.4,
+     "waist": 144.8,
+     "hip": 177.8,
+     "shoulder": 35.6,
+     "length": 111.8
+    },
+    "chart": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder": 40.2
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Blue Horizon",
+  "colour_hex": "#4a6fa5",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1258336-32305083.jpg?w=1000&h=1000",
+  "n_colours": 1,
+  "colour_options": [
+   "AW26ETRMCSK00062BLUEHORIZON"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 5.100000000000001,
+   "waist": 41.95,
+   "hip": 58.400000000000006,
+   "shoulder": -4.6
+  },
+  "fit_type": "slim",
+  "fit_type_inferred": true,
+  "fabric": "viscose_elastane",
+  "stretch": 0.07,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Slim Fit Kurta",
+  "name": "Rangmanch Slim Fit Kurta",
+  "category_label": "Kurtas",
+  "tags": [
+   "ethnic",
+   "festive"
+  ],
+  "price": 2299,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.187,
+   "good": 0.723,
+   "too_large": 0.09
+  },
+  "app": true,
+  "eans": [
+   "8909629121061",
+   "8909629121047",
+   "8909629121030",
+   "8909629121023",
+   "8909629121054",
+   "8909629121078"
+  ],
+  "barcode": "8909629121023",
+  "fabric_composition": "95% viscose, 5% elastane",
+  "care": "Gentle wash",
+  "description": "Slim Fit Kurta by Rangmanch from the Pantaloons AW-26 range. Cut close to the body with tapered side seams for a sharp, tailored silhouette. Fabric (assumed - not in the AW-26 measurement file): 95% viscose, 5% elastane. Care: Gentle wash.",
+  "aw26_id": "AW26ETRMCSK00062BLUEHORIZON"
+ },
+ {
+  "id": "PF-WKU-005",
+  "option": "AW26ETRMKCP00001CADMIUMYELLOW",
+  "style_code": "AW26ETRMKCP00001",
+  "aw26_category": "Kurtas",
+  "aw26_category_code": "KCP",
+  "brand": "Rangmanch",
+  "category": "womens_kurta",
+  "gender": "female",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "waist",
+   "hip",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429940442",
+    "measurements": {
+     "chest": 91.4,
+     "waist": 86.4,
+     "hip": 102.9,
+     "shoulder": 36.2,
+     "length": 101.6
+    },
+    "chart": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder": 33.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429940428",
+    "measurements": {
+     "chest": 96.5,
+     "waist": 91.4,
+     "hip": 108.0,
+     "shoulder": 36.8,
+     "length": 101.6
+    },
+    "chart": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder": 35.1
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429940411",
+    "measurements": {
+     "chest": 101.6,
+     "waist": 96.5,
+     "hip": 113.0,
+     "shoulder": 37.5,
+     "length": 101.6
+    },
+    "chart": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder": 36.4
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429940404",
+    "measurements": {
+     "chest": 106.7,
+     "waist": 101.6,
+     "hip": 118.1,
+     "shoulder": 38.7,
+     "length": 101.6
+    },
+    "chart": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder": 37.7
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429940435",
+    "measurements": {
+     "chest": 114.3,
+     "waist": 109.2,
+     "hip": 125.7,
+     "shoulder": 40.0,
+     "length": 101.6
+    },
+    "chart": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder": 38.9
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909429940459",
+    "measurements": {
+     "chest": 121.9,
+     "waist": 116.8,
+     "hip": 133.3,
+     "shoulder": 41.3,
+     "length": 101.6
+    },
+    "chart": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder": 40.2
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Cadmium Yellow",
+  "colour_hex": "#e3b72e",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1241720-31596569.jpg?w=1000&h=1000",
+  "n_colours": 21,
+  "colour_options": [
+   "AW26ETRMKCP00001CADMIUMYELLOW",
+   "AW26ETRMKCP00001NAVAJO",
+   "AW26ETRMKCP00003CAVIAR",
+   "AW26ETRMKCP00006MILKYBLUE",
+   "AW26ETRMKCP00006PORCELAINBLUE",
+   "AW26ETRMKCP00007CARDINAL",
+   "AW26ETRMKCP00008SCARLET",
+   "AW26ETRMKCP00010BLACKBEAUTY",
+   "AW26ETRMKCP00011CADMIUMYELLOW",
+   "AW26ETRMKCP00012GARDENIA",
+   "AW26ETRMKCP00013PIRATEBLACK",
+   "AW26ETRMKCP00018CAVIAR",
+   "AW26ETRMKCP00018JESTERRED",
+   "AW26ETRMKCP00021BEIGE",
+   "AW26ETRMKCP00024POMPEIANRED",
+   "AW26ETRMKCP00027BRONZEGREEN",
+   "AW26ETRMKCP00029SPICYORANGE",
+   "AW26ETRMKCP00041CHINESERED",
+   "AW26ETRMKCP00041CLEMATISBLUE",
+   "AW26ETRMKCP00050ANTHRACITE",
+   "AW26ETRMKCP00050JESTERRED"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 7.6000000000000085,
+   "waist": 14.0,
+   "hip": 13.950000000000003,
+   "shoulder": 1.1000000000000014
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "rayon",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Kurta",
+  "name": "Rangmanch Regular Fit Kurta",
+  "category_label": "Kurtas",
+  "tags": [
+   "ethnic",
+   "office"
+  ],
+  "price": 1499,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.403,
+   "good": 0.483,
+   "too_large": 0.113
+  },
+  "app": true,
+  "eans": [
+   "8909429940442",
+   "8909429940428",
+   "8909429940411",
+   "8909429940404",
+   "8909429940435",
+   "8909429940459"
+  ],
+  "barcode": "8909429940404",
+  "fabric_composition": "100% rayon",
+  "care": "Gentle hand wash, dry in shade",
+  "description": "Regular Fit Kurta by Rangmanch from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 100% rayon. Care: Gentle hand wash, dry in shade.",
+  "aw26_id": "AW26ETRMKCP00001CADMIUMYELLOW"
+ },
+ {
+  "id": "PF-WKU-001",
+  "option": "AW26ETRMKCP00002CABERNET",
+  "style_code": "AW26ETRMKCP00002",
+  "aw26_category": "Kurtas",
+  "aw26_category_code": "KCP",
+  "brand": "Rangmanch",
+  "category": "womens_kurta",
+  "gender": "female",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "waist",
+   "hip",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429781410",
+    "measurements": {
+     "chest": 91.4,
+     "waist": 88.9,
+     "hip": 104.1,
+     "shoulder": 36.2,
+     "length": 101.6
+    },
+    "chart": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder": 33.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429781397",
+    "measurements": {
+     "chest": 96.5,
+     "waist": 94.0,
+     "hip": 109.2,
+     "shoulder": 36.8,
+     "length": 101.6
+    },
+    "chart": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder": 35.1
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429781380",
+    "measurements": {
+     "chest": 101.6,
+     "waist": 99.1,
+     "hip": 114.3,
+     "shoulder": 37.5,
+     "length": 101.6
+    },
+    "chart": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder": 36.4
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429781373",
+    "measurements": {
+     "chest": 106.7,
+     "waist": 104.1,
+     "hip": 119.4,
+     "shoulder": 38.7,
+     "length": 101.6
+    },
+    "chart": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder": 37.7
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429781403",
+    "measurements": {
+     "chest": 114.3,
+     "waist": 111.8,
+     "hip": 127.0,
+     "shoulder": 40.0,
+     "length": 101.6
+    },
+    "chart": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder": 38.9
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909429781427",
+    "measurements": {
+     "chest": 121.9,
+     "waist": 119.4,
+     "hip": 134.6,
+     "shoulder": 41.3,
+     "length": 101.6
+    },
+    "chart": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder": 40.2
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Cabernet",
+  "colour_hex": "#6e1f35",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1242369-31612179.jpg?w=1000&h=1000",
+  "n_colours": 47,
+  "colour_options": [
+   "AW26ETRMKCP00002CABERNET",
+   "AW26ETRMKCP00005BALSAM",
+   "AW26ETRMKCP00028BUTTERSCOTCH",
+   "AW26ETRMKCP00031BLUEQUARTZ",
+   "AW26ETRMKCP00032MARSRED",
+   "AW26ETRMKCP00034RASPBERRYWINE",
+   "AW26ETRMKCP00035BEETROOTPURPL",
+   "AW26ETRMKCP00035BROWNIE",
+   "AW26ETRMKCP00035SPECTRUMBLUE",
+   "AW26ETRMKCP00036EGRET",
+   "AW26ETRMKCP00037SPINACHGREEN",
+   "AW26ETRMKCP00038CAVIAR",
+   "AW26ETRMKCP00039ROSERED",
+   "AW26ETRMKCP00040CRIMSON",
+   "AW26ETRMKCP00042VERDENTGREEN",
+   "AW26ETRMKCP00043CAVIAR",
+   "AW26ETRMKCP00043SAVVYRED",
+   "AW26ETRMKCP00044BEESWAX",
+   "AW26ETRMKCP00045SNOWWHITE",
+   "AW26ETRMKCP00051DEEPULTRAMARI",
+   "AW26ETRMKCP00051JETBLACK",
+   "AW26ETRMKCP00052CHARCOALBLACK",
+   "AW26ETRMKCP00052RASPBERRY",
+   "AW26ETRMKCP00053EGRET",
+   "AW26ETRMKCP00054ARTISANSGOLD",
+   "AW26ETRMKCP00055CENDREBLUE",
+   "AW26ETRMKCP00057BEAVERFUR",
+   "AW26ETRMKCP00059BUNGEECORD",
+   "AW26ETRMKCP00060EGRET",
+   "AW26ETRMKCP00066PORCELAINGREEN",
+   "AW26ETRMKCP00067FORESTGREEN",
+   "AW26ETRMKCP00068WHITESWAN",
+   "AW26ETRMKCP00069CONCORDGRAPE",
+   "AW26ETRMKCP00074BLACKBEAUTY",
+   "AW26ETRMKCP00074OLIVE",
+   "AW26ETRMKCP00075BLUEBELL",
+   "AW26ETRMKCP00076FUNGI",
+   "AW26ETRMKCP00077CRIMSON",
+   "AW26ETRMKCP00078CAVIAR",
+   "AW26ETRMKCP00079RHUBARB",
+   "AW26ETRMKCP00080BUTTERSCOTCH",
+   "AW26ETRMKCP00081JETBLACK",
+   "AW26ETRMKCP00086LIMOGES",
+   "AW26ETRMKCP00086SCARLET",
+   "AW26ETRMKCP00087HOTCHOCOLATE",
+   "AW26ETRMKCP00088PIQUANTGREEN",
+   "AW26ETRMKCP00089HOTCHOCOLATE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 7.6000000000000085,
+   "waist": 16.549999999999997,
+   "hip": 15.200000000000003,
+   "shoulder": 1.1000000000000014
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "rayon",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Kurta",
+  "name": "Rangmanch Regular Fit Kurta",
+  "category_label": "Kurtas",
+  "tags": [
+   "ethnic",
+   "everyday"
+  ],
+  "price": 1299,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.507,
+   "good": 0.403,
+   "too_large": 0.09
+  },
+  "app": true,
+  "eans": [
+   "8909429781410",
+   "8909429781397",
+   "8909429781380",
+   "8909429781373",
+   "8909429781403",
+   "8909429781427"
+  ],
+  "barcode": "8909429781373",
+  "fabric_composition": "100% rayon",
+  "care": "Gentle hand wash, dry in shade",
+  "description": "Regular Fit Kurta by Rangmanch from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 100% rayon. Care: Gentle hand wash, dry in shade.",
+  "aw26_id": "AW26ETRMKCP00002CABERNET"
+ },
+ {
+  "id": "PF-MSH-004",
+  "option": "AW26MA7ASHR00001TEALBLUE",
+  "style_code": "AW26MA7ASHR00001",
+  "aw26_category": "Shirts",
+  "aw26_category_code": "SHR",
+  "brand": "7 Alt",
+  "category": "mens_shirt",
+  "gender": "male",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "waist",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429719048",
+    "measurements": {
+     "chest": 108.0,
+     "waist": 105.4,
+     "shoulder": 45.7
+    },
+    "chart": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "shoulder": 37.7
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429719024",
+    "measurements": {
+     "chest": 113.0,
+     "waist": 110.5,
+     "shoulder": 47.3
+    },
+    "chart": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "shoulder": 39.0
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429719017",
+    "measurements": {
+     "chest": 118.1,
+     "waist": 115.6,
+     "shoulder": 48.9
+    },
+    "chart": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "shoulder": 40.3
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429719000",
+    "measurements": {
+     "chest": 123.2,
+     "waist": 120.7,
+     "shoulder": 50.5
+    },
+    "chart": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "shoulder": 41.5
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429719031",
+    "measurements": {
+     "chest": 128.3,
+     "waist": 125.7,
+     "shoulder": 52.1
+    },
+    "chart": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "shoulder": 42.8
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Teal Blue",
+  "colour_hex": "#4a6fa5",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1242009-31606932.jpg?w=1000&h=1000",
+  "n_colours": 19,
+  "colour_options": [
+   "AW26MA7ASHR00001TEALBLUE",
+   "AW26MA7ASHR00006OFFWHITE",
+   "AW26MA7ASHR00007TEALBLUE",
+   "AW26MA7ASHR00008OFFWHITE",
+   "AW26MA7ASHR00016OFFWHITE",
+   "AW26MA7ASHR00024OFFWHITE",
+   "AW26MA7ASHR00026BLUE",
+   "AW26MA7ASHR00030OFFWHITE",
+   "AW26MA7ASHR00038OLIVE",
+   "AW26MA7ASHR00039MAUVE",
+   "AW26MA7ASHR00047OFFWHITE",
+   "AW26MA7ASHR00055MAUVEWINE",
+   "AW26MA7ASHR00059NAVY",
+   "AW26MA7ASHR00059OFFWHITE",
+   "AW26MA7ASHR00059OLIVE",
+   "AW26MA7ASHR00066BEIGE",
+   "AW26MA7ASHR00072BLUE",
+   "AW26MA7ASHR00072CHOCOLATEBROW",
+   "AW26MA7ASHR00074OFFWHITE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 21.599999999999994,
+   "waist": 33.0,
+   "shoulder": 8.600000000000001
+  },
+  "fit_type": "relaxed",
+  "fit_type_inferred": true,
+  "fabric": "cotton_poplin",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Relaxed Fit Shirt",
+  "name": "7 Alt Relaxed Fit Shirt",
+  "category_label": "Shirts",
+  "tags": [
+   "casual",
+   "summer"
+  ],
+  "price": 2299,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.103,
+   "good": 0.727,
+   "too_large": 0.17
+  },
+  "app": true,
+  "eans": [
+   "8909429719048",
+   "8909429719024",
+   "8909429719017",
+   "8909429719000",
+   "8909429719031"
+  ],
+  "barcode": "8909429719017",
+  "fabric_composition": "100% cotton poplin",
+  "care": "Machine wash cold, iron medium",
+  "description": "Relaxed Fit Shirt by 7 Alt from the Pantaloons AW-26 range. Generous, easy cut with extra room through the body for all-day comfort. Fabric (assumed - not in the AW-26 measurement file): 100% cotton poplin. Care: Machine wash cold, iron medium.",
+  "aw26_id": "AW26MA7ASHR00001TEALBLUE"
+ },
+ {
+  "id": "PF-MTS-001",
+  "option": "AW26MAAJTST00014AQUA",
+  "style_code": "AW26MAAJTST00014",
+  "aw26_category": "T-Shirts",
+  "aw26_category_code": "TST",
+  "brand": "Ajile",
+  "category": "mens_tshirt",
+  "gender": "male",
+  "group": "top_knit",
+  "regions": [
+   "chest",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429957983",
+    "measurements": {
+     "chest": 100.3,
+     "shoulder": 42.5,
+     "length": 67.3
+    },
+    "chart": {
+     "chest": 86.4,
+     "shoulder": 37.7
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429957969",
+    "measurements": {
+     "chest": 105.4,
+     "shoulder": 44.1,
+     "length": 69.2
+    },
+    "chart": {
+     "chest": 91.4,
+     "shoulder": 39.0
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429957952",
+    "measurements": {
+     "chest": 110.5,
+     "shoulder": 45.7,
+     "length": 71.1
+    },
+    "chart": {
+     "chest": 96.5,
+     "shoulder": 40.3
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429957945",
+    "measurements": {
+     "chest": 115.6,
+     "shoulder": 47.3,
+     "length": 73.0
+    },
+    "chart": {
+     "chest": 101.6,
+     "shoulder": 41.5
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429957976",
+    "measurements": {
+     "chest": 120.7,
+     "shoulder": 48.9,
+     "length": 74.9
+    },
+    "chart": {
+     "chest": 106.7,
+     "shoulder": 42.8
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Aqua",
+  "colour_hex": "#5fc3c9",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1246225-31811441.jpg?w=1000&h=1000",
+  "n_colours": 23,
+  "colour_options": [
+   "AW26MAAJTST00014AQUA",
+   "AW26MAAJTST00015WHITE",
+   "AW26MAAJTST00016BEIGE",
+   "AW26MAAJTST00026NAVY",
+   "AW26MAAJTST00040BEIGE",
+   "AW26MAAJTST00040WINE",
+   "AW26MAAJTST00042BEIGE",
+   "AW26MAAJTST00042BROWN",
+   "AW26MAAJTST00043BROWN",
+   "AW26MAAJTST00044BEIGE",
+   "AW26MAAJTST00045WINE",
+   "AW26MAAJTST00046CHARCOAL",
+   "AW26MAAJTST00047BLACK",
+   "AW26MAAJTST00047WINE",
+   "AW26MAAJTST00049OFFWHITE",
+   "AW26MAAJTST00050DUSTYROSE",
+   "AW26MAAJTST00051TEAL",
+   "AW26MAAJTST00053AQUA",
+   "AW26MAAJTST00054BEIGE",
+   "AW26MAAJTST00055DARKGREYMELA",
+   "AW26MAAJTST00057BLUE",
+   "AW26MAAJTST00062ECRU",
+   "AW26MAAJTST00063DUSTYROSE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 14.0,
+   "shoulder": 5.400000000000006
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "cotton_jersey",
+  "stretch": 0.12,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit T-Shirt",
+  "name": "Ajile Regular Fit T-Shirt",
+  "category_label": "T-Shirts & Polos",
+  "tags": [
+   "casual",
+   "basics"
+  ],
+  "price": 599,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.07,
+   "good": 0.763,
+   "too_large": 0.167
+  },
+  "app": true,
+  "eans": [
+   "8909429957983",
+   "8909429957969",
+   "8909429957952",
+   "8909429957945",
+   "8909429957976"
+  ],
+  "barcode": "8909429957952",
+  "fabric_composition": "100% cotton single jersey knit",
+  "care": "Machine wash cold, wash inside out",
+  "description": "Regular Fit T-Shirt by Ajile from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 100% cotton single jersey knit. Care: Machine wash cold, wash inside out.",
+  "aw26_id": "AW26MAAJTST00014AQUA"
+ },
+ {
+  "id": "PF-MCH-001",
+  "option": "AW26MAP8CBT00044PALEKHAKI",
+  "style_code": "AW26MAP8CBT00044",
+  "aw26_category": "Trousers",
+  "aw26_category_code": "CBT",
+  "brand": "People",
+  "category": "mens_chinos",
+  "gender": "male",
+  "group": "bottom",
+  "regions": [
+   "waist",
+   "hip",
+   "inseam"
+  ],
+  "sizes": [
+   {
+    "label": "28",
+    "ean": "8909629045503",
+    "measurements": {
+     "waist": 68.6,
+     "hip": 92.7,
+     "inseam": 77.5
+    },
+    "chart": {
+     "waist": 71.1,
+     "hip": 86.4,
+     "inseam": 83.8
+    },
+    "index": 0
+   },
+   {
+    "label": "30",
+    "ean": "8909629045510",
+    "measurements": {
+     "waist": 73.7,
+     "hip": 97.8,
+     "inseam": 77.5
+    },
+    "chart": {
+     "waist": 76.2,
+     "hip": 91.4,
+     "inseam": 83.8
+    },
+    "index": 1
+   },
+   {
+    "label": "32",
+    "ean": "8909629045527",
+    "measurements": {
+     "waist": 78.7,
+     "hip": 102.9,
+     "inseam": 77.5
+    },
+    "chart": {
+     "waist": 81.3,
+     "hip": 96.5,
+     "inseam": 83.8
+    },
+    "index": 2
+   },
+   {
+    "label": "34",
+    "ean": "8909629045534",
+    "measurements": {
+     "waist": 83.8,
+     "hip": 108.0,
+     "inseam": 77.5
+    },
+    "chart": {
+     "waist": 86.4,
+     "hip": 101.6,
+     "inseam": 83.8
+    },
+    "index": 3
+   },
+   {
+    "label": "36",
+    "ean": "8909629045541",
+    "measurements": {
+     "waist": 88.9,
+     "hip": 113.0,
+     "inseam": 77.5
+    },
+    "chart": {
+     "waist": 91.4,
+     "hip": 106.7,
+     "inseam": 83.8
+    },
+    "index": 4
+   },
+   {
+    "label": "38",
+    "ean": "8909629045558",
+    "measurements": {
+     "waist": 94.0,
+     "hip": 118.1,
+     "inseam": 77.5
+    },
+    "chart": {
+     "waist": 96.5,
+     "hip": 111.8,
+     "inseam": 83.8
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Pale Khaki",
+  "colour_hex": "#b9a27a",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1253781-32033946.jpg?w=1000&h=1000",
+  "n_colours": 1,
+  "colour_options": [
+   "AW26MAP8CBT00044PALEKHAKI"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "waist": -2.5,
+   "hip": 6.349999999999994,
+   "inseam": -6.299999999999997
+  },
+  "fit_type": "slim",
+  "fit_type_inferred": true,
+  "fabric": "cotton_twill",
+  "stretch": 0.03,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Slim Fit Trousers",
+  "name": "People Slim Fit Trousers",
+  "category_label": "Chinos & Trousers",
+  "tags": [
+   "smart casual"
+  ],
+  "price": 1899,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.23,
+   "good": 0.473,
+   "too_large": 0.297
+  },
+  "app": true,
+  "eans": [
+   "8909629045503",
+   "8909629045510",
+   "8909629045527",
+   "8909629045534",
+   "8909629045541",
+   "8909629045558"
+  ],
+  "barcode": "8909629045534",
+  "fabric_composition": "98% cotton, 2% elastane twill",
+  "care": "Machine wash cold",
+  "description": "Slim Fit Trousers by People from the Pantaloons AW-26 range. Cut close to the body with tapered side seams for a sharp, tailored silhouette. Fabric (assumed - not in the AW-26 measurement file): 98% cotton, 2% elastane twill. Care: Machine wash cold.",
+  "aw26_id": "AW26MAP8CBT00044PALEKHAKI"
+ },
+ {
+  "id": "PF-MTS-002",
+  "option": "AW26MAP8GRT00002EGRET",
+  "style_code": "AW26MAP8GRT00002",
+  "aw26_category": "T-Shirts",
+  "aw26_category_code": "GRT",
+  "brand": "People",
+  "category": "mens_tshirt",
+  "gender": "male",
+  "group": "top_knit",
+  "regions": [
+   "chest",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429803105",
+    "measurements": {
+     "chest": 91.4,
+     "shoulder": 41.3,
+     "length": 68.6
+    },
+    "chart": {
+     "chest": 88.9,
+     "shoulder": 36.4
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429803082",
+    "measurements": {
+     "chest": 96.5,
+     "shoulder": 42.5,
+     "length": 69.9
+    },
+    "chart": {
+     "chest": 94.0,
+     "shoulder": 37.7
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429803075",
+    "measurements": {
+     "chest": 101.6,
+     "shoulder": 43.8,
+     "length": 71.1
+    },
+    "chart": {
+     "chest": 99.1,
+     "shoulder": 39.0
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429803068",
+    "measurements": {
+     "chest": 106.7,
+     "shoulder": 45.1,
+     "length": 72.4
+    },
+    "chart": {
+     "chest": 104.1,
+     "shoulder": 40.3
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429803099",
+    "measurements": {
+     "chest": 111.8,
+     "shoulder": 46.4,
+     "length": 73.7
+    },
+    "chart": {
+     "chest": 109.2,
+     "shoulder": 41.5
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909429803112",
+    "measurements": {
+     "chest": 116.8,
+     "shoulder": 47.6,
+     "length": 74.9
+    },
+    "chart": {
+     "chest": 114.3,
+     "shoulder": 42.8
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Egret",
+  "colour_hex": "#efebe1",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1238859-31489524.jpg?w=1000&h=1000",
+  "n_colours": 7,
+  "colour_options": [
+   "AW26MAP8GRT00002EGRET",
+   "AW26MAP8GRT00022CHINOISGREEN",
+   "AW26MAP8TKN00002BOMBAYBROWN",
+   "AW26MAP8TKN00004EGRET",
+   "AW26MAP8TKN00055EGRET",
+   "AW26MAP8TKN00063OFFWHITE",
+   "AW26MAP8TKN00063TAWNYPORT"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 2.5,
+   "shoulder": 4.800000000000004
+  },
+  "fit_type": "slim",
+  "fit_type_inferred": true,
+  "fabric": "rib_knit",
+  "stretch": 0.22,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Slim Fit T-Shirt",
+  "name": "People Slim Fit T-Shirt",
+  "category_label": "T-Shirts & Polos",
+  "tags": [
+   "smart casual"
+  ],
+  "price": 999,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.117,
+   "good": 0.85,
+   "too_large": 0.033
+  },
+  "app": true,
+  "eans": [
+   "8909429803105",
+   "8909429803082",
+   "8909429803075",
+   "8909429803068",
+   "8909429803099",
+   "8909429803112"
+  ],
+  "barcode": "8909429803068",
+  "fabric_composition": "95% cotton, 5% elastane rib knit",
+  "care": "Machine wash cold",
+  "description": "Slim Fit T-Shirt by People from the Pantaloons AW-26 range. Cut close to the body with tapered side seams for a sharp, tailored silhouette. Fabric (assumed - not in the AW-26 measurement file): 95% cotton, 5% elastane rib knit. Care: Machine wash cold.",
+  "aw26_id": "AW26MAP8GRT00002EGRET"
+ },
+ {
+  "id": "PF-MTS-004",
+  "option": "AW26MAP8PLO00046MILITARYOLIVE",
+  "style_code": "AW26MAP8PLO00046",
+  "aw26_category": "T-Shirts",
+  "aw26_category_code": "PLO",
+  "brand": "People",
+  "category": "mens_tshirt",
+  "gender": "male",
+  "group": "top_knit",
+  "regions": [
+   "chest",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909629050736",
+    "measurements": {
+     "chest": 94.0,
+     "shoulder": 41.9,
+     "length": 67.3
+    },
+    "chart": {
+     "chest": 88.9,
+     "shoulder": 36.4
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909629050712",
+    "measurements": {
+     "chest": 99.1,
+     "shoulder": 43.2,
+     "length": 68.6
+    },
+    "chart": {
+     "chest": 94.0,
+     "shoulder": 37.7
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909629050705",
+    "measurements": {
+     "chest": 104.1,
+     "shoulder": 44.5,
+     "length": 69.8
+    },
+    "chart": {
+     "chest": 99.1,
+     "shoulder": 39.0
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909629050699",
+    "measurements": {
+     "chest": 109.2,
+     "shoulder": 45.7,
+     "length": 71.1
+    },
+    "chart": {
+     "chest": 104.1,
+     "shoulder": 40.3
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909629050729",
+    "measurements": {
+     "chest": 114.3,
+     "shoulder": 47.0,
+     "length": 72.4
+    },
+    "chart": {
+     "chest": 109.2,
+     "shoulder": 41.5
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909629050743",
+    "measurements": {
+     "chest": 119.4,
+     "shoulder": 48.3,
+     "length": 73.7
+    },
+    "chart": {
+     "chest": 114.3,
+     "shoulder": 42.8
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Military Olive",
+  "colour_hex": "#6b7a3a",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1260531-32381173.jpg?w=1000&h=1000",
+  "n_colours": 5,
+  "colour_options": [
+   "AW26MAP8PLO00046MILITARYOLIVE",
+   "AW26MAP8PLO00048ANDORRA",
+   "AW26MAP8PLO00050BURNTORANGE",
+   "AW26MAP8PLO00052BIRCH",
+   "AW26MAP8PLO00054EGRET"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 5.099999999999994,
+   "shoulder": 5.5
+  },
+  "fit_type": "slim",
+  "fit_type_inferred": true,
+  "fabric": "rib_knit",
+  "stretch": 0.22,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Slim Fit Polo",
+  "name": "People Slim Fit Polo",
+  "category_label": "T-Shirts & Polos",
+  "tags": [
+   "active"
+  ],
+  "price": 899,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.103,
+   "good": 0.85,
+   "too_large": 0.047
+  },
+  "app": true,
+  "eans": [
+   "8909629050736",
+   "8909629050712",
+   "8909629050705",
+   "8909629050699",
+   "8909629050729",
+   "8909629050743"
+  ],
+  "barcode": "8909629050699",
+  "fabric_composition": "95% cotton, 5% elastane rib knit",
+  "care": "Machine wash cold",
+  "description": "Slim Fit Polo by People from the Pantaloons AW-26 range. Cut close to the body with tapered side seams for a sharp, tailored silhouette. Fabric (assumed - not in the AW-26 measurement file): 95% cotton, 5% elastane rib knit. Care: Machine wash cold.",
+  "aw26_id": "AW26MAP8PLO00046MILITARYOLIVE"
+ },
+ {
+  "id": "PF-MSH-003",
+  "option": "AW26MAPGSHR00028BEIGE",
+  "style_code": "AW26MAPGSHR00028",
+  "aw26_category": "Shirts",
+  "aw26_category_code": "SHR",
+  "brand": "Peregrine",
+  "category": "mens_shirt",
+  "gender": "male",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "waist",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429726091",
+    "measurements": {
+     "chest": 105.4,
+     "waist": 104.1,
+     "shoulder": 45.7
+    },
+    "chart": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "shoulder": 37.7
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429726077",
+    "measurements": {
+     "chest": 110.5,
+     "waist": 109.2,
+     "shoulder": 47.3
+    },
+    "chart": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "shoulder": 39.0
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429726060",
+    "measurements": {
+     "chest": 115.6,
+     "waist": 114.3,
+     "shoulder": 48.9
+    },
+    "chart": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "shoulder": 40.3
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429726053",
+    "measurements": {
+     "chest": 120.7,
+     "waist": 119.4,
+     "shoulder": 50.5
+    },
+    "chart": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "shoulder": 41.5
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429726084",
+    "measurements": {
+     "chest": 125.7,
+     "waist": 124.5,
+     "shoulder": 52.1
+    },
+    "chart": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "shoulder": 42.8
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Beige",
+  "colour_hex": "#d8c8a8",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1242800-31631793.jpg?w=1000&h=1000",
+  "n_colours": 84,
+  "colour_options": [
+   "AW26MAPGSHR00028BEIGE",
+   "AW26MAPGSHR00029BEIGE",
+   "AW26MAPGSHR00031WHITE",
+   "AW26MAPGSHR00032KHAKI",
+   "AW26MAPGSHR00040WHITE",
+   "AW26MAPGSHR00041SKYBLUE",
+   "AW26MAPGSHR00042GREEN",
+   "AW26MAPGSHR00043BEIGE",
+   "AW26MAPGSHR00044SKYBLUE",
+   "AW26MAPGSHR00046SAGEGREEN",
+   "AW26MAPGSHR00050WHITE",
+   "AW26MAPGSHR00051BEIGE",
+   "AW26MAPGSHR00052NAVY",
+   "AW26MAPGSHR00053NAVY",
+   "AW26MAPGSHR00054DUSTYPINK",
+   "AW26MAPGSHR00061DUSTYBLUE",
+   "AW26MAPGSHR00061SAGEGREEN",
+   "AW26MAPGSHR00062NAVY",
+   "AW26MAPGSHR00062OLIVE",
+   "AW26MAPGSHR00062TAUPE",
+   "AW26MAPGSHR00063BEIGE",
+   "AW26MAPGSHR00064BEIGE",
+   "AW26MAPGSHR00064BROWN",
+   "AW26MAPGSHR00064DEEPTEAL",
+   "AW26MAPGSHR00064NAVY",
+   "AW26MAPGSHR00064OLIVE",
+   "AW26MAPGSHR00064TEAL",
+   "AW26MAPGSHR00064WINE",
+   "AW26MAPGSHR00065LIGHTBLUE",
+   "AW26MAPGSHR00066BEIGE",
+   "AW26MAPGSHR00066OFFWHITE",
+   "AW26MAPGSHR00067BLUE",
+   "AW26MAPGSHR00067DUSTYPINK",
+   "AW26MAPGSHR00068BEIGE",
+   "AW26MAPGSHR00068NAVY",
+   "AW26MAPGSHR00068WHITE",
+   "AW26MAPGSHR00090LIGHTBLUE",
+   "AW26MAPGSHR00091BLUE",
+   "AW26MAPGSHR00092SAGEGREEN",
+   "AW26MAPGSHR00093GREEN",
+   "AW26MAPGSHR00095SAGEGREEN",
+   "AW26MAPGSHR00097DUSTYPINK",
+   "AW26MAPGSHR00098GREEN",
+   "AW26MAPGSHR00099SKYBLUE",
+   "AW26MAPGSHR00100SKYBLUE",
+   "AW26MAPGSHR00101GREEN",
+   "AW26MAPGSHR00102GRAPE",
+   "AW26MAPGSHR00103SAGEGREEN",
+   "AW26MAPGSHR00104NAVY",
+   "AW26MAPGSHR00105GREEN",
+   "AW26MAPGSHR00109BURGUNDY",
+   "AW26MAPGSHR00109DARKBROWN",
+   "AW26MAPGSHR00110WHITE",
+   "AW26MAPGSHR00111NAVY",
+   "AW26MAPGSHR00112WHITE",
+   "AW26MAPGSHR00113WHITE",
+   "AW26MAPGSHR00114LIGHTBLUE",
+   "AW26MAPGSHR00114NAVY",
+   "AW26MAPGSHR00125BLACK",
+   "AW26MAPGSHR00125DARKBLUE",
+   "AW26MAPGSHR00129DARKBROWN",
+   "AW26MAPGSHR00129NAVY",
+   "AW26MAPGSHR00129RUST",
+   "AW26MAPGSHR00129TEAL",
+   "AW26MAPGSHR00134TEAL",
+   "AW26MAPGSHR00134WHITE",
+   "AW26MAPGSHR00135OFFWHITE",
+   "AW26MAPGSHR00136RUST",
+   "AW26MAPGSHR00140BEIGE",
+   "AW26MAPGSHR00144DARKBROWN",
+   "AW26MAPGSHR00145SKYBLUE",
+   "AW26MAPGSHR00146BLUE",
+   "AW26MAPGSHR00147WHITE",
+   "AW26MAPGSHR00151NAVY",
+   "AW26MAPGSHR00152GREY",
+   "AW26MAPGSHR00153TEAL",
+   "AW26MAPGSHR00155RUST",
+   "AW26MAPGSHR00164BLACK",
+   "AW26MAPGSHR00165BLACK",
+   "AW26MAPGSHR00172OFFWHITE",
+   "AW26MAPGSHR00175BLACK",
+   "AW26MAPGSHR00176WINE",
+   "AW26MAPGSHR00177WINE",
+   "AW26MAPGSHR00188WINE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 19.099999999999994,
+   "waist": 31.799999999999997,
+   "shoulder": 8.600000000000001
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "cotton_poplin",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Shirt",
+  "name": "Peregrine Regular Fit Shirt",
+  "category_label": "Shirts",
+  "tags": [
+   "formal",
+   "stretch"
+  ],
+  "price": 1999,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.12,
+   "good": 0.717,
+   "too_large": 0.163
+  },
+  "app": true,
+  "eans": [
+   "8909429726091",
+   "8909429726077",
+   "8909429726060",
+   "8909429726053",
+   "8909429726084"
+  ],
+  "barcode": "8909429726060",
+  "fabric_composition": "100% cotton poplin",
+  "care": "Machine wash cold, iron medium",
+  "description": "Regular Fit Shirt by Peregrine from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 100% cotton poplin. Care: Machine wash cold, iron medium.",
+  "aw26_id": "AW26MAPGSHR00028BEIGE"
+ },
+ {
+  "id": "PF-MSH-001",
+  "option": "AW26MAPGSHR00030BEIGE",
+  "style_code": "AW26MAPGSHR00030",
+  "aw26_category": "Shirts",
+  "aw26_category_code": "SHR",
+  "brand": "Peregrine",
+  "category": "mens_shirt",
+  "gender": "male",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "waist",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429723038",
+    "measurements": {
+     "chest": 105.4,
+     "waist": 104.1,
+     "shoulder": 45.7
+    },
+    "chart": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "shoulder": 37.7
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429717297",
+    "measurements": {
+     "chest": 110.5,
+     "waist": 109.2,
+     "shoulder": 47.3
+    },
+    "chart": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "shoulder": 39.0
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429717280",
+    "measurements": {
+     "chest": 115.6,
+     "waist": 114.3,
+     "shoulder": 48.9
+    },
+    "chart": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "shoulder": 40.3
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429717273",
+    "measurements": {
+     "chest": 120.7,
+     "waist": 119.4,
+     "shoulder": 50.5
+    },
+    "chart": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "shoulder": 41.5
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429717303",
+    "measurements": {
+     "chest": 125.7,
+     "waist": 124.5,
+     "shoulder": 52.1
+    },
+    "chart": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "shoulder": 42.8
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909429717310",
+    "measurements": {
+     "chest": 130.8,
+     "waist": 129.5,
+     "shoulder": 53.7
+    },
+    "chart": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "shoulder": 44.1
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Beige",
+  "colour_hex": "#d8c8a8",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1240535-31557251.jpg?w=1000&h=1000",
+  "n_colours": 7,
+  "colour_options": [
+   "AW26MAPGSHR00030BEIGE",
+   "AW26MAPGSHR00033WHITE",
+   "AW26MAPGSHR00035WHITE",
+   "AW26MAPGSHR00036NAVY",
+   "AW26MAPGSHR00037BLUE",
+   "AW26MAPGSHR00048POWDERBLUE",
+   "AW26MAPGSHR00049SKYBLUE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 19.050000000000004,
+   "waist": 31.75,
+   "shoulder": 8.8
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "cotton_poplin",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Shirt",
+  "name": "Peregrine Regular Fit Shirt",
+  "category_label": "Shirts",
+  "tags": [
+   "formal",
+   "office"
+  ],
+  "price": 1799,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.15,
+   "good": 0.69,
+   "too_large": 0.16
+  },
+  "app": true,
+  "eans": [
+   "8909429723038",
+   "8909429717297",
+   "8909429717280",
+   "8909429717273",
+   "8909429717303",
+   "8909429717310"
+  ],
+  "barcode": "8909429717273",
+  "fabric_composition": "100% cotton poplin",
+  "care": "Machine wash cold, iron medium",
+  "description": "Regular Fit Shirt by Peregrine from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 100% cotton poplin. Care: Machine wash cold, iron medium.",
+  "aw26_id": "AW26MAPGSHR00030BEIGE"
+ },
+ {
+  "id": "PF-MSH-002",
+  "option": "AW26MAPGSHR00130BROWN",
+  "style_code": "AW26MAPGSHR00130",
+  "aw26_category": "Shirts",
+  "aw26_category_code": "SHR",
+  "brand": "Peregrine",
+  "category": "mens_shirt",
+  "gender": "male",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "waist",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909629031520",
+    "measurements": {
+     "chest": 100.3,
+     "waist": 97.8,
+     "shoulder": 43.2
+    },
+    "chart": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "shoulder": 37.7
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909629031506",
+    "measurements": {
+     "chest": 105.4,
+     "waist": 102.9,
+     "shoulder": 44.8
+    },
+    "chart": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "shoulder": 39.0
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909629031490",
+    "measurements": {
+     "chest": 110.5,
+     "waist": 108.0,
+     "shoulder": 46.4
+    },
+    "chart": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "shoulder": 40.3
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909629031483",
+    "measurements": {
+     "chest": 115.6,
+     "waist": 113.0,
+     "shoulder": 47.9
+    },
+    "chart": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "shoulder": 41.5
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909629031513",
+    "measurements": {
+     "chest": 120.7,
+     "waist": 118.1,
+     "shoulder": 49.5
+    },
+    "chart": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "shoulder": 42.8
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Brown",
+  "colour_hex": "#7a5236",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1266080-32563969.jpg?w=1000&h=1000",
+  "n_colours": 17,
+  "colour_options": [
+   "AW26MAPGSHR00130BROWN",
+   "AW26MAPGSHR00131TEAL",
+   "AW26MAPGSHR00132WHITE",
+   "AW26MAPGSHR00137NAVY",
+   "AW26MAPGSHR00138BEIGE",
+   "AW26MAPGSHR00142TEAL",
+   "AW26MAPGSHR00148DARKBROWN",
+   "AW26MAPGSHR00149WHITE",
+   "AW26MAPGSHR00150BLUE",
+   "AW26MAPGSHR00150TEAL",
+   "AW26MAPGSHR00154RUST",
+   "AW26MAPGSHR00166WINE",
+   "AW26MAPGSHR00167OFFWHITE",
+   "AW26MAPGSHR00169OFFWHITE",
+   "AW26MAPGSHR00170BLACK",
+   "AW26MAPGSHR00171BLACK",
+   "AW26MAPGSHR00187WINE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 14.0,
+   "waist": 25.400000000000006,
+   "shoulder": 6.100000000000001
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "cotton_poplin",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Shirt",
+  "name": "Peregrine Regular Fit Shirt",
+  "category_label": "Shirts",
+  "tags": [
+   "formal",
+   "office"
+  ],
+  "price": 1699,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.123,
+   "good": 0.777,
+   "too_large": 0.1
+  },
+  "app": true,
+  "eans": [
+   "8909629031520",
+   "8909629031506",
+   "8909629031490",
+   "8909629031483",
+   "8909629031513"
+  ],
+  "barcode": "8909629031490",
+  "fabric_composition": "100% cotton poplin",
+  "care": "Machine wash cold, iron medium",
+  "description": "Regular Fit Shirt by Peregrine from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 100% cotton poplin. Care: Machine wash cold, iron medium.",
+  "aw26_id": "AW26MAPGSHR00130BROWN"
+ },
+ {
+  "id": "PF-MCH-003",
+  "option": "AW26MAPGTSR00007LIGHTBEIGE",
+  "style_code": "AW26MAPGTSR00007",
+  "aw26_category": "Trousers",
+  "aw26_category_code": "TSR",
+  "brand": "Peregrine",
+  "category": "mens_chinos",
+  "gender": "male",
+  "group": "bottom",
+  "regions": [
+   "waist",
+   "hip",
+   "inseam"
+  ],
+  "sizes": [
+   {
+    "label": "30",
+    "ean": "8909429724004",
+    "measurements": {
+     "waist": 81.3,
+     "hip": 106.7,
+     "inseam": 81.3,
+     "length": 108.3
+    },
+    "chart": {
+     "waist": 76.2,
+     "hip": 88.9,
+     "inseam": 81.3
+    },
+    "index": 0
+   },
+   {
+    "label": "32",
+    "ean": "8909429724011",
+    "measurements": {
+     "waist": 86.4,
+     "hip": 111.8,
+     "inseam": 81.3,
+     "length": 109.2
+    },
+    "chart": {
+     "waist": 81.3,
+     "hip": 94.0,
+     "inseam": 81.3
+    },
+    "index": 1
+   },
+   {
+    "label": "34",
+    "ean": "8909429724028",
+    "measurements": {
+     "waist": 91.4,
+     "hip": 116.8,
+     "inseam": 81.3,
+     "length": 110.2
+    },
+    "chart": {
+     "waist": 86.4,
+     "hip": 99.1,
+     "inseam": 81.3
+    },
+    "index": 2
+   },
+   {
+    "label": "36",
+    "ean": "8909429724035",
+    "measurements": {
+     "waist": 96.5,
+     "hip": 121.9,
+     "inseam": 81.3,
+     "length": 111.1
+    },
+    "chart": {
+     "waist": 91.4,
+     "hip": 104.1,
+     "inseam": 81.3
+    },
+    "index": 3
+   },
+   {
+    "label": "38",
+    "ean": "8909429724042",
+    "measurements": {
+     "waist": 101.6,
+     "hip": 127.0,
+     "inseam": 81.3,
+     "length": 112.1
+    },
+    "chart": {
+     "waist": 96.5,
+     "hip": 109.2,
+     "inseam": 81.3
+    },
+    "index": 4
+   },
+   {
+    "label": "40",
+    "ean": "8909429724059",
+    "measurements": {
+     "waist": 106.7,
+     "hip": 132.1,
+     "inseam": 81.3,
+     "length": 113.0
+    },
+    "chart": {
+     "waist": 101.6,
+     "hip": 114.3,
+     "inseam": 81.3
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Light Beige",
+  "colour_hex": "#d8c8a8",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1242816-31716850.jpg?w=1000&h=1000",
+  "n_colours": 6,
+  "colour_options": [
+   "AW26MAPGTSR00007LIGHTBEIGE",
+   "AW26MAPGTSR00008BEIGE",
+   "AW26MAPGTSR00009GREY",
+   "AW26MAPGTSR00032BROWN",
+   "AW26MAPGTSR00033TAN",
+   "AW26MAPGTSR00034CHARCOAL"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "waist": 5.099999999999994,
+   "hip": 17.799999999999997,
+   "inseam": 0.0
+  },
+  "fit_type": "relaxed",
+  "fit_type_inferred": true,
+  "fabric": "cotton_twill",
+  "stretch": 0.03,
+  "fabric_inferred": true,
+  "new_arrival": true,
+  "short_name": "Relaxed Fit Trousers",
+  "name": "Peregrine Relaxed Fit Trousers",
+  "category_label": "Chinos & Trousers",
+  "tags": [
+   "smart casual"
+  ],
+  "price": 2199,
+  "fit_feedback": null,
+  "app": true,
+  "eans": [
+   "8909429724004",
+   "8909429724011",
+   "8909429724028",
+   "8909429724035",
+   "8909429724042",
+   "8909429724059"
+  ],
+  "barcode": "8909429724035",
+  "fabric_composition": "98% cotton, 2% elastane twill",
+  "care": "Machine wash cold",
+  "description": "Relaxed Fit Trousers by Peregrine from the Pantaloons AW-26 range. Generous, easy cut with extra room through the body for all-day comfort. Fabric (assumed - not in the AW-26 measurement file): 98% cotton, 2% elastane twill. Care: Machine wash cold.",
+  "aw26_id": "AW26MAPGTSR00007LIGHTBEIGE"
+ },
+ {
+  "id": "PF-MCH-002",
+  "option": "AW26MAPGTSR00045NAVY",
+  "style_code": "AW26MAPGTSR00045",
+  "aw26_category": "Trousers",
+  "aw26_category_code": "TSR",
+  "brand": "Peregrine",
+  "category": "mens_chinos",
+  "gender": "male",
+  "group": "bottom",
+  "regions": [
+   "waist",
+   "hip",
+   "inseam"
+  ],
+  "sizes": [
+   {
+    "label": "28",
+    "ean": "8909429954081",
+    "measurements": {
+     "waist": 76.2,
+     "hip": 94.0,
+     "inseam": 81.3,
+     "length": 104.8
+    },
+    "chart": {
+     "waist": 71.1,
+     "hip": 83.8,
+     "inseam": 81.3
+    },
+    "index": 0
+   },
+   {
+    "label": "30",
+    "ean": "8909429954098",
+    "measurements": {
+     "waist": 81.3,
+     "hip": 99.1,
+     "inseam": 81.3,
+     "length": 106.4
+    },
+    "chart": {
+     "waist": 76.2,
+     "hip": 88.9,
+     "inseam": 81.3
+    },
+    "index": 1
+   },
+   {
+    "label": "32",
+    "ean": "8909429954104",
+    "measurements": {
+     "waist": 86.4,
+     "hip": 104.1,
+     "inseam": 81.3,
+     "length": 108.0
+    },
+    "chart": {
+     "waist": 81.3,
+     "hip": 94.0,
+     "inseam": 81.3
+    },
+    "index": 2
+   },
+   {
+    "label": "34",
+    "ean": "8909429954111",
+    "measurements": {
+     "waist": 91.4,
+     "hip": 109.2,
+     "inseam": 81.3,
+     "length": 109.5
+    },
+    "chart": {
+     "waist": 86.4,
+     "hip": 99.1,
+     "inseam": 81.3
+    },
+    "index": 3
+   },
+   {
+    "label": "36",
+    "ean": "8909429954128",
+    "measurements": {
+     "waist": 96.5,
+     "hip": 114.3,
+     "inseam": 81.3,
+     "length": 111.1
+    },
+    "chart": {
+     "waist": 91.4,
+     "hip": 104.1,
+     "inseam": 81.3
+    },
+    "index": 4
+   },
+   {
+    "label": "38",
+    "ean": "8909429969207",
+    "measurements": {
+     "waist": 101.6,
+     "hip": 119.4,
+     "inseam": 81.3,
+     "length": 112.7
+    },
+    "chart": {
+     "waist": 96.5,
+     "hip": 109.2,
+     "inseam": 81.3
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Navy",
+  "colour_hex": "#26345a",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1253669-32025429.jpg?w=1000&h=1000",
+  "n_colours": 2,
+  "colour_options": [
+   "AW26MAPGTSR00045NAVY",
+   "AW26MAPGTSR00046GREY"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "waist": 5.099999999999994,
+   "hip": 10.199999999999996,
+   "inseam": 0.0
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "cotton_twill",
+  "stretch": 0.03,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Trousers",
+  "name": "Peregrine Regular Fit Trousers",
+  "category_label": "Chinos & Trousers",
+  "tags": [
+   "formal",
+   "office"
+  ],
+  "price": 1999,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.06,
+   "good": 0.49,
+   "too_large": 0.45
+  },
+  "app": true,
+  "eans": [
+   "8909429954081",
+   "8909429954098",
+   "8909429954104",
+   "8909429954111",
+   "8909429954128",
+   "8909429969207"
+  ],
+  "barcode": "8909429954111",
+  "fabric_composition": "98% cotton, 2% elastane twill",
+  "care": "Machine wash cold",
+  "description": "Regular Fit Trousers by Peregrine from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 98% cotton, 2% elastane twill. Care: Machine wash cold.",
+  "aw26_id": "AW26MAPGTSR00045NAVY"
+ },
+ {
+  "id": "PF-MJN-003",
+  "option": "AW26MASFJEN00004DARKBLUE",
+  "style_code": "AW26MASFJEN00004",
+  "aw26_category": "Jeans",
+  "aw26_category_code": "JEN",
+  "brand": "SF Jeans",
+  "category": "mens_jeans",
+  "gender": "male",
+  "group": "bottom",
+  "regions": [
+   "waist",
+   "hip",
+   "inseam"
+  ],
+  "sizes": [
+   {
+    "label": "28",
+    "ean": "8909429752724",
+    "measurements": {
+     "waist": 76.2,
+     "hip": 104.1,
+     "inseam": 76.2,
+     "length": 106.0
+    },
+    "chart": {
+     "waist": 71.1,
+     "hip": 83.8,
+     "inseam": 81.3
+    },
+    "index": 0
+   },
+   {
+    "label": "30",
+    "ean": "8909429752731",
+    "measurements": {
+     "waist": 81.3,
+     "hip": 109.2,
+     "inseam": 76.2,
+     "length": 107.0
+    },
+    "chart": {
+     "waist": 76.2,
+     "hip": 88.9,
+     "inseam": 81.3
+    },
+    "index": 1
+   },
+   {
+    "label": "32",
+    "ean": "8909429752748",
+    "measurements": {
+     "waist": 86.4,
+     "hip": 114.3,
+     "inseam": 76.2,
+     "length": 108.0
+    },
+    "chart": {
+     "waist": 81.3,
+     "hip": 94.0,
+     "inseam": 81.3
+    },
+    "index": 2
+   },
+   {
+    "label": "34",
+    "ean": "8909429752755",
+    "measurements": {
+     "waist": 91.4,
+     "hip": 119.4,
+     "inseam": 76.2,
+     "length": 108.9
+    },
+    "chart": {
+     "waist": 86.4,
+     "hip": 99.1,
+     "inseam": 81.3
+    },
+    "index": 3
+   },
+   {
+    "label": "36",
+    "ean": "8909429752762",
+    "measurements": {
+     "waist": 96.5,
+     "hip": 124.5,
+     "inseam": 76.2,
+     "length": 109.9
+    },
+    "chart": {
+     "waist": 91.4,
+     "hip": 104.1,
+     "inseam": 81.3
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Dark Blue",
+  "colour_hex": "#4a6fa5",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1238877-31489615.jpg?w=1000&h=1000",
+  "n_colours": 11,
+  "colour_options": [
+   "AW26MASFJEN00004DARKBLUE",
+   "AW26MASFJEN00005BLACK",
+   "AW26MASFJEN00007LIGHTBLUE",
+   "AW26MASFJEN00025OFFWHITE",
+   "AW26MASFJEN00059CHARCOALGRAY",
+   "AW26MASFJEN00063DARKBLUE",
+   "AW26MASFJEN00067BROWN",
+   "AW26MASFJEN00096OFFWHITE",
+   "AW26MASFJEN00097LIGHTBLUE",
+   "AW26MASFJEN00098BLUETINT",
+   "AW26MASFJEN00099BLACK"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "waist": 5.099999999999994,
+   "hip": 20.299999999999997,
+   "inseam": -5.099999999999994
+  },
+  "fit_type": "relaxed",
+  "fit_type_inferred": true,
+  "fabric": "rigid_denim",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Relaxed Fit Jeans",
+  "name": "SF Jeans Relaxed Fit Jeans",
+  "category_label": "Jeans",
+  "tags": [
+   "denim"
+  ],
+  "price": 2099,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.287,
+   "good": 0.513,
+   "too_large": 0.2
+  },
+  "app": true,
+  "eans": [
+   "8909429752724",
+   "8909429752731",
+   "8909429752748",
+   "8909429752755",
+   "8909429752762"
+  ],
+  "barcode": "8909429752748",
+  "fabric_composition": "100% cotton denim",
+  "care": "Wash inside out, cold",
+  "description": "Relaxed Fit Jeans by SF Jeans from the Pantaloons AW-26 range. Generous, easy cut with extra room through the body for all-day comfort. Fabric (assumed - not in the AW-26 measurement file): 100% cotton denim. Care: Wash inside out, cold.",
+  "aw26_id": "AW26MASFJEN00004DARKBLUE"
+ },
+ {
+  "id": "PF-MJN-002",
+  "option": "AW26MASFJEN00008CHARCOAL",
+  "style_code": "AW26MASFJEN00008",
+  "aw26_category": "Jeans",
+  "aw26_category_code": "JEN",
+  "brand": "SF Jeans",
+  "category": "mens_jeans",
+  "gender": "male",
+  "group": "bottom",
+  "regions": [
+   "waist",
+   "hip",
+   "inseam"
+  ],
+  "sizes": [
+   {
+    "label": "28",
+    "ean": "8909629008423",
+    "measurements": {
+     "waist": 76.2,
+     "hip": 101.6,
+     "inseam": 78.7,
+     "length": 106.0
+    },
+    "chart": {
+     "waist": 71.1,
+     "hip": 83.8,
+     "inseam": 81.3
+    },
+    "index": 0
+   },
+   {
+    "label": "30",
+    "ean": "8909629008430",
+    "measurements": {
+     "waist": 81.3,
+     "hip": 106.7,
+     "inseam": 78.7,
+     "length": 107.0
+    },
+    "chart": {
+     "waist": 76.2,
+     "hip": 88.9,
+     "inseam": 81.3
+    },
+    "index": 1
+   },
+   {
+    "label": "32",
+    "ean": "8909629008447",
+    "measurements": {
+     "waist": 86.4,
+     "hip": 111.8,
+     "inseam": 78.7,
+     "length": 108.0
+    },
+    "chart": {
+     "waist": 81.3,
+     "hip": 94.0,
+     "inseam": 81.3
+    },
+    "index": 2
+   },
+   {
+    "label": "34",
+    "ean": "8909629008454",
+    "measurements": {
+     "waist": 91.4,
+     "hip": 116.8,
+     "inseam": 78.7,
+     "length": 108.9
+    },
+    "chart": {
+     "waist": 86.4,
+     "hip": 99.1,
+     "inseam": 81.3
+    },
+    "index": 3
+   },
+   {
+    "label": "36",
+    "ean": "8909629008461",
+    "measurements": {
+     "waist": 96.5,
+     "hip": 121.9,
+     "inseam": 78.7,
+     "length": 109.9
+    },
+    "chart": {
+     "waist": 91.4,
+     "hip": 104.1,
+     "inseam": 81.3
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Charcoal",
+  "colour_hex": "#3d3f44",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1249761-31997022.jpg?w=1000&h=1000",
+  "n_colours": 18,
+  "colour_options": [
+   "AW26MASFJEN00008CHARCOAL",
+   "AW26MASFJEN00009BLUETINT",
+   "AW26MASFJEN00022BROWN",
+   "AW26MASFJEN00023CHARCOAL",
+   "AW26MASFJEN00024BEIGE",
+   "AW26MASFJEN00024LIGHTGREY",
+   "AW26MASFJEN00027DARKBLUE",
+   "AW26MASFJEN00029MEDIUMBLUE",
+   "AW26MASFJEN00030MEDIUMBLUE",
+   "AW26MASFJEN00031DARKBLUE",
+   "AW26MASFJEN00040DARKGREY",
+   "AW26MASFJEN00046LIGHTBLUE",
+   "AW26MASFJEN00047CHARCOALBLACK",
+   "AW26MASFJEN00061MEDIUMBLUE",
+   "AW26MASFJEN00066BLUETINT",
+   "AW26MASFJEN00068DARKGREY",
+   "AW26MASFJEN00069BLACK",
+   "AW26MASFJEN00070BLACK"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "waist": 5.099999999999994,
+   "hip": 17.799999999999997,
+   "inseam": -2.5999999999999943
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "stretch_denim",
+  "stretch": 0.18,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Jeans",
+  "name": "SF Jeans Regular Fit Jeans",
+  "category_label": "Jeans",
+  "tags": [
+   "denim"
+  ],
+  "price": 1999,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.117,
+   "good": 0.78,
+   "too_large": 0.103
+  },
+  "app": true,
+  "eans": [
+   "8909629008423",
+   "8909629008430",
+   "8909629008447",
+   "8909629008454",
+   "8909629008461"
+  ],
+  "barcode": "8909629008447",
+  "fabric_composition": "98% cotton, 2% elastane denim",
+  "care": "Wash inside out, cold, do not tumble dry",
+  "description": "Regular Fit Jeans by SF Jeans from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 98% cotton, 2% elastane denim. Care: Wash inside out, cold, do not tumble dry.",
+  "aw26_id": "AW26MASFJEN00008CHARCOAL"
+ },
+ {
+  "id": "PF-MJN-001",
+  "option": "AW26MASFJEN00010RINSEBLUE",
+  "style_code": "AW26MASFJEN00010",
+  "aw26_category": "Jeans",
+  "aw26_category_code": "JEN",
+  "brand": "SF Jeans",
+  "category": "mens_jeans",
+  "gender": "male",
+  "group": "bottom",
+  "regions": [
+   "waist",
+   "hip",
+   "inseam"
+  ],
+  "sizes": [
+   {
+    "label": "28",
+    "ean": "8909429756944",
+    "measurements": {
+     "waist": 73.7,
+     "hip": 91.4,
+     "inseam": 81.3
+    },
+    "chart": {
+     "waist": 71.1,
+     "hip": 83.8,
+     "inseam": 81.3
+    },
+    "index": 0
+   },
+   {
+    "label": "30",
+    "ean": "8909429756951",
+    "measurements": {
+     "waist": 78.7,
+     "hip": 96.5,
+     "inseam": 81.3
+    },
+    "chart": {
+     "waist": 76.2,
+     "hip": 88.9,
+     "inseam": 81.3
+    },
+    "index": 1
+   },
+   {
+    "label": "32",
+    "ean": "8909429756968",
+    "measurements": {
+     "waist": 83.8,
+     "hip": 101.6,
+     "inseam": 81.3
+    },
+    "chart": {
+     "waist": 81.3,
+     "hip": 94.0,
+     "inseam": 81.3
+    },
+    "index": 2
+   },
+   {
+    "label": "34",
+    "ean": "8909429756975",
+    "measurements": {
+     "waist": 88.9,
+     "hip": 106.7,
+     "inseam": 81.3
+    },
+    "chart": {
+     "waist": 86.4,
+     "hip": 99.1,
+     "inseam": 81.3
+    },
+    "index": 3
+   },
+   {
+    "label": "36",
+    "ean": "8909429756982",
+    "measurements": {
+     "waist": 94.0,
+     "hip": 111.8,
+     "inseam": 81.3
+    },
+    "chart": {
+     "waist": 91.4,
+     "hip": 104.1,
+     "inseam": 81.3
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Rinse Blue",
+  "colour_hex": "#2c3e66",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1236332-31437865.jpg?w=1000&h=1000",
+  "n_colours": 5,
+  "colour_options": [
+   "AW26MASFJEN00010RINSEBLUE",
+   "AW26MASFJEN00011DARKBLUE",
+   "AW26MASFJEN00012BLACK",
+   "AW26MASFJEN00013MEDIUMBLUE",
+   "AW26MASFJEN00034CHARCOAL"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "waist": 2.5,
+   "hip": 7.6000000000000085,
+   "inseam": 0.0
+  },
+  "fit_type": "slim",
+  "fit_type_inferred": true,
+  "fabric": "stretch_denim",
+  "stretch": 0.18,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Slim Fit Jeans",
+  "name": "SF Jeans Slim Fit Jeans",
+  "category_label": "Jeans",
+  "tags": [
+   "denim"
+  ],
+  "price": 2199,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.067,
+   "good": 0.7,
+   "too_large": 0.233
+  },
+  "app": true,
+  "eans": [
+   "8909429756944",
+   "8909429756951",
+   "8909429756968",
+   "8909429756975",
+   "8909429756982"
+  ],
+  "barcode": "8909429756968",
+  "fabric_composition": "98% cotton, 2% elastane denim",
+  "care": "Wash inside out, cold, do not tumble dry",
+  "description": "Slim Fit Jeans by SF Jeans from the Pantaloons AW-26 range. Cut close to the body with tapered side seams for a sharp, tailored silhouette. Fabric (assumed - not in the AW-26 measurement file): 98% cotton, 2% elastane denim. Care: Wash inside out, cold, do not tumble dry.",
+  "aw26_id": "AW26MASFJEN00010RINSEBLUE"
+ },
+ {
+  "id": "PF-MSH-005",
+  "option": "AW26MASFSHR00003SAGEGREEN",
+  "style_code": "AW26MASFSHR00003",
+  "aw26_category": "Shirts",
+  "aw26_category_code": "SHR",
+  "brand": "SF Jeans",
+  "category": "mens_shirt",
+  "gender": "male",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "waist",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429713886",
+    "measurements": {
+     "chest": 105.4,
+     "waist": 104.1,
+     "shoulder": 45.7
+    },
+    "chart": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "shoulder": 37.7
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429713862",
+    "measurements": {
+     "chest": 110.5,
+     "waist": 109.2,
+     "shoulder": 47.3
+    },
+    "chart": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "shoulder": 39.0
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429713855",
+    "measurements": {
+     "chest": 115.6,
+     "waist": 114.3,
+     "shoulder": 48.9
+    },
+    "chart": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "shoulder": 40.3
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429713848",
+    "measurements": {
+     "chest": 120.7,
+     "waist": 119.4,
+     "shoulder": 50.5
+    },
+    "chart": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "shoulder": 41.5
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429713879",
+    "measurements": {
+     "chest": 125.7,
+     "waist": 124.5,
+     "shoulder": 52.1
+    },
+    "chart": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "shoulder": 42.8
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Sage Green",
+  "colour_hex": "#2f7d4f",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1242826-31631891.jpg?w=1000&h=1000",
+  "n_colours": 45,
+  "colour_options": [
+   "AW26MASFSHR00003SAGEGREEN",
+   "AW26MASFSHR00004BLACK",
+   "AW26MASFSHR00014BROWN",
+   "AW26MASFSHR00015BLACK",
+   "AW26MASFSHR00017OFFWHITE",
+   "AW26MASFSHR00018BROWN",
+   "AW26MASFSHR00019BROWN",
+   "AW26MASFSHR00020BLACK",
+   "AW26MASFSHR00024BLACK",
+   "AW26MASFSHR00025MAROON",
+   "AW26MASFSHR00026BLACK",
+   "AW26MASFSHR00029BROWN",
+   "AW26MASFSHR00030NAVY",
+   "AW26MASFSHR00033RED",
+   "AW26MASFSHR00043NAVY",
+   "AW26MASFSHR00049GREEN",
+   "AW26MASFSHR00051GREEN",
+   "AW26MASFSHR00053BLUE",
+   "AW26MASFSHR00055ECRU",
+   "AW26MASFSHR00057BLACK",
+   "AW26MASFSHR00066MUSTARD",
+   "AW26MASFSHR00067MUSTARD",
+   "AW26MASFSHR00074NAVY",
+   "AW26MASFSHR00075BLACK",
+   "AW26MASFSHR00075DARKBROWN",
+   "AW26MASFSHR00075ECRU",
+   "AW26MASFSHR00075MAROON",
+   "AW26MASFSHR00075MUSTARD",
+   "AW26MASFSHR00075RUST",
+   "AW26MASFSHR00076MAROON",
+   "AW26MASFSHR00081WHITE",
+   "AW26MASFSHR00082BEIGE",
+   "AW26MASFSHR00083NAVY",
+   "AW26MASFSHR00084WINE",
+   "AW26MASFSHR00092DARKBROWN",
+   "AW26MASFSHR00096BROWN",
+   "AW26MASFSHR00099OLIVEGREEN",
+   "AW26MASFSHR00102JETBLACK",
+   "AW26MASFSHR00103BROWN",
+   "AW26MASFSHR00104RUST",
+   "AW26MASFSHR00105RUST",
+   "AW26MASFSHR00106DARKBROWN",
+   "AW26MASFSHR00107DARKBROWN",
+   "AW26MASFSHR00112BEIGE",
+   "AW26MASFSHR00112BROWN"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 19.099999999999994,
+   "waist": 31.799999999999997,
+   "shoulder": 8.600000000000001
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "cotton_poplin",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Shirt",
+  "name": "SF Jeans Regular Fit Shirt",
+  "category_label": "Shirts",
+  "tags": [
+   "casual"
+  ],
+  "price": 1299,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.197,
+   "good": 0.683,
+   "too_large": 0.12
+  },
+  "app": true,
+  "eans": [
+   "8909429713886",
+   "8909429713862",
+   "8909429713855",
+   "8909429713848",
+   "8909429713879"
+  ],
+  "barcode": "8909429713855",
+  "fabric_composition": "100% cotton poplin",
+  "care": "Machine wash cold, iron medium",
+  "description": "Regular Fit Shirt by SF Jeans from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 100% cotton poplin. Care: Machine wash cold, iron medium.",
+  "aw26_id": "AW26MASFSHR00003SAGEGREEN"
+ },
+ {
+  "id": "PF-MSH-006",
+  "option": "AW26MASFSHR00044BLACK",
+  "style_code": "AW26MASFSHR00044",
+  "aw26_category": "Shirts",
+  "aw26_category_code": "SHR",
+  "brand": "SF Jeans",
+  "category": "mens_shirt",
+  "gender": "male",
+  "group": "top_woven",
+  "regions": [
+   "chest",
+   "waist",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429801453",
+    "measurements": {
+     "chest": 111.8,
+     "waist": 109.2,
+     "shoulder": 48.3
+    },
+    "chart": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "shoulder": 37.7
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429801439",
+    "measurements": {
+     "chest": 116.8,
+     "waist": 114.3,
+     "shoulder": 49.8
+    },
+    "chart": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "shoulder": 39.0
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429801422",
+    "measurements": {
+     "chest": 121.9,
+     "waist": 119.4,
+     "shoulder": 51.4
+    },
+    "chart": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "shoulder": 40.3
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429801415",
+    "measurements": {
+     "chest": 127.0,
+     "waist": 124.5,
+     "shoulder": 53.0
+    },
+    "chart": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "shoulder": 41.5
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429801446",
+    "measurements": {
+     "chest": 132.1,
+     "waist": 129.5,
+     "shoulder": 54.6
+    },
+    "chart": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "shoulder": 42.8
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Black",
+  "colour_hex": "#1f1f1f",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1245890-31889072.jpg?w=1000&h=1000",
+  "n_colours": 6,
+  "colour_options": [
+   "AW26MASFSHR00044BLACK",
+   "AW26MASFSHR00044BROWN",
+   "AW26MASFSHR00044MAUVE",
+   "AW26MASFSHR00044OLIVE",
+   "AW26MASFSHR00044WHITE",
+   "AW26MASFSHR00044WINE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 25.39999999999999,
+   "waist": 36.8,
+   "shoulder": 11.100000000000001
+  },
+  "fit_type": "oversized",
+  "fit_type_inferred": true,
+  "fabric": "cotton_poplin",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": true,
+  "short_name": "Oversized Shirt",
+  "name": "SF Jeans Oversized Shirt",
+  "category_label": "Shirts",
+  "tags": [
+   "casual",
+   "vacation"
+  ],
+  "price": 1499,
+  "fit_feedback": null,
+  "app": true,
+  "eans": [
+   "8909429801453",
+   "8909429801439",
+   "8909429801422",
+   "8909429801415",
+   "8909429801446"
+  ],
+  "barcode": "8909429801422",
+  "fabric_composition": "100% cotton poplin",
+  "care": "Machine wash cold, iron medium",
+  "description": "Oversized Shirt by SF Jeans from the Pantaloons AW-26 range. Deliberately roomy, drop-shoulder silhouette designed to be worn loose. Fabric (assumed - not in the AW-26 measurement file): 100% cotton poplin. Care: Machine wash cold, iron medium.",
+  "aw26_id": "AW26MASFSHR00044BLACK"
+ },
+ {
+  "id": "PF-MTS-003",
+  "option": "AW26MASFTST00084BROWN",
+  "style_code": "AW26MASFTST00084",
+  "aw26_category": "T-Shirts",
+  "aw26_category_code": "TST",
+  "brand": "SF Jeans",
+  "category": "mens_tshirt",
+  "gender": "male",
+  "group": "top_knit",
+  "regions": [
+   "chest",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909629114094",
+    "measurements": {
+     "chest": 106.7,
+     "shoulder": 54.6,
+     "length": 64.8
+    },
+    "chart": {
+     "chest": 86.4,
+     "shoulder": 37.7
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909629114070",
+    "measurements": {
+     "chest": 111.8,
+     "shoulder": 57.2,
+     "length": 66.7
+    },
+    "chart": {
+     "chest": 91.4,
+     "shoulder": 39.0
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909629114063",
+    "measurements": {
+     "chest": 116.8,
+     "shoulder": 59.7,
+     "length": 68.6
+    },
+    "chart": {
+     "chest": 96.5,
+     "shoulder": 40.3
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909629114056",
+    "measurements": {
+     "chest": 121.9,
+     "shoulder": 62.2,
+     "length": 70.5
+    },
+    "chart": {
+     "chest": 101.6,
+     "shoulder": 41.5
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909629114087",
+    "measurements": {
+     "chest": 127.0,
+     "shoulder": 64.8,
+     "length": 72.4
+    },
+    "chart": {
+     "chest": 106.7,
+     "shoulder": 42.8
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Brown",
+  "colour_hex": "#7a5236",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1274572-32804966.jpg?w=1000&h=1000",
+  "n_colours": 3,
+  "colour_options": [
+   "AW26MASFTST00084BROWN",
+   "AW26MASFTST00085WHITE",
+   "AW26MASFTST00087OFFWHITE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 20.299999999999997,
+   "shoulder": 19.400000000000006
+  },
+  "fit_type": "oversized",
+  "fit_type_inferred": true,
+  "fabric": "cotton_jersey",
+  "stretch": 0.12,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Oversized T-Shirt",
+  "name": "SF Jeans Oversized T-Shirt",
+  "category_label": "T-Shirts & Polos",
+  "tags": [
+   "streetwear"
+  ],
+  "price": 799,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.04,
+   "good": 0.647,
+   "too_large": 0.313
+  },
+  "app": true,
+  "eans": [
+   "8909629114094",
+   "8909629114070",
+   "8909629114063",
+   "8909629114056",
+   "8909629114087"
+  ],
+  "barcode": "8909629114063",
+  "fabric_composition": "100% cotton single jersey knit",
+  "care": "Machine wash cold, wash inside out",
+  "description": "Oversized T-Shirt by SF Jeans from the Pantaloons AW-26 range. Deliberately roomy, drop-shoulder silhouette designed to be worn loose. Fabric (assumed - not in the AW-26 measurement file): 100% cotton single jersey knit. Care: Machine wash cold, wash inside out.",
+  "aw26_id": "AW26MASFTST00084BROWN"
+ },
+ {
+  "id": "PF-WDR-002",
+  "option": "AW26WWANDNJ00001JETBLACK",
+  "style_code": "AW26WWANDNJ00001",
+  "aw26_category": "Dresses",
+  "aw26_category_code": "DNJ",
+  "brand": "Annabelle",
+  "category": "womens_dress",
+  "gender": "female",
+  "group": "dress",
+  "regions": [
+   "chest",
+   "waist",
+   "hip"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429989977",
+    "measurements": {
+     "chest": 71.1,
+     "waist": 67.3,
+     "hip": 91.4,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429989953",
+    "measurements": {
+     "chest": 76.2,
+     "waist": 72.4,
+     "hip": 96.5,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429989946",
+    "measurements": {
+     "chest": 81.3,
+     "waist": 77.5,
+     "hip": 101.6,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429989939",
+    "measurements": {
+     "chest": 86.4,
+     "waist": 82.6,
+     "hip": 106.7,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429989960",
+    "measurements": {
+     "chest": 92.7,
+     "waist": 88.9,
+     "hip": 113.0,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909429989984",
+    "measurements": {
+     "chest": 100.3,
+     "waist": 96.5,
+     "hip": 120.7,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Jet Black",
+  "colour_hex": "#1f1f1f",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1246797-31812167.jpg?w=1000&h=1000",
+  "n_colours": 1,
+  "colour_options": [
+   "AW26WWANDNJ00001JETBLACK"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": -12.700000000000003,
+   "waist": -5.100000000000001,
+   "hip": 2.5
+  },
+  "fit_type": "slim",
+  "fit_type_inferred": true,
+  "fabric": "stretch_jersey",
+  "stretch": 0.35,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Slim Fit Dress",
+  "name": "Annabelle Slim Fit Dress",
+  "category_label": "Dresses",
+  "tags": [
+   "party"
+  ],
+  "price": 1699,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.033,
+   "good": 0.867,
+   "too_large": 0.1
+  },
+  "app": true,
+  "eans": [
+   "8909429989977",
+   "8909429989953",
+   "8909429989946",
+   "8909429989939",
+   "8909429989960",
+   "8909429989984"
+  ],
+  "barcode": "8909429989939",
+  "fabric_composition": "92% viscose, 8% elastane stretch jersey",
+  "care": "Gentle wash, dry flat",
+  "description": "Slim Fit Dress by Annabelle from the Pantaloons AW-26 range. Cut close to the body with tapered side seams for a sharp, tailored silhouette. Fabric (assumed - not in the AW-26 measurement file): 92% viscose, 8% elastane stretch jersey. Care: Gentle wash, dry flat.",
+  "aw26_id": "AW26WWANDNJ00001JETBLACK"
+ },
+ {
+  "id": "PF-WDR-001",
+  "option": "AW26WWANDNJ00004OMPHALODES",
+  "style_code": "AW26WWANDNJ00004",
+  "aw26_category": "Dresses",
+  "aw26_category_code": "DNJ",
+  "brand": "Annabelle",
+  "category": "womens_dress",
+  "gender": "female",
+  "group": "dress",
+  "regions": [
+   "chest",
+   "waist",
+   "hip"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429755589",
+    "measurements": {
+     "chest": 76.2,
+     "waist": 62.2,
+     "hip": 100.3,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429755565",
+    "measurements": {
+     "chest": 81.3,
+     "waist": 67.3,
+     "hip": 105.4,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429755558",
+    "measurements": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "hip": 110.5,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429755541",
+    "measurements": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 115.6,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429755572",
+    "measurements": {
+     "chest": 97.8,
+     "waist": 84.5,
+     "hip": 122.6,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909429755596",
+    "measurements": {
+     "chest": 105.4,
+     "waist": 92.7,
+     "hip": 131.4,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Omphalodes",
+  "colour_hex": "#a9c6e3",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1240124-31538405.jpg?w=1000&h=1000",
+  "n_colours": 1,
+  "colour_options": [
+   "AW26WWANDNJ00004OMPHALODES"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": -7.600000000000001,
+   "waist": -10.099999999999994,
+   "hip": 11.399999999999999
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "stretch_jersey",
+  "stretch": 0.35,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Dress",
+  "name": "Annabelle Regular Fit Dress",
+  "category_label": "Dresses",
+  "tags": [
+   "party",
+   "casual"
+  ],
+  "price": 1999,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.067,
+   "good": 0.863,
+   "too_large": 0.07
+  },
+  "app": true,
+  "eans": [
+   "8909429755589",
+   "8909429755565",
+   "8909429755558",
+   "8909429755541",
+   "8909429755572",
+   "8909429755596"
+  ],
+  "barcode": "8909429755541",
+  "fabric_composition": "92% viscose, 8% elastane stretch jersey",
+  "care": "Gentle wash, dry flat",
+  "description": "Regular Fit Dress by Annabelle from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 92% viscose, 8% elastane stretch jersey. Care: Gentle wash, dry flat.",
+  "aw26_id": "AW26WWANDNJ00004OMPHALODES"
+ },
+ {
+  "id": "PF-WTP-003",
+  "option": "AW26WWANTKN00001CLOUDDANCER",
+  "style_code": "AW26WWANTKN00001",
+  "aw26_category": "Tops",
+  "aw26_category_code": "TKN",
+  "brand": "Annabelle",
+  "category": "womens_top",
+  "gender": "female",
+  "group": "top_knit",
+  "regions": [
+   "chest",
+   "waist",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429755459",
+    "measurements": {
+     "chest": 76.2,
+     "waist": 64.8,
+     "shoulder": 33.7,
+     "length": 56.5
+    },
+    "chart": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "shoulder": 33.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429755435",
+    "measurements": {
+     "chest": 81.3,
+     "waist": 69.9,
+     "shoulder": 34.9,
+     "length": 58.4
+    },
+    "chart": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "shoulder": 35.1
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429755428",
+    "measurements": {
+     "chest": 86.4,
+     "waist": 74.9,
+     "shoulder": 36.2,
+     "length": 58.4
+    },
+    "chart": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "shoulder": 36.4
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429755411",
+    "measurements": {
+     "chest": 91.4,
+     "waist": 80.0,
+     "shoulder": 37.5,
+     "length": 60.3
+    },
+    "chart": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "shoulder": 37.7
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429755442",
+    "measurements": {
+     "chest": 97.8,
+     "waist": 87.0,
+     "shoulder": 39.1,
+     "length": 60.3
+    },
+    "chart": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "shoulder": 38.9
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909429755466",
+    "measurements": {
+     "chest": 105.4,
+     "waist": 95.2,
+     "shoulder": 41.0,
+     "length": 62.2
+    },
+    "chart": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "shoulder": 40.2
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Cloud Dancer",
+  "colour_hex": "#e9e6df",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1238015-31462013.jpg?w=1000&h=1000",
+  "n_colours": 2,
+  "colour_options": [
+   "AW26WWANTKN00001CLOUDDANCER",
+   "AW26WWANTKN00017CLOUDDANCER"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": -7.600000000000001,
+   "waist": -7.599999999999994,
+   "shoulder": -0.19999999999999574
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "stretch_jersey",
+  "stretch": 0.35,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Top",
+  "name": "Annabelle Regular Fit Top",
+  "category_label": "Tops",
+  "tags": [
+   "office",
+   "smart casual"
+  ],
+  "price": 1299,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.073,
+   "good": 0.773,
+   "too_large": 0.153
+  },
+  "app": true,
+  "eans": [
+   "8909429755459",
+   "8909429755435",
+   "8909429755428",
+   "8909429755411",
+   "8909429755442",
+   "8909429755466"
+  ],
+  "barcode": "8909429755411",
+  "fabric_composition": "92% viscose, 8% elastane stretch jersey",
+  "care": "Gentle wash, dry flat",
+  "description": "Regular Fit Top by Annabelle from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 92% viscose, 8% elastane stretch jersey. Care: Gentle wash, dry flat.",
+  "aw26_id": "AW26WWANTKN00001CLOUDDANCER"
+ },
+ {
+  "id": "PF-WTP-005",
+  "option": "AW26WWANTKN00021CHICORYCOFFEE",
+  "style_code": "AW26WWANTKN00021",
+  "aw26_category": "Tops",
+  "aw26_category_code": "TKN",
+  "brand": "Annabelle",
+  "category": "womens_top",
+  "gender": "female",
+  "group": "top_knit",
+  "regions": [
+   "chest",
+   "waist"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909629152041",
+    "measurements": {
+     "chest": 76.2,
+     "waist": 68.6,
+     "length": 55.9
+    },
+    "chart": {
+     "chest": 83.8,
+     "waist": 72.4
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909629152027",
+    "measurements": {
+     "chest": 81.3,
+     "waist": 73.7,
+     "length": 57.1
+    },
+    "chart": {
+     "chest": 88.9,
+     "waist": 77.5
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909629152010",
+    "measurements": {
+     "chest": 86.4,
+     "waist": 78.7,
+     "length": 58.4
+    },
+    "chart": {
+     "chest": 94.0,
+     "waist": 82.5
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909629152003",
+    "measurements": {
+     "chest": 91.4,
+     "waist": 83.8,
+     "length": 59.7
+    },
+    "chart": {
+     "chest": 99.1,
+     "waist": 87.6
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909629152034",
+    "measurements": {
+     "chest": 97.8,
+     "waist": 90.8,
+     "length": 62.2
+    },
+    "chart": {
+     "chest": 105.4,
+     "waist": 94.6
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909629152058",
+    "measurements": {
+     "chest": 105.4,
+     "waist": 99.1,
+     "length": 64.8
+    },
+    "chart": {
+     "chest": 113.0,
+     "waist": 102.2
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Chicory Coffee",
+  "colour_hex": "#7a5c46",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1267645-32584745.jpg?w=1000&h=1000",
+  "n_colours": 2,
+  "colour_options": [
+   "AW26WWANTKN00021CHICORYCOFFEE",
+   "AW26WWANTKN00021DARKOLIVE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": -7.600000000000001,
+   "waist": -3.799999999999997
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "stretch_jersey",
+  "stretch": 0.35,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Top",
+  "name": "Annabelle Regular Fit Top",
+  "category_label": "Tops",
+  "tags": [
+   "casual",
+   "party"
+  ],
+  "price": 999,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.003,
+   "good": 0.907,
+   "too_large": 0.09
+  },
+  "app": true,
+  "eans": [
+   "8909629152041",
+   "8909629152027",
+   "8909629152010",
+   "8909629152003",
+   "8909629152034",
+   "8909629152058"
+  ],
+  "barcode": "8909629152003",
+  "fabric_composition": "92% viscose, 8% elastane stretch jersey",
+  "care": "Gentle wash, dry flat",
+  "description": "Regular Fit Top by Annabelle from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 92% viscose, 8% elastane stretch jersey. Care: Gentle wash, dry flat.",
+  "aw26_id": "AW26WWANTKN00021CHICORYCOFFEE"
+ },
+ {
+  "id": "PF-WDR-003",
+  "option": "AW26WWHODNJ00011ECRU",
+  "style_code": "AW26WWHODNJ00011",
+  "aw26_category": "Dresses",
+  "aw26_category_code": "DNJ",
+  "brand": "Honey",
+  "category": "womens_dress",
+  "gender": "female",
+  "group": "dress",
+  "regions": [
+   "chest",
+   "waist",
+   "hip"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429789515",
+    "measurements": {
+     "chest": 88.9,
+     "waist": 90.2,
+     "hip": 106.7,
+     "length": 116.8
+    },
+    "chart": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429789492",
+    "measurements": {
+     "chest": 94.0,
+     "waist": 95.3,
+     "hip": 111.8,
+     "length": 116.8
+    },
+    "chart": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429789485",
+    "measurements": {
+     "chest": 99.1,
+     "waist": 100.3,
+     "hip": 116.8,
+     "length": 116.8
+    },
+    "chart": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429789478",
+    "measurements": {
+     "chest": 104.1,
+     "waist": 105.4,
+     "hip": 121.9,
+     "length": 116.8
+    },
+    "chart": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429789508",
+    "measurements": {
+     "chest": 110.5,
+     "waist": 112.4,
+     "hip": 129.5,
+     "length": 116.8
+    },
+    "chart": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Ecru",
+  "colour_hex": "#e8e0cc",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1242298-31612197.jpg?w=1000&h=1000",
+  "n_colours": 1,
+  "colour_options": [
+   "AW26WWHODNJ00011ECRU"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 5.099999999999994,
+   "waist": 17.799999999999997,
+   "hip": 17.799999999999997
+  },
+  "fit_type": "relaxed",
+  "fit_type_inferred": true,
+  "fabric": "cotton_jersey",
+  "stretch": 0.12,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Relaxed Fit Dress",
+  "name": "Honey Relaxed Fit Dress",
+  "category_label": "Dresses",
+  "tags": [
+   "casual",
+   "office"
+  ],
+  "price": 1799,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.137,
+   "good": 0.717,
+   "too_large": 0.147
+  },
+  "app": true,
+  "eans": [
+   "8909429789515",
+   "8909429789492",
+   "8909429789485",
+   "8909429789478",
+   "8909429789508"
+  ],
+  "barcode": "8909429789485",
+  "fabric_composition": "100% cotton single jersey knit",
+  "care": "Machine wash cold, wash inside out",
+  "description": "Relaxed Fit Dress by Honey from the Pantaloons AW-26 range. Generous, easy cut with extra room through the body for all-day comfort. Fabric (assumed - not in the AW-26 measurement file): 100% cotton single jersey knit. Care: Machine wash cold, wash inside out.",
+  "aw26_id": "AW26WWHODNJ00011ECRU"
+ },
+ {
+  "id": "PF-WDR-004",
+  "option": "AW26WWHODNJ00024VERTIVERGREEN",
+  "style_code": "AW26WWHODNJ00024",
+  "aw26_category": "Dresses",
+  "aw26_category_code": "DNJ",
+  "brand": "Honey",
+  "category": "womens_dress",
+  "gender": "female",
+  "group": "dress",
+  "regions": [
+   "chest",
+   "waist",
+   "hip"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429889673",
+    "measurements": {
+     "chest": 106.7,
+     "waist": 55.9,
+     "hip": 101.6,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429889659",
+    "measurements": {
+     "chest": 116.8,
+     "waist": 61.0,
+     "hip": 111.8,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429889642",
+    "measurements": {
+     "chest": 127.0,
+     "waist": 66.0,
+     "hip": 121.9,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429889635",
+    "measurements": {
+     "chest": 137.2,
+     "waist": 71.1,
+     "hip": 132.1,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429889666",
+    "measurements": {
+     "chest": 149.9,
+     "waist": 78.1,
+     "hip": 144.8,
+     "length": 119.4
+    },
+    "chart": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Vertivergreen",
+  "colour_hex": "#2f7d4f",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1246814-31811941.jpg?w=1000&h=1000",
+  "n_colours": 1,
+  "colour_options": [
+   "AW26WWHODNJ00024VERTIVERGREEN"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 33.0,
+   "waist": -16.5,
+   "hip": 22.80000000000001
+  },
+  "fit_type": "oversized",
+  "fit_type_inferred": true,
+  "fabric": "poly_crepe",
+  "stretch": 0.02,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Oversized Dress",
+  "name": "Honey Oversized Dress",
+  "category_label": "Dresses",
+  "tags": [
+   "vacation"
+  ],
+  "price": 2199,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.403,
+   "good": 0.237,
+   "too_large": 0.36
+  },
+  "app": true,
+  "eans": [
+   "8909429889673",
+   "8909429889659",
+   "8909429889642",
+   "8909429889635",
+   "8909429889666"
+  ],
+  "barcode": "8909429889642",
+  "fabric_composition": "100% polyester crepe",
+  "care": "Gentle wash, low iron",
+  "description": "Oversized Dress by Honey from the Pantaloons AW-26 range. Deliberately roomy, drop-shoulder silhouette designed to be worn loose. Fabric (assumed - not in the AW-26 measurement file): 100% polyester crepe. Care: Gentle wash, low iron.",
+  "aw26_id": "AW26WWHODNJ00024VERTIVERGREEN"
+ },
+ {
+  "id": "PF-WTP-001",
+  "option": "AW26WWHOFKN00022JETBLACK",
+  "style_code": "AW26WWHOFKN00022",
+  "aw26_category": "Tops",
+  "aw26_category_code": "FKN",
+  "brand": "Honey",
+  "category": "womens_top",
+  "gender": "female",
+  "group": "top_knit",
+  "regions": [
+   "chest",
+   "waist",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429826395",
+    "measurements": {
+     "chest": 61.0,
+     "waist": 61.0,
+     "shoulder": 27.9,
+     "length": 53.3
+    },
+    "chart": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "shoulder": 33.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429826371",
+    "measurements": {
+     "chest": 66.0,
+     "waist": 66.0,
+     "shoulder": 29.2,
+     "length": 54.6
+    },
+    "chart": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "shoulder": 35.1
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429826364",
+    "measurements": {
+     "chest": 71.1,
+     "waist": 71.1,
+     "shoulder": 30.5,
+     "length": 55.9
+    },
+    "chart": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "shoulder": 36.4
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429826357",
+    "measurements": {
+     "chest": 76.2,
+     "waist": 76.2,
+     "shoulder": 31.8,
+     "length": 57.2
+    },
+    "chart": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "shoulder": 37.7
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429826388",
+    "measurements": {
+     "chest": 82.5,
+     "waist": 82.5,
+     "shoulder": 33.4,
+     "length": 59.7
+    },
+    "chart": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "shoulder": 38.9
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Jet Black",
+  "colour_hex": "#1f1f1f",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1267651-32584423.jpg?w=1000&h=1000",
+  "n_colours": 2,
+  "colour_options": [
+   "AW26WWHOFKN00022JETBLACK",
+   "AW26WWHOFKN00022WHITE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": -22.900000000000006,
+   "waist": -11.400000000000006,
+   "shoulder": -5.900000000000002
+  },
+  "fit_type": "slim",
+  "fit_type_inferred": true,
+  "fabric": "stretch_jersey",
+  "stretch": 0.35,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Slim Fit Top",
+  "name": "Honey Slim Fit Top",
+  "category_label": "Tops",
+  "tags": [
+   "casual"
+  ],
+  "price": 799,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.123,
+   "good": 0.827,
+   "too_large": 0.05
+  },
+  "app": true,
+  "eans": [
+   "8909429826395",
+   "8909429826371",
+   "8909429826364",
+   "8909429826357",
+   "8909429826388"
+  ],
+  "barcode": "8909429826364",
+  "fabric_composition": "92% viscose, 8% elastane stretch jersey",
+  "care": "Gentle wash, dry flat",
+  "description": "Slim Fit Top by Honey from the Pantaloons AW-26 range. Cut close to the body with tapered side seams for a sharp, tailored silhouette. Fabric (assumed - not in the AW-26 measurement file): 92% viscose, 8% elastane stretch jersey. Care: Gentle wash, dry flat.",
+  "aw26_id": "AW26WWHOFKN00022JETBLACK"
+ },
+ {
+  "id": "PF-WTP-002",
+  "option": "AW26WWHOTKN00111FORESTNIGHT",
+  "style_code": "AW26WWHOTKN00111",
+  "aw26_category": "T-Shirts",
+  "aw26_category_code": "TKN",
+  "brand": "Honey",
+  "category": "womens_top",
+  "gender": "female",
+  "group": "top_knit",
+  "regions": [
+   "chest",
+   "waist",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909629011249",
+    "measurements": {
+     "chest": 96.5,
+     "waist": 96.5,
+     "shoulder": 41.9,
+     "length": 56.5
+    },
+    "chart": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "shoulder": 33.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909629011225",
+    "measurements": {
+     "chest": 101.6,
+     "waist": 101.6,
+     "shoulder": 44.5,
+     "length": 58.4
+    },
+    "chart": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "shoulder": 35.1
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909629011218",
+    "measurements": {
+     "chest": 106.7,
+     "waist": 106.7,
+     "shoulder": 47.0,
+     "length": 58.4
+    },
+    "chart": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "shoulder": 36.4
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909629011201",
+    "measurements": {
+     "chest": 111.8,
+     "waist": 111.8,
+     "shoulder": 49.5,
+     "length": 60.3
+    },
+    "chart": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "shoulder": 37.7
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909629011232",
+    "measurements": {
+     "chest": 118.1,
+     "waist": 119.4,
+     "shoulder": 52.7,
+     "length": 60.3
+    },
+    "chart": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "shoulder": 38.9
+    },
+    "index": 4
+   },
+   {
+    "label": "2XL",
+    "ean": "8909629021996",
+    "measurements": {
+     "chest": 125.7,
+     "waist": 128.3,
+     "shoulder": 56.5,
+     "length": 62.2
+    },
+    "chart": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "shoulder": 40.2
+    },
+    "index": 5
+   },
+   {
+    "label": "3XL",
+    "ean": "8909629021989",
+    "measurements": {
+     "chest": 133.4,
+     "waist": 137.2,
+     "shoulder": 60.3,
+     "length": 62.2
+    },
+    "chart": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "shoulder": 41.5
+    },
+    "index": 6
+   }
+  ],
+  "colour": "Forest Night",
+  "colour_hex": "#2f4f3a",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1246820-31829574.jpg?w=1000&h=1000",
+  "n_colours": 3,
+  "colour_options": [
+   "AW26WWHOTKN00111FORESTNIGHT",
+   "AW26WWHOTKN00111JETBLACK",
+   "AW26WWHOTKN00111WHISPERWHITE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 12.700000000000003,
+   "waist": 24.200000000000003,
+   "shoulder": 11.799999999999997
+  },
+  "fit_type": "relaxed",
+  "fit_type_inferred": true,
+  "fabric": "viscose_elastane",
+  "stretch": 0.07,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Relaxed Fit Top",
+  "name": "Honey Relaxed Fit Top",
+  "category_label": "Tops",
+  "tags": [
+   "casual",
+   "basics"
+  ],
+  "price": 699,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.097,
+   "good": 0.607,
+   "too_large": 0.297
+  },
+  "app": true,
+  "eans": [
+   "8909629011249",
+   "8909629011225",
+   "8909629011218",
+   "8909629011201",
+   "8909629011232",
+   "8909629021996",
+   "8909629021989"
+  ],
+  "barcode": "8909629011201",
+  "fabric_composition": "95% viscose, 5% elastane",
+  "care": "Gentle wash",
+  "description": "Relaxed Fit Top by Honey from the Pantaloons AW-26 range. Generous, easy cut with extra room through the body for all-day comfort. Fabric (assumed - not in the AW-26 measurement file): 95% viscose, 5% elastane. Care: Gentle wash.",
+  "aw26_id": "AW26WWHOTKN00111FORESTNIGHT"
+ },
+ {
+  "id": "PF-WTP-004",
+  "option": "AW26WWHOTWV00031OLIVENIGHT",
+  "style_code": "AW26WWHOTWV00031",
+  "aw26_category": "Tops",
+  "aw26_category_code": "TWV",
+  "brand": "Honey",
+  "category": "womens_top",
+  "gender": "female",
+  "group": "top_knit",
+  "regions": [
+   "chest",
+   "shoulder"
+  ],
+  "sizes": [
+   {
+    "label": "XS",
+    "ean": "8909429751710",
+    "measurements": {
+     "chest": 106.7,
+     "shoulder": 33.7,
+     "length": 56.5
+    },
+    "chart": {
+     "chest": 83.8,
+     "shoulder": 33.9
+    },
+    "index": 0
+   },
+   {
+    "label": "S",
+    "ean": "8909429751697",
+    "measurements": {
+     "chest": 111.8,
+     "shoulder": 35.6,
+     "length": 58.4
+    },
+    "chart": {
+     "chest": 88.9,
+     "shoulder": 35.1
+    },
+    "index": 1
+   },
+   {
+    "label": "M",
+    "ean": "8909429751680",
+    "measurements": {
+     "chest": 116.8,
+     "shoulder": 37.5,
+     "length": 58.4
+    },
+    "chart": {
+     "chest": 94.0,
+     "shoulder": 36.4
+    },
+    "index": 2
+   },
+   {
+    "label": "L",
+    "ean": "8909429751673",
+    "measurements": {
+     "chest": 121.9,
+     "shoulder": 38.7,
+     "length": 60.3
+    },
+    "chart": {
+     "chest": 99.1,
+     "shoulder": 37.7
+    },
+    "index": 3
+   },
+   {
+    "label": "XL",
+    "ean": "8909429751703",
+    "measurements": {
+     "chest": 128.3,
+     "shoulder": 40.3,
+     "length": 60.3
+    },
+    "chart": {
+     "chest": 105.4,
+     "shoulder": 38.9
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Olive Night",
+  "colour_hex": "#6b7a3a",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1242330-31612068.jpg?w=1000&h=1000",
+  "n_colours": 1,
+  "colour_options": [
+   "AW26WWHOTWV00031OLIVENIGHT"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "chest": 22.89999999999999,
+   "shoulder": 1.0
+  },
+  "fit_type": "oversized",
+  "fit_type_inferred": true,
+  "fabric": "viscose_elastane",
+  "stretch": 0.07,
+  "fabric_inferred": true,
+  "new_arrival": true,
+  "short_name": "Oversized Top",
+  "name": "Honey Oversized Top",
+  "category_label": "Tops",
+  "tags": [
+   "casual"
+  ],
+  "price": 1199,
+  "fit_feedback": null,
+  "app": true,
+  "eans": [
+   "8909429751710",
+   "8909429751697",
+   "8909429751680",
+   "8909429751673",
+   "8909429751703"
+  ],
+  "barcode": "8909429751680",
+  "fabric_composition": "95% viscose, 5% elastane",
+  "care": "Gentle wash",
+  "description": "Oversized Top by Honey from the Pantaloons AW-26 range. Deliberately roomy, drop-shoulder silhouette designed to be worn loose. Fabric (assumed - not in the AW-26 measurement file): 95% viscose, 5% elastane. Care: Gentle wash.",
+  "aw26_id": "AW26WWHOTWV00031OLIVENIGHT"
+ },
+ {
+  "id": "PF-WJN-004",
+  "option": "AW26WWP8JEN00011BIGDIPPER",
+  "style_code": "AW26WWP8JEN00011",
+  "aw26_category": "Jeans",
+  "aw26_category_code": "JEN",
+  "brand": "People",
+  "category": "womens_jeans",
+  "gender": "female",
+  "group": "bottom",
+  "regions": [
+   "waist",
+   "hip",
+   "inseam"
+  ],
+  "sizes": [
+   {
+    "label": "26",
+    "ean": "8909629143377",
+    "measurements": {
+     "waist": 69.9,
+     "hip": 96.5,
+     "inseam": 74.9
+    },
+    "chart": {
+     "waist": 66.0,
+     "hip": 86.4,
+     "inseam": 83.8
+    },
+    "index": 0
+   },
+   {
+    "label": "28",
+    "ean": "8909629143384",
+    "measurements": {
+     "waist": 74.9,
+     "hip": 101.6,
+     "inseam": 74.9
+    },
+    "chart": {
+     "waist": 71.1,
+     "hip": 91.4,
+     "inseam": 83.8
+    },
+    "index": 1
+   },
+   {
+    "label": "30",
+    "ean": "8909629143391",
+    "measurements": {
+     "waist": 80.0,
+     "hip": 106.7,
+     "inseam": 74.9
+    },
+    "chart": {
+     "waist": 76.2,
+     "hip": 96.5,
+     "inseam": 83.8
+    },
+    "index": 2
+   },
+   {
+    "label": "32",
+    "ean": "8909629143407",
+    "measurements": {
+     "waist": 85.1,
+     "hip": 111.8,
+     "inseam": 74.9
+    },
+    "chart": {
+     "waist": 81.3,
+     "hip": 101.6,
+     "inseam": 83.8
+    },
+    "index": 3
+   },
+   {
+    "label": "34",
+    "ean": "8909629143414",
+    "measurements": {
+     "waist": 90.2,
+     "hip": 116.8,
+     "inseam": 74.9
+    },
+    "chart": {
+     "waist": 86.4,
+     "hip": 106.7,
+     "inseam": 83.8
+    },
+    "index": 4
+   }
+  ],
+  "colour": "Big Dipper",
+  "colour_hex": "#3b4a6b",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1267880-32598989.jpg?w=1000&h=1000",
+  "n_colours": 6,
+  "colour_options": [
+   "AW26WWP8JEN00011BIGDIPPER",
+   "AW26WWP8JEN00014BLUEGLOW",
+   "AW26WWP8JEN00015BLUEGLOW",
+   "AW26WWP8JEN00015MOONLITOCEAN",
+   "AW26WWP8JEN00015ORIONBLUE",
+   "AW26WWP8JEN00019MOONLITOCEAN"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "waist": 3.799999999999997,
+   "hip": 10.199999999999989,
+   "inseam": -8.899999999999991
+  },
+  "fit_type": "oversized",
+  "fit_type_inferred": true,
+  "fabric": "rigid_denim",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": true,
+  "short_name": "Oversized Jeans",
+  "name": "People Oversized Jeans",
+  "category_label": "Jeans",
+  "tags": [
+   "denim"
+  ],
+  "price": 2099,
+  "fit_feedback": null,
+  "app": true,
+  "eans": [
+   "8909629143377",
+   "8909629143384",
+   "8909629143391",
+   "8909629143407",
+   "8909629143414"
+  ],
+  "barcode": "8909629143391",
+  "fabric_composition": "100% cotton denim",
+  "care": "Wash inside out, cold",
+  "description": "Oversized Jeans by People from the Pantaloons AW-26 range. Deliberately roomy, drop-shoulder silhouette designed to be worn loose. Fabric (assumed - not in the AW-26 measurement file): 100% cotton denim. Care: Wash inside out, cold.",
+  "aw26_id": "AW26WWP8JEN00011BIGDIPPER"
+ },
+ {
+  "id": "PF-WJN-002",
+  "option": "AW26WWSFJEN00004DARKSTONE",
+  "style_code": "AW26WWSFJEN00004",
+  "aw26_category": "Jeans",
+  "aw26_category_code": "JEN",
+  "brand": "SF Jeans",
+  "category": "womens_jeans",
+  "gender": "female",
+  "group": "bottom",
+  "regions": [
+   "waist",
+   "hip",
+   "inseam"
+  ],
+  "sizes": [
+   {
+    "label": "26",
+    "ean": "8909429743593",
+    "measurements": {
+     "waist": 68.6,
+     "hip": 92.7,
+     "inseam": 68.6,
+     "length": 99.1
+    },
+    "chart": {
+     "waist": 66.0,
+     "hip": 88.9,
+     "inseam": 78.7
+    },
+    "index": 0
+   },
+   {
+    "label": "28",
+    "ean": "8909429743609",
+    "measurements": {
+     "waist": 73.7,
+     "hip": 97.8,
+     "inseam": 68.6,
+     "length": 99.7
+    },
+    "chart": {
+     "waist": 71.1,
+     "hip": 94.0,
+     "inseam": 78.7
+    },
+    "index": 1
+   },
+   {
+    "label": "30",
+    "ean": "8909429743616",
+    "measurements": {
+     "waist": 78.7,
+     "hip": 102.9,
+     "inseam": 68.6,
+     "length": 100.3
+    },
+    "chart": {
+     "waist": 76.2,
+     "hip": 99.1,
+     "inseam": 78.7
+    },
+    "index": 2
+   },
+   {
+    "label": "32",
+    "ean": "8909429743623",
+    "measurements": {
+     "waist": 83.8,
+     "hip": 108.0,
+     "inseam": 68.6,
+     "length": 101.0
+    },
+    "chart": {
+     "waist": 81.3,
+     "hip": 104.1,
+     "inseam": 78.7
+    },
+    "index": 3
+   },
+   {
+    "label": "34",
+    "ean": "8909429743630",
+    "measurements": {
+     "waist": 88.9,
+     "hip": 113.0,
+     "inseam": 68.6,
+     "length": 101.9
+    },
+    "chart": {
+     "waist": 86.4,
+     "hip": 111.8,
+     "inseam": 78.7
+    },
+    "index": 4
+   },
+   {
+    "label": "36",
+    "ean": "8909429743647",
+    "measurements": {
+     "waist": 94.0,
+     "hip": 118.1,
+     "inseam": 68.6,
+     "length": 102.9
+    },
+    "chart": {
+     "waist": 91.4,
+     "hip": 120.7,
+     "inseam": 78.7
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Dark Stone",
+  "colour_hex": "#8fa9c9",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1238446-31485493.jpg?w=1000&h=1000",
+  "n_colours": 2,
+  "colour_options": [
+   "AW26WWSFJEN00004DARKSTONE",
+   "AW26WWSFJEN00106DARKSTONE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "waist": 2.549999999999997,
+   "hip": 3.799999999999997,
+   "inseam": -10.100000000000009
+  },
+  "fit_type": "regular",
+  "fit_type_inferred": true,
+  "fabric": "stretch_denim",
+  "stretch": 0.18,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Regular Fit Jeans",
+  "name": "SF Jeans Regular Fit Jeans",
+  "category_label": "Jeans",
+  "tags": [
+   "denim"
+  ],
+  "price": 1899,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.03,
+   "good": 0.603,
+   "too_large": 0.367
+  },
+  "app": true,
+  "eans": [
+   "8909429743593",
+   "8909429743609",
+   "8909429743616",
+   "8909429743623",
+   "8909429743630",
+   "8909429743647"
+  ],
+  "barcode": "8909429743623",
+  "fabric_composition": "98% cotton, 2% elastane denim",
+  "care": "Wash inside out, cold, do not tumble dry",
+  "description": "Regular Fit Jeans by SF Jeans from the Pantaloons AW-26 range. Classic cut with comfortable room through the body - not too tight, not too loose. Fabric (assumed - not in the AW-26 measurement file): 98% cotton, 2% elastane denim. Care: Wash inside out, cold, do not tumble dry.",
+  "aw26_id": "AW26WWSFJEN00004DARKSTONE"
+ },
+ {
+  "id": "PF-WJN-003",
+  "option": "AW26WWSFJEN00071BLUEICE",
+  "style_code": "AW26WWSFJEN00071",
+  "aw26_category": "Jeans",
+  "aw26_category_code": "JEN",
+  "brand": "SF Jeans",
+  "category": "womens_jeans",
+  "gender": "female",
+  "group": "bottom",
+  "regions": [
+   "waist",
+   "hip",
+   "inseam"
+  ],
+  "sizes": [
+   {
+    "label": "26",
+    "ean": "8909629035740",
+    "measurements": {
+     "waist": 69.8,
+     "hip": 94.0,
+     "inseam": 68.6,
+     "length": 98.4
+    },
+    "chart": {
+     "waist": 66.0,
+     "hip": 88.9,
+     "inseam": 78.7
+    },
+    "index": 0
+   },
+   {
+    "label": "28",
+    "ean": "8909629035757",
+    "measurements": {
+     "waist": 74.9,
+     "hip": 99.1,
+     "inseam": 68.6,
+     "length": 99.1
+    },
+    "chart": {
+     "waist": 71.1,
+     "hip": 94.0,
+     "inseam": 78.7
+    },
+    "index": 1
+   },
+   {
+    "label": "30",
+    "ean": "8909629035764",
+    "measurements": {
+     "waist": 80.0,
+     "hip": 104.1,
+     "inseam": 68.6,
+     "length": 99.7
+    },
+    "chart": {
+     "waist": 76.2,
+     "hip": 99.1,
+     "inseam": 78.7
+    },
+    "index": 2
+   },
+   {
+    "label": "32",
+    "ean": "8909629035771",
+    "measurements": {
+     "waist": 85.1,
+     "hip": 109.2,
+     "inseam": 68.6,
+     "length": 100.3
+    },
+    "chart": {
+     "waist": 81.3,
+     "hip": 104.1,
+     "inseam": 78.7
+    },
+    "index": 3
+   },
+   {
+    "label": "34",
+    "ean": "8909629035788",
+    "measurements": {
+     "waist": 90.2,
+     "hip": 114.3,
+     "inseam": 68.6,
+     "length": 101.3
+    },
+    "chart": {
+     "waist": 86.4,
+     "hip": 111.8,
+     "inseam": 78.7
+    },
+    "index": 4
+   },
+   {
+    "label": "36",
+    "ean": "8909629035795",
+    "measurements": {
+     "waist": 95.2,
+     "hip": 119.4,
+     "inseam": 68.6,
+     "length": 102.2
+    },
+    "chart": {
+     "waist": 91.4,
+     "hip": 120.7,
+     "inseam": 78.7
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Blue Ice",
+  "colour_hex": "#4a6fa5",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1253688-32025731.jpg?w=1000&h=1000",
+  "n_colours": 2,
+  "colour_options": [
+   "AW26WWSFJEN00071BLUEICE",
+   "AW26WWSFLJN00002MEDIUMSTONE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "waist": 3.799999999999997,
+   "hip": 5.049999999999997,
+   "inseam": -10.100000000000009
+  },
+  "fit_type": "relaxed",
+  "fit_type_inferred": true,
+  "fabric": "rigid_denim",
+  "stretch": 0.01,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Relaxed Fit Jeans",
+  "name": "SF Jeans Relaxed Fit Jeans",
+  "category_label": "Jeans",
+  "tags": [
+   "denim"
+  ],
+  "price": 1799,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.153,
+   "good": 0.437,
+   "too_large": 0.41
+  },
+  "app": true,
+  "eans": [
+   "8909629035740",
+   "8909629035757",
+   "8909629035764",
+   "8909629035771",
+   "8909629035788",
+   "8909629035795"
+  ],
+  "barcode": "8909629035771",
+  "fabric_composition": "100% cotton denim",
+  "care": "Wash inside out, cold",
+  "description": "Relaxed Fit Jeans by SF Jeans from the Pantaloons AW-26 range. Generous, easy cut with extra room through the body for all-day comfort. Fabric (assumed - not in the AW-26 measurement file): 100% cotton denim. Care: Wash inside out, cold.",
+  "aw26_id": "AW26WWSFJEN00071BLUEICE"
+ },
+ {
+  "id": "PF-WJN-001",
+  "option": "AW26WWSFJEN00079MEDIUMSTONE",
+  "style_code": "AW26WWSFJEN00079",
+  "aw26_category": "Jeans",
+  "aw26_category_code": "JEN",
+  "brand": "SF Jeans",
+  "category": "womens_jeans",
+  "gender": "female",
+  "group": "bottom",
+  "regions": [
+   "waist",
+   "hip",
+   "inseam"
+  ],
+  "sizes": [
+   {
+    "label": "26",
+    "ean": "8909629053003",
+    "measurements": {
+     "waist": 64.8,
+     "hip": 82.6,
+     "inseam": 73.7
+    },
+    "chart": {
+     "waist": 66.0,
+     "hip": 88.9,
+     "inseam": 78.7
+    },
+    "index": 0
+   },
+   {
+    "label": "28",
+    "ean": "8909629053010",
+    "measurements": {
+     "waist": 69.9,
+     "hip": 87.6,
+     "inseam": 73.7
+    },
+    "chart": {
+     "waist": 71.1,
+     "hip": 94.0,
+     "inseam": 78.7
+    },
+    "index": 1
+   },
+   {
+    "label": "30",
+    "ean": "8909629053027",
+    "measurements": {
+     "waist": 74.9,
+     "hip": 92.7,
+     "inseam": 73.7
+    },
+    "chart": {
+     "waist": 76.2,
+     "hip": 99.1,
+     "inseam": 78.7
+    },
+    "index": 2
+   },
+   {
+    "label": "32",
+    "ean": "8909629053034",
+    "measurements": {
+     "waist": 80.0,
+     "hip": 97.8,
+     "inseam": 73.7
+    },
+    "chart": {
+     "waist": 81.3,
+     "hip": 104.1,
+     "inseam": 78.7
+    },
+    "index": 3
+   },
+   {
+    "label": "34",
+    "ean": "8909629053041",
+    "measurements": {
+     "waist": 85.1,
+     "hip": 102.9,
+     "inseam": 73.7
+    },
+    "chart": {
+     "waist": 86.4,
+     "hip": 111.8,
+     "inseam": 78.7
+    },
+    "index": 4
+   },
+   {
+    "label": "36",
+    "ean": "8909629053058",
+    "measurements": {
+     "waist": 90.2,
+     "hip": 108.0,
+     "inseam": 73.7
+    },
+    "chart": {
+     "waist": 91.4,
+     "hip": 120.7,
+     "inseam": 78.7
+    },
+    "index": 5
+   }
+  ],
+  "colour": "Medium Stone",
+  "colour_hex": "#8fa9c9",
+  "image": "https://assets.abfrlcdn.com/img/app/product/1/1263241-32466382.jpg?w=1000&h=1000",
+  "n_colours": 1,
+  "colour_options": [
+   "AW26WWSFJEN00079MEDIUMSTONE"
+  ],
+  "source": "AW-26",
+  "design_ease": {
+   "waist": -1.25,
+   "hip": -6.399999999999999,
+   "inseam": -5.0
+  },
+  "fit_type": "slim",
+  "fit_type_inferred": true,
+  "fabric": "power_stretch_denim",
+  "stretch": 0.28,
+  "fabric_inferred": true,
+  "new_arrival": false,
+  "short_name": "Slim Fit Jeans",
+  "name": "SF Jeans Slim Fit Jeans",
+  "category_label": "Jeans",
+  "tags": [
+   "denim"
+  ],
+  "price": 1999,
+  "fit_feedback": {
+   "n": 300,
+   "too_small": 0.023,
+   "good": 0.62,
+   "too_large": 0.357
+  },
+  "app": true,
+  "eans": [
+   "8909629053003",
+   "8909629053010",
+   "8909629053027",
+   "8909629053034",
+   "8909629053041",
+   "8909629053058"
+  ],
+  "barcode": "8909629053034",
+  "fabric_composition": "92% cotton, 6% polyester, 2% elastane",
+  "care": "Wash inside out, cold",
+  "description": "Slim Fit Jeans by SF Jeans from the Pantaloons AW-26 range. Cut close to the body with tapered side seams for a sharp, tailored silhouette. Fabric (assumed - not in the AW-26 measurement file): 92% cotton, 6% polyester, 2% elastane. Care: Wash inside out, cold.",
+  "aw26_id": "AW26WWSFJEN00079MEDIUMSTONE"
+ }
+]

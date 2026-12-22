@@ -1,0 +1,3839 @@
+{
+ "source": "AW-26 Meausrement required 1.xlsx",
+ "shoulder_offset_cm": {
+  "male": 4.21,
+  "female": 1.66
+ },
+ "house_size_charts": {
+  "female_top": {
+   "XXS": {
+    "chest": 77.5,
+    "waist": 57.1,
+    "hip": 85.1,
+    "shoulder_across": 34.3
+   },
+   "XS": {
+    "chest": 83.8,
+    "waist": 72.4,
+    "hip": 88.9,
+    "shoulder_across": 35.6
+   },
+   "S": {
+    "chest": 88.9,
+    "waist": 77.5,
+    "hip": 94.0,
+    "shoulder_across": 36.8
+   },
+   "M": {
+    "chest": 94.0,
+    "waist": 82.5,
+    "hip": 99.1,
+    "shoulder_across": 38.1
+   },
+   "L": {
+    "chest": 99.1,
+    "waist": 87.6,
+    "hip": 104.1,
+    "shoulder_across": 39.4
+   },
+   "XL": {
+    "chest": 105.4,
+    "waist": 94.6,
+    "hip": 111.8,
+    "shoulder_across": 40.6
+   },
+   "2XL": {
+    "chest": 113.0,
+    "waist": 102.2,
+    "hip": 120.7,
+    "shoulder_across": 41.9
+   },
+   "3XL": {
+    "chest": 120.7,
+    "waist": 109.9,
+    "hip": 129.5,
+    "shoulder_across": 43.2
+   },
+   "4XL": {
+    "chest": 125.7,
+    "waist": 118.1,
+    "hip": 130.2,
+    "shoulder_across": 43.8
+   },
+   "5XL": {
+    "chest": 133.3,
+    "waist": 125.7,
+    "hip": 138.4,
+    "shoulder_across": 45.1
+   },
+   "6XL": {
+    "chest": 141.0,
+    "waist": 133.3,
+    "hip": 147.3,
+    "shoulder_across": 46.4
+   },
+   "26": {
+    "chest": 83.8,
+    "waist": 72.4,
+    "hip": 88.9,
+    "shoulder_across": 35.6,
+    "inseam": 78.7
+   },
+   "28": {
+    "chest": 88.9,
+    "waist": 77.5,
+    "hip": 94.0,
+    "shoulder_across": 36.8,
+    "inseam": 78.7
+   },
+   "30": {
+    "chest": 94.0,
+    "waist": 82.5,
+    "hip": 99.1,
+    "shoulder_across": 38.1,
+    "inseam": 78.7
+   },
+   "32": {
+    "chest": 99.1,
+    "waist": 87.6,
+    "hip": 104.1,
+    "shoulder_across": 39.4,
+    "inseam": 78.7
+   },
+   "34": {
+    "chest": 105.4,
+    "waist": 94.6,
+    "hip": 111.8,
+    "shoulder_across": 40.6,
+    "inseam": 78.7
+   },
+   "36": {
+    "chest": 113.0,
+    "waist": 102.2,
+    "hip": 120.7,
+    "shoulder_across": 41.9,
+    "inseam": 78.7
+   },
+   "38": {
+    "chest": 120.7,
+    "waist": 109.9,
+    "hip": 129.5,
+    "shoulder_across": 43.2,
+    "inseam": 78.7
+   }
+  },
+  "male_top": {
+   "XXS": {
+    "chest": 83.8,
+    "waist": 81.3,
+    "hip": 81.3,
+    "shoulder_across": 39.4
+   },
+   "XS": {
+    "chest": 86.4,
+    "waist": 72.4,
+    "hip": 83.8,
+    "shoulder_across": 41.9
+   },
+   "S": {
+    "chest": 91.4,
+    "waist": 77.5,
+    "hip": 88.9,
+    "shoulder_across": 43.2
+   },
+   "M": {
+    "chest": 96.5,
+    "waist": 82.5,
+    "hip": 94.0,
+    "shoulder_across": 44.5
+   },
+   "L": {
+    "chest": 101.6,
+    "waist": 87.6,
+    "hip": 99.1,
+    "shoulder_across": 45.7
+   },
+   "XL": {
+    "chest": 106.7,
+    "waist": 92.7,
+    "hip": 104.1,
+    "shoulder_across": 47.0
+   },
+   "2XL": {
+    "chest": 111.8,
+    "waist": 97.8,
+    "hip": 109.2,
+    "shoulder_across": 48.3
+   },
+   "3XL": {
+    "chest": 116.8,
+    "waist": 102.9,
+    "hip": 114.3,
+    "shoulder_across": 49.5
+   },
+   "36": {
+    "chest": 86.4,
+    "waist": 72.4,
+    "hip": 83.8,
+    "shoulder_across": 41.9
+   },
+   "38": {
+    "chest": 91.4,
+    "waist": 77.5,
+    "hip": 88.9,
+    "shoulder_across": 43.2
+   },
+   "39": {
+    "chest": 94.0,
+    "waist": 80.0,
+    "hip": 91.4,
+    "shoulder_across": 43.8
+   },
+   "40": {
+    "chest": 96.5,
+    "waist": 82.5,
+    "hip": 94.0,
+    "shoulder_across": 44.5
+   },
+   "42": {
+    "chest": 101.6,
+    "waist": 87.6,
+    "hip": 99.1,
+    "shoulder_across": 45.7
+   },
+   "44": {
+    "chest": 106.7,
+    "waist": 92.7,
+    "hip": 104.1,
+    "shoulder_across": 47.0
+   },
+   "46": {
+    "chest": 111.8,
+    "waist": 97.8,
+    "hip": 109.2,
+    "shoulder_across": 48.3
+   },
+   "48": {
+    "chest": 119.4,
+    "waist": 116.8,
+    "hip": 116.8,
+    "shoulder_across": 48.3
+   }
+  },
+  "female_bottom": {
+   "XXS": {
+    "waist": 63.5,
+    "hip": 86.4,
+    "inseam": 73.7
+   },
+   "XS": {
+    "chest": 83.8,
+    "waist": 72.4,
+    "hip": 88.9,
+    "shoulder_across": 35.6,
+    "inseam": 78.7
+   },
+   "S": {
+    "chest": 88.9,
+    "waist": 77.5,
+    "hip": 94.0,
+    "shoulder_across": 36.8,
+    "inseam": 78.7
+   },
+   "M": {
+    "chest": 94.0,
+    "waist": 82.5,
+    "hip": 99.1,
+    "shoulder_across": 38.1,
+    "inseam": 78.7
+   },
+   "L": {
+    "chest": 99.1,
+    "waist": 87.6,
+    "hip": 104.1,
+    "shoulder_across": 39.4,
+    "inseam": 78.7
+   },
+   "XL": {
+    "chest": 105.4,
+    "waist": 94.6,
+    "hip": 111.8,
+    "shoulder_across": 40.6,
+    "inseam": 78.7
+   },
+   "2XL": {
+    "chest": 113.0,
+    "waist": 102.2,
+    "hip": 120.7,
+    "shoulder_across": 41.9,
+    "inseam": 78.7
+   },
+   "3XL": {
+    "chest": 120.7,
+    "waist": 109.9,
+    "hip": 129.5,
+    "shoulder_across": 43.2,
+    "inseam": 78.7
+   },
+   "24": {
+    "waist": 61.0,
+    "hip": 86.4,
+    "inseam": 73.7
+   },
+   "26": {
+    "waist": 66.0,
+    "hip": 88.9,
+    "inseam": 78.7
+   },
+   "28": {
+    "waist": 71.1,
+    "hip": 94.0,
+    "inseam": 78.7
+   },
+   "30": {
+    "waist": 76.2,
+    "hip": 99.1,
+    "inseam": 78.7
+   },
+   "32": {
+    "waist": 81.3,
+    "hip": 104.1,
+    "inseam": 78.7
+   },
+   "34": {
+    "waist": 86.4,
+    "hip": 111.8,
+    "inseam": 78.7
+   },
+   "36": {
+    "waist": 91.4,
+    "hip": 120.7,
+    "inseam": 78.7
+   },
+   "38": {
+    "waist": 96.5,
+    "hip": 129.5,
+    "inseam": 78.7
+   },
+   "40": {
+    "waist": 101.6,
+    "hip": 130.2,
+    "inseam": 78.7
+   },
+   "42": {
+    "waist": 106.7,
+    "hip": 138.4,
+    "inseam": 78.7
+   },
+   "44": {
+    "waist": 111.8,
+    "hip": 147.3,
+    "inseam": 78.7
+   }
+  },
+  "male_bottom": {
+   "XS": {
+    "waist": 72.4,
+    "hip": 83.8,
+    "inseam": 81.3
+   },
+   "S": {
+    "waist": 77.5,
+    "hip": 88.9,
+    "inseam": 81.3
+   },
+   "M": {
+    "waist": 82.5,
+    "hip": 94.0,
+    "inseam": 81.3
+   },
+   "L": {
+    "waist": 87.6,
+    "hip": 99.1,
+    "inseam": 81.3
+   },
+   "XL": {
+    "waist": 92.7,
+    "hip": 104.1,
+    "inseam": 81.3
+   },
+   "2XL": {
+    "waist": 97.8,
+    "hip": 109.2,
+    "inseam": 81.3
+   },
+   "3XL": {
+    "waist": 101.6,
+    "hip": 114.3,
+    "inseam": 81.3
+   },
+   "26": {
+    "waist": 66.0,
+    "hip": 81.3,
+    "inseam": 83.8
+   },
+   "28": {
+    "waist": 71.1,
+    "hip": 83.8,
+    "inseam": 81.3
+   },
+   "30": {
+    "waist": 76.2,
+    "hip": 88.9,
+    "inseam": 81.3
+   },
+   "32": {
+    "waist": 81.3,
+    "hip": 94.0,
+    "inseam": 81.3
+   },
+   "34": {
+    "waist": 86.4,
+    "hip": 99.1,
+    "inseam": 81.3
+   },
+   "36": {
+    "waist": 91.4,
+    "hip": 104.1,
+    "inseam": 81.3
+   },
+   "38": {
+    "waist": 96.5,
+    "hip": 109.2,
+    "inseam": 81.3
+   },
+   "40": {
+    "waist": 101.6,
+    "hip": 114.3,
+    "inseam": 81.3
+   }
+  }
+ },
+ "brand_size_charts": {
+  "female_top": {
+   "rangmanch": {
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": null
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": null
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": null
+    }
+   },
+   "akkriti": {
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": null
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": null
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": null
+    }
+   },
+   "ajile": {
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": null
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": null
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "3XL": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "hip": 129.5,
+     "shoulder_across": 43.2,
+     "inseam": null
+    }
+   },
+   "dreamz": {
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": null
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": null
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "3XL": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "hip": 129.5,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "26": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": 78.7
+    },
+    "28": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": 78.7
+    },
+    "30": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": 78.7
+    },
+    "32": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": 78.7
+    },
+    "34": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": 78.7
+    },
+    "36": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": 78.7
+    },
+    "38": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "hip": 129.5,
+     "shoulder_across": 43.2,
+     "inseam": 78.7
+    }
+   },
+   "annabelle": {
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": null
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": null
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "3XL": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "hip": 129.5,
+     "shoulder_across": 43.2,
+     "inseam": null
+    }
+   },
+   "bare denim": {
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": null
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": null
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "3XL": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "hip": 129.5,
+     "shoulder_across": 43.2,
+     "inseam": null
+    }
+   },
+   "honey": {
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": null
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": null
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "3XL": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "hip": 129.5,
+     "shoulder_across": 43.2,
+     "inseam": null
+    }
+   },
+   "sf jeans": {
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": null
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": null
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "3XL": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "hip": 129.5,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "26": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": 78.7
+    },
+    "28": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": 78.7
+    },
+    "30": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": 78.7
+    },
+    "32": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": 78.7
+    },
+    "34": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": 78.7
+    },
+    "36": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": 78.7
+    },
+    "38": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "hip": 129.5,
+     "shoulder_across": 43.2,
+     "inseam": 78.7
+    }
+   },
+   "honey curvytude": {
+    "XL": {
+     "chest": 108.0,
+     "waist": 100.3,
+     "hip": 112.4,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 105.4,
+     "hip": 117.5,
+     "shoulder_across": 41.3,
+     "inseam": null
+    },
+    "3XL": {
+     "chest": 118.1,
+     "waist": 110.5,
+     "hip": 122.6,
+     "shoulder_across": 42.5,
+     "inseam": null
+    },
+    "4XL": {
+     "chest": 125.7,
+     "waist": 118.1,
+     "hip": 130.2,
+     "shoulder_across": 43.8,
+     "inseam": null
+    },
+    "5XL": {
+     "chest": 133.3,
+     "waist": 125.7,
+     "hip": 138.4,
+     "shoulder_across": 45.1,
+     "inseam": null
+    },
+    "6XL": {
+     "chest": 141.0,
+     "waist": 133.3,
+     "hip": 147.3,
+     "shoulder_across": 46.4,
+     "inseam": null
+    }
+   },
+   "people": {
+    "XXS": {
+     "chest": 77.5,
+     "waist": 57.1,
+     "hip": 85.1,
+     "shoulder_across": 34.3,
+     "inseam": null
+    },
+    "XS": {
+     "chest": 82.5,
+     "waist": 62.2,
+     "hip": 90.2,
+     "shoulder_across": 35.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 87.6,
+     "waist": 67.3,
+     "hip": 95.2,
+     "shoulder_across": 36.8,
+     "inseam": null
+    },
+    "M": {
+     "chest": 92.7,
+     "waist": 72.4,
+     "hip": 100.3,
+     "shoulder_across": 38.1,
+     "inseam": null
+    },
+    "L": {
+     "chest": 97.8,
+     "waist": 77.5,
+     "hip": 105.4,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 102.9,
+     "waist": 82.5,
+     "hip": 110.5,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 108.0,
+     "waist": 87.6,
+     "hip": 115.6,
+     "shoulder_across": 41.9,
+     "inseam": null
+    }
+   },
+   "street 808": {
+    "XS": {
+     "chest": 82.5,
+     "waist": 62.2,
+     "hip": 90.2,
+     "shoulder_across": 35.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 87.6,
+     "waist": 67.3,
+     "hip": 95.2,
+     "shoulder_across": 36.8,
+     "inseam": null
+    },
+    "M": {
+     "chest": 92.7,
+     "waist": 72.4,
+     "hip": 100.3,
+     "shoulder_across": 38.1,
+     "inseam": null
+    },
+    "L": {
+     "chest": 97.8,
+     "waist": 77.5,
+     "hip": 105.4,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 102.9,
+     "waist": 82.5,
+     "hip": 110.5,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 108.0,
+     "waist": 87.6,
+     "hip": 115.6,
+     "shoulder_across": 41.9,
+     "inseam": null
+    }
+   },
+   "marigold lane": {
+    "XS": {
+     "chest": 81.3,
+     "waist": 66.0,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 86.4,
+     "waist": 71.1,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": null
+    },
+    "M": {
+     "chest": 91.4,
+     "waist": 76.2,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": null
+    },
+    "L": {
+     "chest": 96.5,
+     "waist": 81.3,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 101.6,
+     "waist": 86.4,
+     "hip": 109.2,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 106.7,
+     "waist": 91.4,
+     "hip": 114.3,
+     "shoulder_across": 41.9,
+     "inseam": null
+    }
+   }
+  },
+  "male_top": {
+   "byford": {
+    "S": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "M": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "L": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    },
+    "38": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "39": {
+     "chest": 94.0,
+     "waist": 80.0,
+     "hip": 91.4,
+     "shoulder_across": 43.8,
+     "inseam": null
+    },
+    "40": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "42": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "44": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "46": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    }
+   },
+   "7 alt": {
+    "36": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "38": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "40": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "42": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "44": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "46": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    },
+    "XS": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "S": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "M": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "L": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    },
+    "3XL": {
+     "chest": 116.8,
+     "waist": 102.9,
+     "hip": 114.3,
+     "shoulder_across": 49.5,
+     "inseam": null
+    }
+   },
+   "ajile": {
+    "38": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "39": {
+     "chest": 94.0,
+     "waist": 80.0,
+     "hip": 91.4,
+     "shoulder_across": 43.8,
+     "inseam": null
+    },
+    "40": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "42": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "44": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "46": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    },
+    "S": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "M": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "L": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    },
+    "36": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "XS": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": 41.9,
+     "inseam": null
+    }
+   },
+   "peregrine": {
+    "36": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "38": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "40": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "42": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "44": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "46": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    },
+    "XS": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "S": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "M": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "L": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    },
+    "3XL": {
+     "chest": 116.8,
+     "waist": 102.9,
+     "hip": 114.3,
+     "shoulder_across": 49.5,
+     "inseam": null
+    }
+   },
+   "sf jeans": {
+    "36": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "38": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "40": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "42": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "44": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "46": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    },
+    "XS": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "S": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "M": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "L": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    },
+    "3XL": {
+     "chest": 116.8,
+     "waist": 102.9,
+     "hip": 114.3,
+     "shoulder_across": 49.5,
+     "inseam": null
+    }
+   },
+   "urban ranger": {
+    "36": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "38": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "40": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "42": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "44": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "46": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    },
+    "XS": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "S": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "M": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "L": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    },
+    "3XL": {
+     "chest": 116.8,
+     "waist": 102.9,
+     "hip": 114.3,
+     "shoulder_across": 49.5,
+     "inseam": null
+    }
+   },
+   "indus route": {
+    "XS": {
+     "chest": 86.4,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "S": {
+     "chest": 91.4,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "M": {
+     "chest": 96.5,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "L": {
+     "chest": 101.6,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 106.7,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 111.8,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": 48.3,
+     "inseam": null
+    }
+   },
+   "people": {
+    "XXS": {
+     "chest": 83.8,
+     "waist": 81.3,
+     "hip": 81.3,
+     "shoulder_across": 39.4,
+     "inseam": null
+    },
+    "38": {
+     "chest": 88.9,
+     "waist": 86.4,
+     "hip": 86.4,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "39": {
+     "chest": 94.0,
+     "waist": 91.4,
+     "hip": 91.4,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "40": {
+     "chest": 99.1,
+     "waist": 96.5,
+     "hip": 96.5,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "42": {
+     "chest": 104.1,
+     "waist": 101.6,
+     "hip": 101.6,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "44": {
+     "chest": 109.2,
+     "waist": 106.7,
+     "hip": 106.7,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "46": {
+     "chest": 114.3,
+     "waist": 111.8,
+     "hip": 111.8,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "XS": {
+     "chest": 88.9,
+     "waist": 86.4,
+     "hip": 86.4,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 94.0,
+     "waist": 91.4,
+     "hip": 91.4,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "M": {
+     "chest": 99.1,
+     "waist": 96.5,
+     "hip": 96.5,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "L": {
+     "chest": 104.1,
+     "waist": 101.6,
+     "hip": 101.6,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 109.2,
+     "waist": 106.7,
+     "hip": 106.7,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 114.3,
+     "waist": 111.8,
+     "hip": 111.8,
+     "shoulder_across": 47.0,
+     "inseam": null
+    }
+   },
+   "street 808": {
+    "38": {
+     "chest": 88.9,
+     "waist": 86.4,
+     "hip": 86.4,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "39": {
+     "chest": 94.0,
+     "waist": 91.4,
+     "hip": 91.4,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "40": {
+     "chest": 99.1,
+     "waist": 96.5,
+     "hip": 96.5,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "42": {
+     "chest": 104.1,
+     "waist": 101.6,
+     "hip": 101.6,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "44": {
+     "chest": 109.2,
+     "waist": 106.7,
+     "hip": 106.7,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "46": {
+     "chest": 114.3,
+     "waist": 111.8,
+     "hip": 111.8,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "48": {
+     "chest": 119.4,
+     "waist": 116.8,
+     "hip": 116.8,
+     "shoulder_across": 48.3,
+     "inseam": null
+    },
+    "XS": {
+     "chest": 88.9,
+     "waist": 86.4,
+     "hip": 86.4,
+     "shoulder_across": 40.6,
+     "inseam": null
+    },
+    "S": {
+     "chest": 94.0,
+     "waist": 91.4,
+     "hip": 91.4,
+     "shoulder_across": 41.9,
+     "inseam": null
+    },
+    "M": {
+     "chest": 99.1,
+     "waist": 96.5,
+     "hip": 96.5,
+     "shoulder_across": 43.2,
+     "inseam": null
+    },
+    "L": {
+     "chest": 104.1,
+     "waist": 101.6,
+     "hip": 101.6,
+     "shoulder_across": 44.5,
+     "inseam": null
+    },
+    "XL": {
+     "chest": 109.2,
+     "waist": 106.7,
+     "hip": 106.7,
+     "shoulder_across": 45.7,
+     "inseam": null
+    },
+    "2XL": {
+     "chest": 114.3,
+     "waist": 111.8,
+     "hip": 111.8,
+     "shoulder_across": 47.0,
+     "inseam": null
+    },
+    "3XL": {
+     "chest": 119.4,
+     "waist": 116.8,
+     "hip": 116.8,
+     "shoulder_across": 48.3,
+     "inseam": null
+    }
+   }
+  },
+  "female_bottom": {
+   "rangmanch": {
+    "26": {
+     "chest": null,
+     "waist": 66.0,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 120.7,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "XS": {
+     "chest": null,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "S": {
+     "chest": null,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "M": {
+     "chest": null,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "L": {
+     "chest": null,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "XL": {
+     "chest": null,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "2XL": {
+     "chest": null,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": null,
+     "inseam": 78.7
+    }
+   },
+   "akkriti": {
+    "26": {
+     "chest": null,
+     "waist": 66.0,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 120.7,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "XS": {
+     "chest": null,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "S": {
+     "chest": null,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "M": {
+     "chest": null,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "L": {
+     "chest": null,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "XL": {
+     "chest": null,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "2XL": {
+     "chest": null,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": null,
+     "inseam": 78.7
+    }
+   },
+   "ajile": {
+    "26": {
+     "chest": null,
+     "waist": 66.0,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 120.7,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 129.5,
+     "shoulder_across": null,
+     "inseam": 78.7
+    }
+   },
+   "dreamz": {
+    "26": {
+     "chest": null,
+     "waist": 66.0,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 120.7,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 129.5,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": 78.7
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": 78.7
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": 78.7
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": 78.7
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": 78.7
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": 78.7
+    },
+    "3XL": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "hip": 129.5,
+     "shoulder_across": 43.2,
+     "inseam": 78.7
+    }
+   },
+   "annabelle": {
+    "26": {
+     "chest": null,
+     "waist": 66.0,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 120.7,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 129.5,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": 78.7
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": 78.7
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": 78.7
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": 78.7
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": 78.7
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": 78.7
+    },
+    "3XL": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "hip": 129.5,
+     "shoulder_across": 43.2,
+     "inseam": 78.7
+    }
+   },
+   "bare denim": {
+    "26": {
+     "chest": null,
+     "waist": 66.0,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 120.7,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 129.5,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": 78.7
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": 78.7
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": 78.7
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": 78.7
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": 78.7
+    },
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": 78.7
+    }
+   },
+   "honey": {
+    "26": {
+     "chest": null,
+     "waist": 66.0,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 120.7,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 129.5,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": 78.7
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": 78.7
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": 78.7
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": 78.7
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": 78.7
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": 78.7
+    },
+    "3XL": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "hip": 129.5,
+     "shoulder_across": 43.2,
+     "inseam": 78.7
+    }
+   },
+   "sf jeans": {
+    "26": {
+     "chest": null,
+     "waist": 66.0,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 120.7,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 129.5,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "XS": {
+     "chest": 83.8,
+     "waist": 72.4,
+     "hip": 88.9,
+     "shoulder_across": 35.6,
+     "inseam": 78.7
+    },
+    "S": {
+     "chest": 88.9,
+     "waist": 77.5,
+     "hip": 94.0,
+     "shoulder_across": 36.8,
+     "inseam": 78.7
+    },
+    "M": {
+     "chest": 94.0,
+     "waist": 82.5,
+     "hip": 99.1,
+     "shoulder_across": 38.1,
+     "inseam": 78.7
+    },
+    "L": {
+     "chest": 99.1,
+     "waist": 87.6,
+     "hip": 104.1,
+     "shoulder_across": 39.4,
+     "inseam": 78.7
+    },
+    "XL": {
+     "chest": 105.4,
+     "waist": 94.6,
+     "hip": 111.8,
+     "shoulder_across": 40.6,
+     "inseam": 78.7
+    },
+    "2XL": {
+     "chest": 113.0,
+     "waist": 102.2,
+     "hip": 120.7,
+     "shoulder_across": 41.9,
+     "inseam": 78.7
+    },
+    "3XL": {
+     "chest": 120.7,
+     "waist": 109.9,
+     "hip": 129.5,
+     "shoulder_across": 43.2,
+     "inseam": 78.7
+    }
+   },
+   "honey curvytude": {
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 112.4,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 117.5,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 122.6,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "40": {
+     "chest": null,
+     "waist": 101.6,
+     "hip": 130.2,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "42": {
+     "chest": null,
+     "waist": 106.7,
+     "hip": 138.4,
+     "shoulder_across": null,
+     "inseam": 78.7
+    },
+    "44": {
+     "chest": null,
+     "waist": 111.8,
+     "hip": 147.3,
+     "shoulder_across": null,
+     "inseam": 78.7
+    }
+   },
+   "people": {
+    "24": {
+     "chest": null,
+     "waist": 61.0,
+     "hip": 86.4,
+     "shoulder_across": null,
+     "inseam": 73.7
+    },
+    "26": {
+     "chest": null,
+     "waist": 66.0,
+     "hip": 86.4,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 91.4,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 96.5,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 101.6,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 106.7,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "XXS": {
+     "chest": null,
+     "waist": 63.5,
+     "hip": 86.4,
+     "shoulder_across": null,
+     "inseam": 73.7
+    },
+    "XS": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 86.4,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "S": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 91.4,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "M": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 96.5,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "L": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 101.6,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "XL": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 106.7,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "2XL": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 83.8
+    }
+   },
+   "street 808": {
+    "26": {
+     "chest": null,
+     "waist": 66.0,
+     "hip": 86.4,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 91.4,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 96.5,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 101.6,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 106.7,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "XS": {
+     "chest": 82.5,
+     "waist": 62.2,
+     "hip": 86.4,
+     "shoulder_across": 35.6,
+     "inseam": 83.8
+    },
+    "S": {
+     "chest": 87.6,
+     "waist": 67.3,
+     "hip": 91.4,
+     "shoulder_across": 36.8,
+     "inseam": 83.8
+    },
+    "M": {
+     "chest": 92.7,
+     "waist": 72.4,
+     "hip": 96.5,
+     "shoulder_across": 38.1,
+     "inseam": 83.8
+    },
+    "L": {
+     "chest": 97.8,
+     "waist": 77.5,
+     "hip": 101.6,
+     "shoulder_across": 39.4,
+     "inseam": 83.8
+    },
+    "XL": {
+     "chest": 102.9,
+     "waist": 82.5,
+     "hip": 106.7,
+     "shoulder_across": 40.6,
+     "inseam": 83.8
+    },
+    "2XL": {
+     "chest": 108.0,
+     "waist": 87.6,
+     "hip": 111.8,
+     "shoulder_across": 41.9,
+     "inseam": 83.8
+    }
+   },
+   "marigold lane": {
+    "XS": {
+     "chest": null,
+     "waist": 66.0,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 66.0
+    },
+    "S": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 66.0
+    },
+    "M": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 66.0
+    },
+    "L": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 66.0
+    },
+    "XL": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 109.2,
+     "shoulder_across": null,
+     "inseam": 66.0
+    },
+    "2XL": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 114.3,
+     "shoulder_across": null,
+     "inseam": 66.0
+    }
+   }
+  },
+  "male_bottom": {
+   "byford": {
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 109.2,
+     "shoulder_across": null,
+     "inseam": 81.3
+    }
+   },
+   "ajile": {
+    "S": {
+     "chest": null,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "M": {
+     "chest": null,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "L": {
+     "chest": null,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "XL": {
+     "chest": null,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "2XL": {
+     "chest": null,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "XS": {
+     "chest": null,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": null,
+     "inseam": 81.3
+    }
+   },
+   "7 alt": {
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 83.8,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 109.2,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "40": {
+     "chest": null,
+     "waist": 101.6,
+     "hip": 114.3,
+     "shoulder_across": null,
+     "inseam": 81.3
+    }
+   },
+   "peregrine": {
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 83.8,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 109.2,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "40": {
+     "chest": null,
+     "waist": 101.6,
+     "hip": 114.3,
+     "shoulder_across": null,
+     "inseam": 81.3
+    }
+   },
+   "sf jeans": {
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 83.8,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 109.2,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "40": {
+     "chest": null,
+     "waist": 101.6,
+     "hip": 114.3,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "XS": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 83.8,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "S": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "M": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "L": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "XL": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "2XL": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 109.2,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "3XL": {
+     "chest": null,
+     "waist": 101.6,
+     "hip": 114.3,
+     "shoulder_across": null,
+     "inseam": 81.3
+    }
+   },
+   "urban ranger": {
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 83.8,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 109.2,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "40": {
+     "chest": null,
+     "waist": 101.6,
+     "hip": 114.3,
+     "shoulder_across": null,
+     "inseam": 81.3
+    }
+   },
+   "indus route": {
+    "XS": {
+     "chest": null,
+     "waist": 72.4,
+     "hip": 83.8,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "S": {
+     "chest": null,
+     "waist": 77.5,
+     "hip": 88.9,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "M": {
+     "chest": null,
+     "waist": 82.5,
+     "hip": 94.0,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "L": {
+     "chest": null,
+     "waist": 87.6,
+     "hip": 99.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "XL": {
+     "chest": null,
+     "waist": 92.7,
+     "hip": 104.1,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "2XL": {
+     "chest": null,
+     "waist": 97.8,
+     "hip": 109.2,
+     "shoulder_across": null,
+     "inseam": 81.3
+    }
+   },
+   "people": {
+    "26": {
+     "chest": null,
+     "waist": 66.0,
+     "hip": 81.3,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 86.4,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 91.4,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 96.5,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 101.6,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 106.7,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 83.8
+    }
+   },
+   "street 808": {
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 86.4,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 91.4,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 96.5,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 101.6,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 106.7,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 83.8
+    },
+    "40": {
+     "chest": null,
+     "waist": 101.6,
+     "hip": 116.8,
+     "shoulder_across": null,
+     "inseam": 83.8
+    }
+   },
+   "yu": {
+    "28": {
+     "chest": null,
+     "waist": 71.1,
+     "hip": 91.4,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "30": {
+     "chest": null,
+     "waist": 76.2,
+     "hip": 96.5,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "32": {
+     "chest": null,
+     "waist": 81.3,
+     "hip": 101.6,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "34": {
+     "chest": null,
+     "waist": 86.4,
+     "hip": 106.7,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "36": {
+     "chest": null,
+     "waist": 91.4,
+     "hip": 111.8,
+     "shoulder_across": null,
+     "inseam": 81.3
+    },
+    "38": {
+     "chest": null,
+     "waist": 96.5,
+     "hip": 116.8,
+     "shoulder_across": null,
+     "inseam": 81.3
+    }
+   }
+  }
+ },
+ "categories": {
+  "womens_dress": {
+   "design_ease": {
+    "chest": {
+     "slim": -12.7,
+     "regular": -5.1,
+     "relaxed": 3.8,
+     "oversized": 11.4
+    },
+    "hip": {
+     "slim": -5.1,
+     "regular": 12.7,
+     "relaxed": 19.0,
+     "oversized": 21.6
+    },
+    "waist": {
+     "slim": -11.4,
+     "regular": -6.3,
+     "relaxed": 6.4,
+     "oversized": 3.8
+    }
+   },
+   "fit_quantile_cuts_cm": [
+    -10.2,
+    1.8,
+    7.6
+   ],
+   "primary_region": "chest",
+   "n_products": 238,
+   "fit_type_counts": {
+    "regular": 130,
+    "relaxed": 43,
+    "oversized": 17,
+    "slim": 48
+   }
+  },
+  "womens_top": {
+   "design_ease": {
+    "chest": {
+     "slim": -12.7,
+     "regular": -1.2,
+     "relaxed": 12.7,
+     "oversized": 22.9
+    },
+    "shoulder": {
+     "slim": -2.1,
+     "regular": 0.4,
+     "relaxed": 3.0,
+     "oversized": 2.3
+    },
+    "waist": {
+     "slim": -8.9,
+     "regular": 6.4,
+     "relaxed": 26.0,
+     "oversized": 31.8
+    }
+   },
+   "fit_quantile_cuts_cm": [
+    -9.9,
+    7.6,
+    18.8
+   ],
+   "primary_region": "chest",
+   "n_products": 347,
+   "fit_type_counts": {
+    "regular": 193,
+    "relaxed": 59,
+    "oversized": 25,
+    "slim": 70
+   }
+  },
+  "mens_chinos": {
+   "design_ease": {
+    "hip": {
+     "slim": 6.3,
+     "regular": 10.1,
+     "relaxed": 17.8,
+     "oversized": 27.3
+    },
+    "inseam": {
+     "slim": -6.3,
+     "regular": -6.4,
+     "relaxed": -2.6,
+     "oversized": -5.1
+    },
+    "waist": {
+     "slim": -2.5,
+     "regular": 3.8,
+     "relaxed": 5.1,
+     "oversized": 3.8
+    }
+   },
+   "fit_quantile_cuts_cm": [
+    7.6,
+    15.2,
+    17.8
+   ],
+   "primary_region": "hip",
+   "n_products": 42,
+   "fit_type_counts": {
+    "relaxed": 7,
+    "regular": 29,
+    "oversized": 5,
+    "slim": 1
+   }
+  },
+  "mens_kurta": {
+   "design_ease": {
+    "chest": {
+     "regular": 15.2,
+     "slim": 12.2,
+     "relaxed": 18.2,
+     "oversized": 22.7
+    },
+    "shoulder": {
+     "regular": 6.1,
+     "slim": 3.1,
+     "relaxed": 9.1,
+     "oversized": 13.6
+    }
+   },
+   "fit_quantile_cuts_cm": [
+    15.2,
+    15.2,
+    15.2
+   ],
+   "primary_region": "chest",
+   "n_products": 4,
+   "fit_type_counts": {
+    "regular": 4
+   }
+  },
+  "mens_shirt": {
+   "design_ease": {
+    "chest": {
+     "slim": 11.5,
+     "regular": 14.0,
+     "relaxed": 20.4,
+     "oversized": 24.1
+    },
+    "shoulder": {
+     "slim": 8.0,
+     "regular": 8.0,
+     "relaxed": 14.4,
+     "oversized": 12.8
+    },
+    "waist": {
+     "slim": 14.0,
+     "regular": 20.3,
+     "relaxed": 22.9,
+     "oversized": 31.1
+    }
+   },
+   "fit_quantile_cuts_cm": [
+    12.7,
+    19.6,
+    21.6
+   ],
+   "primary_region": "chest",
+   "n_products": 46,
+   "fit_type_counts": {
+    "regular": 31,
+    "relaxed": 10,
+    "slim": 3,
+    "oversized": 2
+   }
+  },
+  "womens_kurta": {
+   "design_ease": {
+    "chest": {
+     "slim": 2.5,
+     "regular": 7.6,
+     "relaxed": 10.2,
+     "oversized": 17.7
+    },
+    "hip": {
+     "slim": 41.9,
+     "regular": 21.6,
+     "relaxed": 17.8,
+     "oversized": 17.7
+    },
+    "shoulder": {
+     "slim": -2.4,
+     "regular": 1.1,
+     "relaxed": 1.7,
+     "oversized": 1.1
+    },
+    "waist": {
+     "slim": 33.7,
+     "regular": 16.6,
+     "relaxed": 26.7,
+     "oversized": 26.6
+    }
+   },
+   "fit_quantile_cuts_cm": [
+    7.6,
+    7.6,
+    10.2
+   ],
+   "primary_region": "chest",
+   "n_products": 95,
+   "fit_type_counts": {
+    "relaxed": 15,
+    "slim": 12,
+    "regular": 67,
+    "oversized": 1
+   }
+  },
+  "mens_tshirt": {
+   "design_ease": {
+    "chest": {
+     "slim": 6.3,
+     "regular": 14.0,
+     "relaxed": 19.1,
+     "oversized": 22.8
+    },
+    "shoulder": {
+     "slim": 5.5,
+     "regular": 8.0,
+     "relaxed": 8.6,
+     "oversized": 17.5
+    }
+   },
+   "fit_quantile_cuts_cm": [
+    10.2,
+    17.8,
+    19.1
+   ],
+   "primary_region": "chest",
+   "n_products": 44,
+   "fit_type_counts": {
+    "regular": 26,
+    "relaxed": 8,
+    "slim": 8,
+    "oversized": 2
+   }
+  },
+  "mens_jeans": {
+   "design_ease": {
+    "hip": {
+     "slim": 7.6,
+     "regular": 12.7,
+     "relaxed": 20.3,
+     "oversized": 20.2
+    },
+    "inseam": {
+     "slim": -7.6,
+     "regular": 0.0,
+     "relaxed": -5.1,
+     "oversized": 7.5
+    },
+    "waist": {
+     "slim": 3.8,
+     "regular": 3.8,
+     "relaxed": 5.1,
+     "oversized": 11.3
+    }
+   },
+   "fit_quantile_cuts_cm": [
+    10.2,
+    17.8,
+    20.3
+   ],
+   "primary_region": "hip",
+   "n_products": 23,
+   "fit_type_counts": {
+    "slim": 5,
+    "regular": 15,
+    "relaxed": 3
+   }
+  },
+  "womens_jeans": {
+   "design_ease": {
+    "hip": {
+     "slim": -5.8,
+     "regular": 2.5,
+     "relaxed": 7.6,
+     "oversized": 10.2
+    },
+    "inseam": {
+     "slim": -5.0,
+     "regular": -10.1,
+     "relaxed": -10.1,
+     "oversized": -8.9
+    },
+    "waist": {
+     "slim": -1.2,
+     "regular": 2.5,
+     "relaxed": 3.8,
+     "oversized": 3.1
+    }
+   },
+   "fit_quantile_cuts_cm": [
+    -2.6,
+    4.1,
+    10.1
+   ],
+   "primary_region": "hip",
+   "n_products": 28,
+   "fit_type_counts": {
+    "slim": 5,
+    "oversized": 2,
+    "relaxed": 5,
+    "regular": 16
+   }
+  }
+ },
+ "brand_cut_cm": {
+  "female_bottom": {
+   "Honey Curvytude": {
+    "n": 15,
+    "hip": -2.8,
+    "waist": 0.8
+   },
+   "People": {
+    "n": 50,
+    "hip": 4.7,
+    "waist": 0.8
+   },
+   "SF Jeans": {
+    "n": 162,
+    "hip": -1.0,
+    "waist": 0.0
+   }
+  },
+  "female_top": {
+   "Ajile": {
+    "n": 419,
+    "chest": 1.1,
+    "waist": 4.7
+   },
+   "Akkriti": {
+    "n": 273,
+    "chest": 2.3,
+    "waist": 2.2
+   },
+   "Annabelle": {
+    "n": 558,
+    "chest": 1.1,
+    "waist": 1.1
+   },
+   "Dreamz": {
+    "n": 323,
+    "chest": 6.0,
+    "waist": 6.0
+   },
+   "Honey": {
+    "n": 1090,
+    "chest": -2.5,
+    "waist": -2.4
+   },
+   "Honey Curvytude": {
+    "n": 195,
+    "chest": -1.0,
+    "waist": -2.2
+   },
+   "Marigold Lane": {
+    "n": 192,
+    "chest": 4.4,
+    "waist": 6.0
+   },
+   "People": {
+    "n": 561,
+    "chest": 2.4,
+    "waist": 2.3
+   },
+   "Rangmanch": {
+    "n": 1367,
+    "chest": 0.0,
+    "waist": 0.0
+   },
+   "SF Jeans": {
+    "n": 590,
+    "chest": -3.6,
+    "waist": -1.2
+   }
+  },
+  "male_bottom": {
+   "7 Alt": {
+    "n": 255,
+    "hip": 0.1,
+    "waist": -3.4
+   },
+   "Indus Route": {
+    "n": 52,
+    "hip": -3.9,
+    "waist": 0.0
+   },
+   "People": {
+    "n": 113,
+    "hip": -5.0,
+    "waist": 0.0
+   },
+   "Peregrine": {
+    "n": 283,
+    "hip": -1.1,
+    "waist": 1.1
+   },
+   "SF Jeans": {
+    "n": 555,
+    "hip": 3.6,
+    "waist": 1.1
+   },
+   "Street 808": {
+    "n": 108,
+    "hip": -3.0,
+    "waist": -2.5
+   }
+  },
+  "male_top": {
+   "7 Alt": {
+    "n": 660,
+    "chest": 0.1,
+    "waist": 0.1
+   },
+   "Ajile": {
+    "n": 275,
+    "chest": 2.4,
+    "waist": 0.0
+   },
+   "Indus Route": {
+    "n": 860,
+    "chest": 0.0,
+    "waist": 0.0
+   },
+   "People": {
+    "n": 474,
+    "chest": -5.9,
+    "waist": -6.0
+   },
+   "Peregrine": {
+    "n": 1567,
+    "chest": -1.2,
+    "waist": 0.0
+   },
+   "SF Jeans": {
+    "n": 866,
+    "chest": 2.5,
+    "waist": 1.4
+   },
+   "Street 808": {
+    "n": 360,
+    "chest": -4.6,
+    "waist": -6.0
+   }
+  }
+ }
+}

@@ -1,0 +1,2274 @@
+{
+ "PF-MKU-001": {
+  "S": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 1
+  },
+  "M": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 6,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 6,
+   "WH-ONLINE": 3
+  },
+  "L": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 9
+  },
+  "XL": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 8
+  },
+  "2XL": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-MKU-002": {
+  "S": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  },
+  "M": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 6,
+   "ST-BLR-01": 6,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 6,
+   "WH-ONLINE": 8
+  },
+  "L": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 5
+  },
+  "XL": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 6,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 6,
+   "WH-ONLINE": 9
+  },
+  "2XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 3
+  }
+ },
+ "PF-WKU-002": {
+  "XS": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 5
+  },
+  "S": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  },
+  "M": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 8
+  },
+  "L": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 5,
+   "ST-DEL-01": 7,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 4
+  },
+  "XL": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 7,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 4
+  },
+  "2XL": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-WKU-004": {
+  "XS": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 6,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 0
+  },
+  "S": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 6,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 5,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 6,
+   "WH-ONLINE": 5
+  },
+  "M": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 6,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 6,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 6,
+   "WH-ONLINE": 10
+  },
+  "L": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 1
+  },
+  "XL": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 9
+  },
+  "2XL": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 2
+  }
+ },
+ "PF-WKU-003": {
+  "XS": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 1
+  },
+  "S": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 6,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 5,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 4
+  },
+  "M": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 0
+  },
+  "L": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 8
+  },
+  "XL": {
+   "ST-KOL-01": 6,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 5,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 6,
+   "WH-ONLINE": 9
+  },
+  "2XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 4
+  }
+ },
+ "PF-WKU-005": {
+  "XS": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 7,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 2
+  },
+  "S": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 5,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 11
+  },
+  "M": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 5,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 3
+  },
+  "L": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 5,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 4
+  },
+  "XL": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 6,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 8
+  },
+  "2XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-WKU-001": {
+  "XS": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 3
+  },
+  "S": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 6,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 5,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 4
+  },
+  "M": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 6
+  },
+  "L": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 6,
+   "WH-ONLINE": 6
+  },
+  "XL": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 5,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 6,
+   "WH-ONLINE": 9
+  },
+  "2XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 2
+  }
+ },
+ "PF-MSH-004": {
+  "XS": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 7
+  },
+  "S": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 7,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 7
+  },
+  "M": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 6,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 6
+  },
+  "L": {
+   "ST-KOL-01": 6,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 8,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 6,
+   "ST-HYD-01": 8,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 10
+  },
+  "XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-MTS-001": {
+  "XS": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 1
+  },
+  "S": {
+   "ST-KOL-01": 8,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 5,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 7
+  },
+  "M": {
+   "ST-KOL-01": 6,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 8,
+   "ST-PUN-01": 7,
+   "WH-ONLINE": 8
+  },
+  "L": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 5
+  },
+  "XL": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-MCH-001": {
+  "28": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 4
+  },
+  "30": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 6,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 5,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 5
+  },
+  "32": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 6,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 4
+  },
+  "34": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 6,
+   "ST-MUM-02": 5,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 2
+  },
+  "36": {
+   "ST-KOL-01": 6,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 5
+  },
+  "38": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-MTS-002": {
+  "XS": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 2
+  },
+  "S": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 4
+  },
+  "M": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 11
+  },
+  "L": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 4
+  },
+  "XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 5
+  },
+  "2XL": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-MTS-004": {
+  "XS": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 2
+  },
+  "S": {
+   "ST-KOL-01": 6,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 8,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 7,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 7
+  },
+  "M": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 7
+  },
+  "L": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 7,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 6,
+   "WH-ONLINE": 3
+  },
+  "XL": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 6,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 7
+  },
+  "2XL": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 2
+  }
+ },
+ "PF-MSH-003": {
+  "XS": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 2
+  },
+  "S": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 7,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 7,
+   "ST-DEL-01": 7,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 4
+  },
+  "M": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 0
+  },
+  "L": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 8,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 5
+  },
+  "XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 3
+  }
+ },
+ "PF-MSH-001": {
+  "XS": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 5
+  },
+  "S": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 3
+  },
+  "M": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 6
+  },
+  "L": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 7
+  },
+  "XL": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 6
+  },
+  "2XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-MSH-002": {
+  "XS": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 3
+  },
+  "S": {
+   "ST-KOL-01": 8,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 5,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 6
+  },
+  "M": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 8
+  },
+  "L": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 7,
+   "WH-ONLINE": 2
+  },
+  "XL": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-MCH-003": {
+  "30": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 2
+  },
+  "32": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 7,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 10
+  },
+  "34": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 7,
+   "WH-ONLINE": 3
+  },
+  "36": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 4
+  },
+  "38": {
+   "ST-KOL-01": 6,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 7
+  },
+  "40": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 4
+  }
+ },
+ "PF-MCH-002": {
+  "28": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 5
+  },
+  "30": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 6,
+   "ST-BLR-01": 7,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 2
+  },
+  "32": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 6,
+   "ST-BLR-01": 7,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 7,
+   "WH-ONLINE": 5
+  },
+  "34": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 5,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 5
+  },
+  "36": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 5
+  },
+  "38": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-MJN-003": {
+  "28": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 6,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 3
+  },
+  "30": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 9,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 7
+  },
+  "32": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 6,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 10
+  },
+  "34": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 10
+  },
+  "36": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 2
+  }
+ },
+ "PF-MJN-002": {
+  "28": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 1
+  },
+  "30": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 5
+  },
+  "32": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 5
+  },
+  "34": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 5,
+   "ST-DEL-01": 8,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 2
+  },
+  "36": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 2
+  }
+ },
+ "PF-MJN-001": {
+  "28": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  },
+  "30": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 7,
+   "WH-ONLINE": 10
+  },
+  "32": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 5
+  },
+  "34": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 8,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 7,
+   "ST-PUN-01": 8,
+   "WH-ONLINE": 4
+  },
+  "36": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 3
+  }
+ },
+ "PF-MSH-005": {
+  "XS": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 2
+  },
+  "S": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 7,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 6,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 4
+  },
+  "M": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 5,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 0
+  },
+  "L": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 6,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 5
+  },
+  "XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 3
+  }
+ },
+ "PF-MSH-006": {
+  "XS": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 0
+  },
+  "S": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 7,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  },
+  "M": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 6,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 9
+  },
+  "L": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 6,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 5
+  },
+  "XL": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 0
+  }
+ },
+ "PF-MTS-003": {
+  "XS": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 1
+  },
+  "S": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 4
+  },
+  "M": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 8,
+   "WH-ONLINE": 3
+  },
+  "L": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 6,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 6,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 4
+  },
+  "XL": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 2
+  }
+ },
+ "PF-WDR-002": {
+  "XS": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 1
+  },
+  "S": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 6,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 6
+  },
+  "M": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 5
+  },
+  "L": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 8,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 2
+  },
+  "XL": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 7
+  },
+  "2XL": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 3
+  }
+ },
+ "PF-WDR-001": {
+  "XS": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 3
+  },
+  "S": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 2
+  },
+  "M": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 6,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 3
+  },
+  "L": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 4
+  },
+  "XL": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 10,
+   "ST-BLR-01": 5,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 5
+  },
+  "2XL": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-WTP-003": {
+  "XS": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 7
+  },
+  "S": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 6,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 6,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 6
+  },
+  "M": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 7,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 6,
+   "WH-ONLINE": 2
+  },
+  "L": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 8
+  },
+  "XL": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 10
+  },
+  "2XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 2
+  }
+ },
+ "PF-WTP-005": {
+  "XS": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 2
+  },
+  "S": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 6,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 3
+  },
+  "M": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 6,
+   "WH-ONLINE": 8
+  },
+  "L": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 4
+  },
+  "XL": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 6,
+   "ST-MUM-01": 7,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 11
+  },
+  "2XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 2
+  }
+ },
+ "PF-WDR-003": {
+  "XS": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 2
+  },
+  "S": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 5,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 7
+  },
+  "M": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 6,
+   "WH-ONLINE": 5
+  },
+  "L": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 5,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 5
+  },
+  "XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 3
+  }
+ },
+ "PF-WDR-004": {
+  "XS": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 1
+  },
+  "S": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 9,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 6
+  },
+  "M": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 5
+  },
+  "L": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 2
+  },
+  "XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-WTP-001": {
+  "XS": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 2
+  },
+  "S": {
+   "ST-KOL-01": 5,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 6
+  },
+  "M": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 5,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 5
+  },
+  "L": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 9,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 8
+  },
+  "XL": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 5
+  }
+ },
+ "PF-WTP-002": {
+  "XS": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  },
+  "S": {
+   "ST-KOL-01": 6,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 5,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 7
+  },
+  "M": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 7,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 5,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 9
+  },
+  "L": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 6,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 6
+  },
+  "XL": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 6
+  },
+  "2XL": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 7,
+   "ST-MUM-02": 8,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 2
+  },
+  "3XL": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 2
+  }
+ },
+ "PF-WTP-004": {
+  "XS": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 2
+  },
+  "S": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 6,
+   "ST-MUM-02": 5,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 8
+  },
+  "M": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 7,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 6,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 5
+  },
+  "L": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 7,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 6
+  },
+  "XL": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-WJN-004": {
+  "26": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 2
+  },
+  "28": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 7,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 4
+  },
+  "30": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 6,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 10,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 6
+  },
+  "32": {
+   "ST-KOL-01": 6,
+   "ST-KOL-02": 6,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 10
+  },
+  "34": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 1
+  }
+ },
+ "PF-WJN-002": {
+  "26": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 1
+  },
+  "28": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 6
+  },
+  "30": {
+   "ST-KOL-01": 7,
+   "ST-KOL-02": 6,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 5,
+   "ST-PUN-01": 1,
+   "WH-ONLINE": 10
+  },
+  "32": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 8,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 6,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 7
+  },
+  "34": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 5,
+   "ST-MUM-02": 5,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 6,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 2
+  },
+  "36": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 3
+  }
+ },
+ "PF-WJN-003": {
+  "26": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 2,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 1
+  },
+  "28": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 6,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 2,
+   "ST-BLR-01": 3,
+   "ST-DEL-01": 3,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 5,
+   "WH-ONLINE": 8
+  },
+  "30": {
+   "ST-KOL-01": 4,
+   "ST-KOL-02": 3,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 6,
+   "ST-DEL-01": 8,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 5
+  },
+  "32": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 7,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 5,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 8
+  },
+  "34": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 6,
+   "ST-BLR-01": 2,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 4,
+   "WH-ONLINE": 9
+  },
+  "36": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 2,
+   "ST-MUM-02": 1,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 4,
+   "ST-PUN-01": 2,
+   "WH-ONLINE": 5
+  }
+ },
+ "PF-WJN-001": {
+  "26": {
+   "ST-KOL-01": 0,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 1,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 0,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 3
+  },
+  "28": {
+   "ST-KOL-01": 6,
+   "ST-KOL-02": 1,
+   "ST-MUM-01": 0,
+   "ST-MUM-02": 4,
+   "ST-BLR-01": 5,
+   "ST-DEL-01": 2,
+   "ST-HYD-01": 5,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 3
+  },
+  "30": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 7,
+   "ST-MUM-02": 7,
+   "ST-BLR-01": 7,
+   "ST-DEL-01": 4,
+   "ST-HYD-01": 1,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 4
+  },
+  "32": {
+   "ST-KOL-01": 3,
+   "ST-KOL-02": 4,
+   "ST-MUM-01": 4,
+   "ST-MUM-02": 0,
+   "ST-BLR-01": 5,
+   "ST-DEL-01": 5,
+   "ST-HYD-01": 5,
+   "ST-PUN-01": 8,
+   "WH-ONLINE": 5
+  },
+  "34": {
+   "ST-KOL-01": 2,
+   "ST-KOL-02": 2,
+   "ST-MUM-01": 3,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 4,
+   "ST-DEL-01": 0,
+   "ST-HYD-01": 5,
+   "ST-PUN-01": 3,
+   "WH-ONLINE": 5
+  },
+  "36": {
+   "ST-KOL-01": 1,
+   "ST-KOL-02": 0,
+   "ST-MUM-01": 1,
+   "ST-MUM-02": 3,
+   "ST-BLR-01": 0,
+   "ST-DEL-01": 1,
+   "ST-HYD-01": 3,
+   "ST-PUN-01": 0,
+   "WH-ONLINE": 2
+  }
+ }
+}
