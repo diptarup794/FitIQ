@@ -78,23 +78,13 @@ A narrated walkthrough is in [docs/FitIQ_Demo_Video_Narrated.mp4](docs/FitIQ_Dem
 
 ## Architecture
 
-![System context](system_context_diagram.png)
+![FitIQ system architecture](docs/architecture.png)
 
-```
-Phone / laptop browser  (React + Vite + three.js PWA)
-        │   HTTP :8000 (laptop) · HTTPS :8443 (phones; the camera needs HTTPS)
-        ▼
-FastAPI  (backend/fitiq/api.py)  ── role-checked endpoints: customer · staff · admin
-  ├─ cv/pipeline.py        MediaPipe pose + selfie segmentation → photo quality gate, silhouette measurements
-  ├─ models/               body model · fit model · size ranking · return risk · fit-outcome simulator
-  ├─ fit_rules.py          physics/ease rules per zone (tight / good / loose, cm of room)
-  ├─ agent/graph.py        LangGraph multi-agent assistant (Tapu) + TF-IDF knowledge search
-  ├─ tryon.py              photo-real look: overlay · local FASHN VTON worker · Gemini image API
-  ├─ store.py / auth.py    SQLite: profiles, sessions, inventory, telemetry, audit log
-  └─ aw26.py               catalogue spec sheets → size charts, garment measurements, brand cuts
-```
-
-Everything runs on one laptop. There is no cloud dependency unless you add an LLM or Gemini key.
+- **One process, two ports.** `backend/serve.py` runs the FastAPI app on HTTP :8000 for the laptop and HTTPS :8443 for phones, sharing in-memory state.
+- **Photo → Fit Profile.** MediaPipe pose and segmentation measure the silhouette. A CatBoost quantile model turns that into 8 tape measurements with 80% ranges, then fuses them with height/weight, usual brand sizes and corrections.
+- **Fit engine.** Physics rules give cm of room per zone. The monotone fit model gives P(too small / good / too large) per size. Ranking picks the size and a confidence, and return risk flags risky choices.
+- **Try-on.** Only the rendered mannequin and the catalogue photo are used, never a customer photo.
+- **Offline by default.** Azure OpenAI and Gemini are optional add-ons.
 
 ---
 
@@ -120,16 +110,30 @@ Each component has its own write-up in [docs/models/](docs/models/README.md).
 
 ## Agents
 
-The assistant (Tapu) is a LangGraph graph:
+The assistant (Tapu) is a LangGraph state graph ([backend/fitiq/agent/graph.py](backend/fitiq/agent/graph.py)):
 
-```
-Router → Profile gate → Body Scan · Measurement (asks before changing anything) · Fit Prediction
-       → Confidence gate → Inventory & Fulfilment → Alternative Finder
-       → Product Intelligence (TF-IDF over catalog, size charts, feedback, policies; cites sources)
-       → Feedback & Profile (Bayesian comfort-offset update)
+```mermaid
+flowchart LR
+  U([Shopper message]) --> R[Router]
+  R --> G{Profile gate}
+  G --> BS[Body Scan]
+  G --> M[Measurement<br/>asks before changing anything]
+  G --> B[Browse]
+  G --> PI[Product Intelligence<br/>TF-IDF over catalog, size charts,<br/>feedback and policies]
+  G --> FB[Feedback & Profile<br/>Bayesian comfort offsets]
+  G --> F[Fit Prediction]
+  G --> RS
+  F --> C{Confidence gate}
+  C --> PI
+  C --> A[Alternative Finder]
+  C --> I[Inventory & Fulfilment]
+  I --> A
+  I --> RS
+  BS & M & B & PI & FB & A --> RS[Responder]
+  RS --> E([Reply + agent trace])
 ```
 
-Every reply carries an agent trace. If an LLM is configured, it only rephrases the grounded answer, and a numeric guard rejects any rewrite that adds numbers. Without an LLM, FitIQ uses grounded templates and works fully offline.
+The Responder builds a grounded answer from templates. If an LLM is configured, it only rephrases that answer. The input is PII-masked and filtered for prompt injection, and a numeric guard rejects any rewrite that adds numbers. Without an LLM, FitIQ works fully offline.
 
 ---
 
