@@ -1,0 +1,202 @@
+{
+  "n_test": 1214,
+  "variants": {
+    "photo_fs": {
+      "chest": {
+        "mae_cm": 2.58,
+        "mape_pct": 2.53,
+        "p90_abs_err_cm": 5.39,
+        "coverage_80": 0.804
+      },
+      "waist": {
+        "mae_cm": 2.54,
+        "mape_pct": 2.8,
+        "p90_abs_err_cm": 5.37,
+        "coverage_80": 0.8
+      },
+      "hip": {
+        "mae_cm": 2.04,
+        "mape_pct": 2.0,
+        "p90_abs_err_cm": 4.2,
+        "coverage_80": 0.791
+      },
+      "shoulder": {
+        "mae_cm": 1.07,
+        "mape_pct": 2.71,
+        "p90_abs_err_cm": 2.21,
+        "coverage_80": 0.808
+      },
+      "sleeve": {
+        "mae_cm": 1.04,
+        "mape_pct": 1.81,
+        "p90_abs_err_cm": 2.1,
+        "coverage_80": 0.787
+      },
+      "inseam": {
+        "mae_cm": 1.47,
+        "mape_pct": 1.79,
+        "p90_abs_err_cm": 2.98,
+        "coverage_80": 0.811
+      },
+      "neck": {
+        "mae_cm": 1.26,
+        "mape_pct": 3.03,
+        "p90_abs_err_cm": 2.64,
+        "coverage_80": 0.78
+      },
+      "thigh": {
+        "mae_cm": 1.9,
+        "mape_pct": 3.07,
+        "p90_abs_err_cm": 4.08,
+        "coverage_80": 0.816
+      }
+    },
+    "photo_f": {
+      "chest": {
+        "mae_cm": 3.07,
+        "mape_pct": 3.0,
+        "p90_abs_err_cm": 6.48,
+        "coverage_80": 0.792
+      },
+      "waist": {
+        "mae_cm": 3.36,
+        "mape_pct": 3.67,
+        "p90_abs_err_cm": 7.03,
+        "coverage_80": 0.805
+      },
+      "hip": {
+        "mae_cm": 2.27,
+        "mape_pct": 2.22,
+        "p90_abs_err_cm": 4.8,
+        "coverage_80": 0.799
+      },
+      "shoulder": {
+        "mae_cm": 1.08,
+        "mape_pct": 2.72,
+        "p90_abs_err_cm": 2.27,
+        "coverage_80": 0.802
+      },
+      "sleeve": {
+        "mae_cm": 1.04,
+        "mape_pct": 1.81,
+        "p90_abs_err_cm": 2.13,
+        "coverage_80": 0.799
+      },
+      "inseam": {
+        "mae_cm": 1.49,
+        "mape_pct": 1.81,
+        "p90_abs_err_cm": 3.01,
+        "coverage_80": 0.803
+      },
+      "neck": {
+        "mae_cm": 1.27,
+        "mape_pct": 3.04,
+        "p90_abs_err_cm": 2.69,
+        "coverage_80": 0.773
+      },
+      "thigh": {
+        "mae_cm": 2.15,
+        "mape_pct": 3.48,
+        "p90_abs_err_cm": 4.46,
+        "coverage_80": 0.801
+      }
+    },
+    "basic": {
+      "chest": {
+        "mae_cm": 4.36,
+        "mape_pct": 4.26,
+        "p90_abs_err_cm": 9.25,
+        "coverage_80": 0.814
+      },
+      "waist": {
+        "mae_cm": 5.74,
+        "mape_pct": 6.29,
+        "p90_abs_err_cm": 12.5,
+        "coverage_80": 0.783
+      },
+      "hip": {
+        "mae_cm": 3.53,
+        "mape_pct": 3.44,
+        "p90_abs_err_cm": 8.43,
+        "coverage_80": 0.793
+      },
+      "shoulder": {
+        "mae_cm": 1.2,
+        "mape_pct": 3.03,
+        "p90_abs_err_cm": 2.46,
+        "coverage_80": 0.797
+      },
+      "sleeve": {
+        "mae_cm": 1.48,
+        "mape_pct": 2.58,
+        "p90_abs_err_cm": 3.09,
+        "coverage_80": 0.797
+      },
+      "inseam": {
+        "mae_cm": 1.93,
+        "mape_pct": 2.35,
+        "p90_abs_err_cm": 3.99,
+        "coverage_80": 0.803
+      },
+      "neck": {
+        "mae_cm": 1.45,
+        "mape_pct": 3.48,
+        "p90_abs_err_cm": 3.09,
+        "coverage_80": 0.786
+      },
+      "thigh": {
+        "mae_cm": 2.86,
+        "mape_pct": 4.61,
+        "p90_abs_err_cm": 6.84,
+        "coverage_80": 0.801
+      }
+    }
+  },
+  "baseline_ellipse": {
+    "chest": 12.24,
+    "waist": 2.97,
+    "hip": 3.74
+  },
+  "fairness": {
+    "gender": {
+      "female": {
+        "chest": 2.73,
+        "waist": 2.51,
+        "hip": 2.09,
+        "n": 397
+      },
+      "male": {
+        "chest": 2.51,
+        "waist": 2.56,
+        "hip": 2.01,
+        "n": 817
+      }
+    },
+    "race_group": {
+      "Asian": {
+        "chest": 2.34,
+        "waist": 2.7,
+        "hip": 2.11,
+        "n": 40
+      },
+      "Black": {
+        "chest": 2.64,
+        "waist": 2.7,
+        "hip": 2.17,
+        "n": 235
+      },
+      "Hispanic": {
+        "chest": 2.84,
+        "waist": 2.57,
+        "hip": 2.16,
+        "n": 116
+      },
+      "White": {
+        "chest": 2.54,
+        "waist": 2.49,
+        "hip": 1.98,
+        "n": 806
+      }
+    }
+  }
+}

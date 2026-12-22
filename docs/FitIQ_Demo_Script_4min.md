@@ -1,0 +1,22 @@
+# FitIQ – app walkthrough (3½–4 minutes)
+
+The problem and the business case are covered before this, so the walkthrough goes straight into the app. All shoppers and staff are fictitious demo data. The spoken text is about 500 words.
+
+**Have open:** Tab 1, the customer (Aarav Sen, FIT-DEMO1) on Home. Tab 2, staff on Store mode. Tab 3, admin on Model insights. Before you go on, open the Regular Fit Shirt and click **On you** once, so the picture is ready.
+
+| Time | Screen | What you click | What you say |
+|---|---|---|---|
+| **0:00–0:30** | Create Fit Profile | Click **Create Fit Profile**. Point at consent, **Add a brand** and the fit preference. Don't submit. | "It starts with a fit profile, and that takes under a minute. The shopper gives their height, a size they already wear in any brand, how they like their clothes to fit, and two phone photos. The photos are read in memory and deleted straight away; we keep only the measurements, with the shopper's consent." |
+| **0:30–0:50** | Shop | Go to the Shop page and scroll slowly. | "From then on, every product tells the shopper up front whether it will fit them: their size, and how likely it is to fit. The catalogue is sorted by best fit, so the garments that suit their body come first, and the ones that won't sink to the bottom." |
+| **0:50–1:10** | Product page: Regular Fit Shirt | Open it. Point at **M · 80% likely to fit well** and the size row. | "Take this shirt. FitIQ says M, 80% likely to fit. But the real value is that it shows *where* and *why* it fits." |
+| **1:10–2:00** | Same page, **On you** | Click **On you**. Point at the picture, then at the labels. Click **S**, then **M**, then **L**, then **XL**, pausing on each. | "This is the shopper's own body shape wearing the real garment, and on it, how the size fits zone by zone. Green is a good fit; amber and orange are tight; blue is loose. In S the chest turns amber: close to tight. M is green everywhere: chest, shoulders and waist all have the right room. In L the chest goes light blue, close to loose, and in XL the chest is loose and the shoulders start to go too. So the shopper doesn't just get a size; they can see which size fits, which doesn't, and exactly where." |
+| **2:00–2:15** | Same page, **How size M fits you** | Scroll to **Region by region**. Point at the chest row. | "And it's measured, not guessed. Chest: 18 cm of room on this shopper, inside the comfortable range for a regular fit. If a zone is borderline, it says so, with the odds that it will feel tight there. **Why M?** spells out why not S and why not L." |
+| **2:15–2:50** | Ask FitIQ | Click **Ask FitIQ** and type: *Which size should I get, and is it in a store near me?* Then: *What about L?* | "The shopper can also just ask. The assistant checks the fit model, then stock: M is sold out at Park Street, but Salt Lake has 2 and there are more online. Follow-ups keep the context. Every number comes from our models; the language model only words the answer, so it can't make figures up." |
+| **2:50–3:10** | Designer Showroom | Click **Try it on in the Designer Showroom**. Click **Fit map**, then drag sideways (or use the arrows) to look along the shelves. | "The Designer Showroom puts the same look on stage in a virtual Pantaloons store, with the fit labels on it. The shopper can look along the shelves on either side, and tap any garment there to put it on the stage." |
+| **3:10–3:30** | Store mode (Tab 2) | Look up **FIT-DEMO1**. Show the shopper's sizes, then a shelf QR. | "In store, the same profile works. The associate looks the shopper up by Fit ID or QR and sees their sizes and nearby stock. That access lasts two hours. Every shelf has a QR code, and scanning it shows the shopper their size for that product." |
+| **3:30–3:55** | Model insights (Tab 3) | Scroll the accuracy charts. | "Finally, the team's view. On shoppers the model never saw, right-size accuracy is 76%, against 69% for the size chart, and 95% of picks are the right size or one away. People who followed the advice returned 18% of items, against 29% for those who didn't. And it keeps learning from every return and every 'it fit' tap." |
+
+## If something goes wrong
+
+- **The assistant is slow:** point at **Availability** and **Why M?** on the product page instead.
+- **Running long:** skip the Shop scroll and say its line on the product page, or skip the showroom (20 seconds).

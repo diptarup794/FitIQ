@@ -1,0 +1,1384 @@
+{
+  "catalog": {
+    "source": "Pantaloons AW-26 garment + body-measurement file",
+    "n_training_products": 867,
+    "n_app_products": 36,
+    "by_category": {
+      "womens_dress": 238,
+      "womens_top": 347,
+      "mens_chinos": 42,
+      "mens_kurta": 4,
+      "mens_shirt": 46,
+      "womens_kurta": 95,
+      "mens_tshirt": 44,
+      "mens_jeans": 23,
+      "womens_jeans": 28
+    },
+    "cold_start_products": 123
+  },
+  "simulator": {
+    "self_selection_good_rate": 0.7015,
+    "real_world_reference": {
+      "modcloth_good_rate": 0.686,
+      "rtr_good_rate": 0.738
+    },
+    "n_customers": {
+      "train": 4126,
+      "val_es": 339,
+      "val_cal": 389,
+      "test": 1214
+    },
+    "n_rows": {
+      "train": 215509,
+      "val_es": 27664,
+      "val_cal": 29730,
+      "test": 95952
+    }
+  },
+  "classification": {
+    "FitIQ (monotone CatBoost + isotonic)": {
+      "macro_f1": 0.779,
+      "balanced_accuracy": 0.7772,
+      "accuracy": 0.7737,
+      "log_loss": 0.5234,
+      "brier": 0.3156,
+      "ece_p_good": 0.0076,
+      "per_class": {
+        "too_small": {
+          "precision": 0.81,
+          "recall": 0.793,
+          "f1": 0.802
+        },
+        "good": {
+          "precision": 0.72,
+          "recall": 0.743,
+          "f1": 0.731
+        },
+        "too_large": {
+          "precision": 0.812,
+          "recall": 0.796,
+          "f1": 0.804
+        }
+      },
+      "confusion": [
+        [
+          25152,
+          5975,
+          580
+        ],
+        [
+          5657,
+          28421,
+          4199
+        ],
+        [
+          226,
+          5073,
+          20669
+        ]
+      ],
+      "_calibration_curve": [
+        {
+          "bin": 0.033,
+          "predicted": 0.0427,
+          "observed": 0.0397,
+          "n": 18812
+        },
+        {
+          "bin": 0.1,
+          "predicted": 0.0909,
+          "observed": 0.0947,
+          "n": 11253
+        },
+        {
+          "bin": 0.167,
+          "predicted": 0.1728,
+          "observed": 0.1825,
+          "n": 6248
+        },
+        {
+          "bin": 0.233,
+          "predicted": 0.2325,
+          "observed": 0.2395,
+          "n": 5544
+        },
+        {
+          "bin": 0.3,
+          "predicted": 0.3024,
+          "observed": 0.3028,
+          "n": 4201
+        },
+        {
+          "bin": 0.367,
+          "predicted": 0.3637,
+          "observed": 0.3793,
+          "n": 5777
+        },
+        {
+          "bin": 0.433,
+          "predicted": 0.4211,
+          "observed": 0.4342,
+          "n": 4443
+        },
+        {
+          "bin": 0.5,
+          "predicted": 0.5012,
+          "observed": 0.5028,
+          "n": 4181
+        },
+        {
+          "bin": 0.567,
+          "predicted": 0.5587,
+          "observed": 0.5618,
+          "n": 5043
+        },
+        {
+          "bin": 0.633,
+          "predicted": 0.6317,
+          "observed": 0.6446,
+          "n": 6143
+        },
+        {
+          "bin": 0.7,
+          "predicted": 0.695,
+          "observed": 0.711,
+          "n": 6515
+        },
+        {
+          "bin": 0.767,
+          "predicted": 0.7706,
+          "observed": 0.7777,
+          "n": 5961
+        },
+        {
+          "bin": 0.833,
+          "predicted": 0.832,
+          "observed": 0.8449,
+          "n": 5772
+        },
+        {
+          "bin": 0.9,
+          "predicted": 0.8985,
+          "observed": 0.9084,
+          "n": 4825
+        },
+        {
+          "bin": 0.967,
+          "predicted": 0.9504,
+          "observed": 0.9571,
+          "n": 1234
+        }
+      ]
+    },
+    "FitIQ uncalibrated": {
+      "macro_f1": 0.7796,
+      "balanced_accuracy": 0.7797,
+      "accuracy": 0.7743,
+      "log_loss": 0.5232,
+      "brier": 0.3151,
+      "ece_p_good": 0.0083,
+      "per_class": {
+        "too_small": {
+          "precision": 0.808,
+          "recall": 0.796,
+          "f1": 0.802
+        },
+        "good": {
+          "precision": 0.727,
+          "recall": 0.73,
+          "f1": 0.728
+        },
+        "too_large": {
+          "precision": 0.803,
+          "recall": 0.813,
+          "f1": 0.808
+        }
+      },
+      "confusion": [
+        [
+          25253,
+          5859,
+          595
+        ],
+        [
+          5757,
+          27938,
+          4582
+        ],
+        [
+          225,
+          4635,
+          21108
+        ]
+      ],
+      "_calibration_curve": [
+        {
+          "bin": 0.033,
+          "predicted": 0.0383,
+          "observed": 0.0377,
+          "n": 18114
+        },
+        {
+          "bin": 0.1,
+          "predicted": 0.0965,
+          "observed": 0.0916,
+          "n": 11283
+        },
+        {
+          "bin": 0.167,
+          "predicted": 0.1648,
+          "observed": 0.1805,
+          "n": 7165
+        },
+        {
+          "bin": 0.233,
+          "predicted": 0.2322,
+          "observed": 0.2415,
+          "n": 5544
+        },
+        {
+          "bin": 0.3,
+          "predicted": 0.2998,
+          "observed": 0.3104,
+          "n": 5006
+        },
+        {
+          "bin": 0.367,
+          "predicted": 0.3665,
+          "observed": 0.3789,
+          "n": 4840
+        },
+        {
+          "bin": 0.433,
+          "predicted": 0.4335,
+          "observed": 0.4526,
+          "n": 4737
+        },
+        {
+          "bin": 0.5,
+          "predicted": 0.5002,
+          "observed": 0.515,
+          "n": 4536
+        },
+        {
+          "bin": 0.567,
+          "predicted": 0.5668,
+          "observed": 0.5663,
+          "n": 4916
+        },
+        {
+          "bin": 0.633,
+          "predicted": 0.6335,
+          "observed": 0.6458,
+          "n": 5161
+        },
+        {
+          "bin": 0.7,
+          "predicted": 0.7006,
+          "observed": 0.7024,
+          "n": 5918
+        },
+        {
+          "bin": 0.767,
+          "predicted": 0.7674,
+          "observed": 0.7729,
+          "n": 6569
+        },
+        {
+          "bin": 0.833,
+          "predicted": 0.8319,
+          "observed": 0.8439,
+          "n": 6502
+        },
+        {
+          "bin": 0.9,
+          "predicted": 0.8969,
+          "observed": 0.9146,
+          "n": 4822
+        },
+        {
+          "bin": 0.967,
+          "predicted": 0.9458,
+          "observed": 0.9678,
+          "n": 839
+        }
+      ]
+    },
+    "CatBoost multiclass (unconstrained)": {
+      "macro_f1": 0.7794,
+      "balanced_accuracy": 0.7796,
+      "accuracy": 0.7743,
+      "log_loss": 0.5199,
+      "brier": 0.3143,
+      "ece_p_good": 0.0065,
+      "per_class": {
+        "too_small": {
+          "precision": 0.811,
+          "recall": 0.794,
+          "f1": 0.803
+        },
+        "good": {
+          "precision": 0.727,
+          "recall": 0.732,
+          "f1": 0.729
+        },
+        "too_large": {
+          "precision": 0.8,
+          "recall": 0.813,
+          "f1": 0.806
+        }
+      },
+      "confusion": [
+        [
+          25180,
+          5898,
+          629
+        ],
+        [
+          5611,
+          28003,
+          4663
+        ],
+        [
+          246,
+          4608,
+          21114
+        ]
+      ],
+      "_calibration_curve": [
+        {
+          "bin": 0.033,
+          "predicted": 0.0386,
+          "observed": 0.0387,
+          "n": 18129
+        },
+        {
+          "bin": 0.1,
+          "predicted": 0.0964,
+          "observed": 0.0915,
+          "n": 11457
+        },
+        {
+          "bin": 0.167,
+          "predicted": 0.1651,
+          "observed": 0.1774,
+          "n": 7110
+        },
+        {
+          "bin": 0.233,
+          "predicted": 0.2325,
+          "observed": 0.2504,
+          "n": 5563
+        },
+        {
+          "bin": 0.3,
+          "predicted": 0.2995,
+          "observed": 0.3076,
+          "n": 5035
+        },
+        {
+          "bin": 0.367,
+          "predicted": 0.3664,
+          "observed": 0.3743,
+          "n": 4761
+        },
+        {
+          "bin": 0.433,
+          "predicted": 0.4333,
+          "observed": 0.4508,
+          "n": 4519
+        },
+        {
+          "bin": 0.5,
+          "predicted": 0.5002,
+          "observed": 0.5123,
+          "n": 4605
+        },
+        {
+          "bin": 0.567,
+          "predicted": 0.5667,
+          "observed": 0.5671,
+          "n": 4740
+        },
+        {
+          "bin": 0.633,
+          "predicted": 0.634,
+          "observed": 0.6312,
+          "n": 4992
+        },
+        {
+          "bin": 0.7,
+          "predicted": 0.7007,
+          "observed": 0.7091,
+          "n": 5496
+        },
+        {
+          "bin": 0.767,
+          "predicted": 0.7674,
+          "observed": 0.7628,
+          "n": 6219
+        },
+        {
+          "bin": 0.833,
+          "predicted": 0.8327,
+          "observed": 0.8291,
+          "n": 6262
+        },
+        {
+          "bin": 0.9,
+          "predicted": 0.8981,
+          "observed": 0.9051,
+          "n": 5530
+        },
+        {
+          "bin": 0.967,
+          "predicted": 0.949,
+          "observed": 0.9583,
+          "n": 1534
+        }
+      ]
+    },
+    "Logistic regression": {
+      "macro_f1": 0.774,
+      "balanced_accuracy": 0.7717,
+      "accuracy": 0.7685,
+      "log_loss": 0.5545,
+      "brier": 0.3279,
+      "ece_p_good": 0.0234,
+      "per_class": {
+        "too_small": {
+          "precision": 0.811,
+          "recall": 0.786,
+          "f1": 0.798
+        },
+        "good": {
+          "precision": 0.71,
+          "recall": 0.74,
+          "f1": 0.725
+        },
+        "too_large": {
+          "precision": 0.81,
+          "recall": 0.789,
+          "f1": 0.799
+        }
+      },
+      "confusion": [
+        [
+          24910,
+          6283,
+          514
+        ],
+        [
+          5635,
+          28336,
+          4306
+        ],
+        [
+          171,
+          5302,
+          20495
+        ]
+      ],
+      "_calibration_curve": [
+        {
+          "bin": 0.033,
+          "predicted": 0.0275,
+          "observed": 0.04,
+          "n": 15698
+        },
+        {
+          "bin": 0.1,
+          "predicted": 0.0984,
+          "observed": 0.0822,
+          "n": 8640
+        },
+        {
+          "bin": 0.167,
+          "predicted": 0.166,
+          "observed": 0.136,
+          "n": 7015
+        },
+        {
+          "bin": 0.233,
+          "predicted": 0.2331,
+          "observed": 0.193,
+          "n": 6079
+        },
+        {
+          "bin": 0.3,
+          "predicted": 0.2998,
+          "observed": 0.2593,
+          "n": 5658
+        },
+        {
+          "bin": 0.367,
+          "predicted": 0.3666,
+          "observed": 0.3355,
+          "n": 5819
+        },
+        {
+          "bin": 0.433,
+          "predicted": 0.4333,
+          "observed": 0.4254,
+          "n": 5926
+        },
+        {
+          "bin": 0.5,
+          "predicted": 0.4999,
+          "observed": 0.5019,
+          "n": 6151
+        },
+        {
+          "bin": 0.567,
+          "predicted": 0.5663,
+          "observed": 0.5927,
+          "n": 6052
+        },
+        {
+          "bin": 0.633,
+          "predicted": 0.6343,
+          "observed": 0.6543,
+          "n": 6103
+        },
+        {
+          "bin": 0.7,
+          "predicted": 0.701,
+          "observed": 0.7291,
+          "n": 7757
+        },
+        {
+          "bin": 0.767,
+          "predicted": 0.7648,
+          "observed": 0.8029,
+          "n": 8276
+        },
+        {
+          "bin": 0.833,
+          "predicted": 0.829,
+          "observed": 0.8546,
+          "n": 4655
+        },
+        {
+          "bin": 0.9,
+          "predicted": 0.8923,
+          "observed": 0.9103,
+          "n": 2108
+        },
+        {
+          "bin": 0.967,
+          "predicted": 0.9416,
+          "observed": 0.4667,
+          "n": 15
+        }
+      ]
+    },
+    "Physics rules only (cold start)": {
+      "macro_f1": 0.7325,
+      "balanced_accuracy": 0.756,
+      "accuracy": 0.7325,
+      "log_loss": 0.6515,
+      "brier": 0.3832,
+      "ece_p_good": 0.1259,
+      "per_class": {
+        "too_small": {
+          "precision": 0.733,
+          "recall": 0.866,
+          "f1": 0.794
+        },
+        "good": {
+          "precision": 0.767,
+          "recall": 0.522,
+          "f1": 0.621
+        },
+        "too_large": {
+          "precision": 0.704,
+          "recall": 0.88,
+          "f1": 0.782
+        }
+      },
+      "confusion": [
+        [
+          27449,
+          3397,
+          861
+        ],
+        [
+          9559,
+          19981,
+          8737
+        ],
+        [
+          444,
+          2668,
+          22856
+        ]
+      ],
+      "_calibration_curve": [
+        {
+          "bin": 0.033,
+          "predicted": 0.0263,
+          "observed": 0.1161,
+          "n": 38457
+        },
+        {
+          "bin": 0.1,
+          "predicted": 0.0981,
+          "observed": 0.3006,
+          "n": 7731
+        },
+        {
+          "bin": 0.167,
+          "predicted": 0.1664,
+          "observed": 0.3765,
+          "n": 6396
+        },
+        {
+          "bin": 0.233,
+          "predicted": 0.2306,
+          "observed": 0.4363,
+          "n": 5508
+        },
+        {
+          "bin": 0.3,
+          "predicted": 0.2991,
+          "observed": 0.5051,
+          "n": 4114
+        },
+        {
+          "bin": 0.367,
+          "predicted": 0.3665,
+          "observed": 0.5679,
+          "n": 3837
+        },
+        {
+          "bin": 0.433,
+          "predicted": 0.4338,
+          "observed": 0.6161,
+          "n": 3683
+        },
+        {
+          "bin": 0.5,
+          "predicted": 0.5,
+          "observed": 0.6668,
+          "n": 3667
+        },
+        {
+          "bin": 0.567,
+          "predicted": 0.5668,
+          "observed": 0.697,
+          "n": 3974
+        },
+        {
+          "bin": 0.633,
+          "predicted": 0.6332,
+          "observed": 0.7425,
+          "n": 4186
+        },
+        {
+          "bin": 0.7,
+          "predicted": 0.7004,
+          "observed": 0.7743,
+          "n": 4591
+        },
+        {
+          "bin": 0.767,
+          "predicted": 0.7663,
+          "observed": 0.825,
+          "n": 4856
+        },
+        {
+          "bin": 0.833,
+          "predicted": 0.8302,
+          "observed": 0.8482,
+          "n": 3662
+        },
+        {
+          "bin": 0.9,
+          "predicted": 0.8883,
+          "observed": 0.9016,
+          "n": 1290
+        }
+      ]
+    },
+    "Oracle (true simulator probabilities)": {
+      "macro_f1": 0.8716,
+      "balanced_accuracy": 0.8744,
+      "accuracy": 0.8687,
+      "log_loss": 0.3253,
+      "brier": 0.1923,
+      "ece_p_good": 0.0028,
+      "per_class": {
+        "too_small": {
+          "precision": 0.867,
+          "recall": 0.894,
+          "f1": 0.88
+        },
+        "good": {
+          "precision": 0.863,
+          "recall": 0.821,
+          "f1": 0.841
+        },
+        "too_large": {
+          "precision": 0.879,
+          "recall": 0.908,
+          "f1": 0.893
+        }
+      },
+      "confusion": [
+        [
+          28351,
+          2838,
+          518
+        ],
+        [
+          4127,
+          31412,
+          2738
+        ],
+        [
+          223,
+          2158,
+          23587
+        ]
+      ],
+      "_calibration_curve": [
+        {
+          "bin": 0.033,
+          "predicted": 0.0328,
+          "observed": 0.0324,
+          "n": 36719
+        },
+        {
+          "bin": 0.1,
+          "predicted": 0.0976,
+          "observed": 0.1006,
+          "n": 4671
+        },
+        {
+          "bin": 0.167,
+          "predicted": 0.1652,
+          "observed": 0.1649,
+          "n": 4094
+        },
+        {
+          "bin": 0.233,
+          "predicted": 0.2367,
+          "observed": 0.2408,
+          "n": 5403
+        },
+        {
+          "bin": 0.3,
+          "predicted": 0.2989,
+          "observed": 0.2976,
+          "n": 3313
+        },
+        {
+          "bin": 0.367,
+          "predicted": 0.3658,
+          "observed": 0.3803,
+          "n": 2422
+        },
+        {
+          "bin": 0.433,
+          "predicted": 0.4327,
+          "observed": 0.4298,
+          "n": 2159
+        },
+        {
+          "bin": 0.5,
+          "predicted": 0.4991,
+          "observed": 0.521,
+          "n": 1975
+        },
+        {
+          "bin": 0.567,
+          "predicted": 0.5662,
+          "observed": 0.5858,
+          "n": 1994
+        },
+        {
+          "bin": 0.633,
+          "predicted": 0.6334,
+          "observed": 0.6181,
+          "n": 2066
+        },
+        {
+          "bin": 0.7,
+          "predicted": 0.7006,
+          "observed": 0.7111,
+          "n": 2478
+        },
+        {
+          "bin": 0.767,
+          "predicted": 0.7673,
+          "observed": 0.769,
+          "n": 2714
+        },
+        {
+          "bin": 0.833,
+          "predicted": 0.8352,
+          "observed": 0.83,
+          "n": 3400
+        },
+        {
+          "bin": 0.9,
+          "predicted": 0.9028,
+          "observed": 0.9043,
+          "n": 5162
+        },
+        {
+          "bin": 0.967,
+          "predicted": 0.9776,
+          "observed": 0.9776,
+          "n": 17382
+        }
+      ]
+    }
+  },
+  "slices": {
+    "cold_start_products": {
+      "n": 12920,
+      "macro_f1": 0.7795,
+      "rules_macro_f1": 0.7317
+    },
+    "established_products": {
+      "n": 83032,
+      "macro_f1": 0.7787,
+      "rules_macro_f1": 0.7325
+    },
+    "capture_photo_fs": {
+      "n": 51502,
+      "macro_f1": 0.7946,
+      "rules_macro_f1": 0.7443
+    },
+    "capture_photo_f": {
+      "n": 16567,
+      "macro_f1": 0.7746,
+      "rules_macro_f1": 0.7296
+    },
+    "capture_basic": {
+      "n": 27883,
+      "macro_f1": 0.7524,
+      "rules_macro_f1": 0.7124
+    },
+    "gender_male": {
+      "n": 61348,
+      "macro_f1": 0.7702,
+      "rules_macro_f1": 0.7401
+    },
+    "gender_female": {
+      "n": 34604,
+      "macro_f1": 0.7877,
+      "rules_macro_f1": 0.7126
+    }
+  },
+  "ranking": {
+    "overall": {
+      "fitiq": {
+        "top1_accuracy": 0.5607,
+        "within_one_size": 0.9541,
+        "expected_good_fit_rate": 0.7619,
+        "expected_size_return_rate": 0.1857,
+        "top2_accuracy": 0.8528
+      },
+      "multiclass": {
+        "top1_accuracy": 0.5605,
+        "within_one_size": 0.9516,
+        "expected_good_fit_rate": 0.7608,
+        "expected_size_return_rate": 0.1864
+      },
+      "rules": {
+        "top1_accuracy": 0.5328,
+        "within_one_size": 0.9401,
+        "expected_good_fit_rate": 0.7476,
+        "expected_size_return_rate": 0.1939
+      },
+      "size_chart": {
+        "top1_accuracy": 0.4415,
+        "within_one_size": 0.8736,
+        "expected_good_fit_rate": 0.69,
+        "expected_size_return_rate": 0.2267
+      },
+      "oracle": {
+        "expected_good_fit_rate": 0.8608,
+        "expected_size_return_rate": 0.1293
+      }
+    },
+    "n_customer_product_pairs": 18074,
+    "by_capture_mode": {
+      "photo_fs": {
+        "fitiq": {
+          "top1_accuracy": 0.6008,
+          "within_one_size": 0.9691,
+          "expected_good_fit_rate": 0.7835,
+          "expected_size_return_rate": 0.1734,
+          "top2_accuracy": 0.8859
+        },
+        "multiclass": {
+          "top1_accuracy": 0.5998,
+          "within_one_size": 0.9681,
+          "expected_good_fit_rate": 0.7831,
+          "expected_size_return_rate": 0.1736
+        },
+        "rules": {
+          "top1_accuracy": 0.5627,
+          "within_one_size": 0.9554,
+          "expected_good_fit_rate": 0.7658,
+          "expected_size_return_rate": 0.1835
+        },
+        "size_chart": {
+          "top1_accuracy": 0.4456,
+          "within_one_size": 0.8747,
+          "expected_good_fit_rate": 0.6896,
+          "expected_size_return_rate": 0.2269
+        },
+        "oracle": {
+          "expected_good_fit_rate": 0.8604,
+          "expected_size_return_rate": 0.1296
+        }
+      },
+      "photo_f": {
+        "fitiq": {
+          "top1_accuracy": 0.5318,
+          "within_one_size": 0.9461,
+          "expected_good_fit_rate": 0.7424,
+          "expected_size_return_rate": 0.1968,
+          "top2_accuracy": 0.8339
+        },
+        "multiclass": {
+          "top1_accuracy": 0.5353,
+          "within_one_size": 0.9474,
+          "expected_good_fit_rate": 0.7434,
+          "expected_size_return_rate": 0.1963
+        },
+        "rules": {
+          "top1_accuracy": 0.5263,
+          "within_one_size": 0.933,
+          "expected_good_fit_rate": 0.7366,
+          "expected_size_return_rate": 0.2001
+        },
+        "size_chart": {
+          "top1_accuracy": 0.4436,
+          "within_one_size": 0.8778,
+          "expected_good_fit_rate": 0.6871,
+          "expected_size_return_rate": 0.2283
+        },
+        "oracle": {
+          "expected_good_fit_rate": 0.8577,
+          "expected_size_return_rate": 0.1311
+        }
+      },
+      "basic": {
+        "fitiq": {
+          "top1_accuracy": 0.504,
+          "within_one_size": 0.9312,
+          "expected_good_fit_rate": 0.7337,
+          "expected_size_return_rate": 0.2018,
+          "top2_accuracy": 0.8029
+        },
+        "multiclass": {
+          "top1_accuracy": 0.503,
+          "within_one_size": 0.9238,
+          "expected_good_fit_rate": 0.7299,
+          "expected_size_return_rate": 0.2039
+        },
+        "rules": {
+          "top1_accuracy": 0.4816,
+          "within_one_size": 0.9162,
+          "expected_good_fit_rate": 0.7206,
+          "expected_size_return_rate": 0.2093
+        },
+        "size_chart": {
+          "top1_accuracy": 0.4327,
+          "within_one_size": 0.8692,
+          "expected_good_fit_rate": 0.6925,
+          "expected_size_return_rate": 0.2253
+        },
+        "oracle": {
+          "expected_good_fit_rate": 0.8634,
+          "expected_size_return_rate": 0.1278
+        }
+      }
+    },
+    "by_gender": {
+      "male": {
+        "fitiq": {
+          "top1_accuracy": 0.549,
+          "within_one_size": 0.9548,
+          "expected_good_fit_rate": 0.7477,
+          "expected_size_return_rate": 0.1938,
+          "top2_accuracy": 0.8463
+        },
+        "multiclass": {
+          "top1_accuracy": 0.5476,
+          "within_one_size": 0.9536,
+          "expected_good_fit_rate": 0.7471,
+          "expected_size_return_rate": 0.1941
+        },
+        "rules": {
+          "top1_accuracy": 0.5288,
+          "within_one_size": 0.9415,
+          "expected_good_fit_rate": 0.7373,
+          "expected_size_return_rate": 0.1997
+        },
+        "size_chart": {
+          "top1_accuracy": 0.4379,
+          "within_one_size": 0.8622,
+          "expected_good_fit_rate": 0.6745,
+          "expected_size_return_rate": 0.2355
+        },
+        "oracle": {
+          "expected_good_fit_rate": 0.8495,
+          "expected_size_return_rate": 0.1358
+        }
+      },
+      "female": {
+        "fitiq": {
+          "top1_accuracy": 0.5809,
+          "within_one_size": 0.9528,
+          "expected_good_fit_rate": 0.7865,
+          "expected_size_return_rate": 0.1717,
+          "top2_accuracy": 0.864
+        },
+        "multiclass": {
+          "top1_accuracy": 0.583,
+          "within_one_size": 0.9483,
+          "expected_good_fit_rate": 0.7844,
+          "expected_size_return_rate": 0.1729
+        },
+        "rules": {
+          "top1_accuracy": 0.5398,
+          "within_one_size": 0.9377,
+          "expected_good_fit_rate": 0.7654,
+          "expected_size_return_rate": 0.1837
+        },
+        "size_chart": {
+          "top1_accuracy": 0.4479,
+          "within_one_size": 0.8934,
+          "expected_good_fit_rate": 0.7169,
+          "expected_size_return_rate": 0.2114
+        },
+        "oracle": {
+          "expected_good_fit_rate": 0.8803,
+          "expected_size_return_rate": 0.1182
+        }
+      }
+    },
+    "cold_start_products": {
+      "fitiq": {
+        "top1_accuracy": 0.5502,
+        "within_one_size": 0.9606,
+        "expected_good_fit_rate": 0.7946,
+        "expected_size_return_rate": 0.1671,
+        "top2_accuracy": 0.8521
+      },
+      "multiclass": {
+        "top1_accuracy": 0.5454,
+        "within_one_size": 0.9574,
+        "expected_good_fit_rate": 0.7925,
+        "expected_size_return_rate": 0.1683
+      },
+      "rules": {
+        "top1_accuracy": 0.5277,
+        "within_one_size": 0.9429,
+        "expected_good_fit_rate": 0.782,
+        "expected_size_return_rate": 0.1743
+      },
+      "size_chart": {
+        "top1_accuracy": 0.4401,
+        "within_one_size": 0.8658,
+        "expected_good_fit_rate": 0.7168,
+        "expected_size_return_rate": 0.2114
+      },
+      "oracle": {
+        "expected_good_fit_rate": 0.8866,
+        "expected_size_return_rate": 0.1147
+      }
+    },
+    "by_capture_and_known_size": {
+      "photo_fs": {
+        "fitiq": {
+          "top1_accuracy": 0.5803,
+          "within_one_size": 0.9635,
+          "expected_good_fit_rate": 0.7728,
+          "expected_size_return_rate": 0.1795,
+          "top2_accuracy": 0.8739
+        },
+        "multiclass": {
+          "top1_accuracy": 0.5776,
+          "within_one_size": 0.9617,
+          "expected_good_fit_rate": 0.7716,
+          "expected_size_return_rate": 0.1802
+        },
+        "rules": {
+          "top1_accuracy": 0.55,
+          "within_one_size": 0.952,
+          "expected_good_fit_rate": 0.7576,
+          "expected_size_return_rate": 0.1882
+        },
+        "size_chart": {
+          "top1_accuracy": 0.4478,
+          "within_one_size": 0.8712,
+          "expected_good_fit_rate": 0.6906,
+          "expected_size_return_rate": 0.2263
+        },
+        "oracle": {
+          "expected_good_fit_rate": 0.8601,
+          "expected_size_return_rate": 0.1297
+        }
+      },
+      "photo_fs+usual_size": {
+        "fitiq": {
+          "top1_accuracy": 0.6337,
+          "within_one_size": 0.9779,
+          "expected_good_fit_rate": 0.8008,
+          "expected_size_return_rate": 0.1636,
+          "top2_accuracy": 0.9053
+        },
+        "multiclass": {
+          "top1_accuracy": 0.6356,
+          "within_one_size": 0.9785,
+          "expected_good_fit_rate": 0.8017,
+          "expected_size_return_rate": 0.1631
+        },
+        "rules": {
+          "top1_accuracy": 0.5832,
+          "within_one_size": 0.961,
+          "expected_good_fit_rate": 0.7789,
+          "expected_size_return_rate": 0.176
+        },
+        "size_chart": {
+          "top1_accuracy": 0.4421,
+          "within_one_size": 0.8802,
+          "expected_good_fit_rate": 0.688,
+          "expected_size_return_rate": 0.2278
+        },
+        "oracle": {
+          "expected_good_fit_rate": 0.8607,
+          "expected_size_return_rate": 0.1294
+        }
+      },
+      "photo_f": {
+        "fitiq": {
+          "top1_accuracy": 0.5205,
+          "within_one_size": 0.9404,
+          "expected_good_fit_rate": 0.7251,
+          "expected_size_return_rate": 0.2067,
+          "top2_accuracy": 0.8136
+        },
+        "multiclass": {
+          "top1_accuracy": 0.5175,
+          "within_one_size": 0.9409,
+          "expected_good_fit_rate": 0.7231,
+          "expected_size_return_rate": 0.2078
+        },
+        "rules": {
+          "top1_accuracy": 0.506,
+          "within_one_size": 0.9213,
+          "expected_good_fit_rate": 0.7174,
+          "expected_size_return_rate": 0.2111
+        },
+        "size_chart": {
+          "top1_accuracy": 0.4434,
+          "within_one_size": 0.8732,
+          "expected_good_fit_rate": 0.6839,
+          "expected_size_return_rate": 0.2302
+        },
+        "oracle": {
+          "expected_good_fit_rate": 0.8558,
+          "expected_size_return_rate": 0.1322
+        }
+      },
+      "photo_f+usual_size": {
+        "fitiq": {
+          "top1_accuracy": 0.5517,
+          "within_one_size": 0.9563,
+          "expected_good_fit_rate": 0.7732,
+          "expected_size_return_rate": 0.1793,
+          "top2_accuracy": 0.8699
+        },
+        "multiclass": {
+          "top1_accuracy": 0.5668,
+          "within_one_size": 0.959,
+          "expected_good_fit_rate": 0.7796,
+          "expected_size_return_rate": 0.1756
+        },
+        "rules": {
+          "top1_accuracy": 0.5624,
+          "within_one_size": 0.9537,
+          "expected_good_fit_rate": 0.7708,
+          "expected_size_return_rate": 0.1806
+        },
+        "size_chart": {
+          "top1_accuracy": 0.4439,
+          "within_one_size": 0.8859,
+          "expected_good_fit_rate": 0.6928,
+          "expected_size_return_rate": 0.2251
+        },
+        "oracle": {
+          "expected_good_fit_rate": 0.8612,
+          "expected_size_return_rate": 0.1291
+        }
+      },
+      "basic": {
+        "fitiq": {
+          "top1_accuracy": 0.4475,
+          "within_one_size": 0.8973,
+          "expected_good_fit_rate": 0.6906,
+          "expected_size_return_rate": 0.2264,
+          "top2_accuracy": 0.7419
+        },
+        "multiclass": {
+          "top1_accuracy": 0.4355,
+          "within_one_size": 0.8856,
+          "expected_good_fit_rate": 0.6798,
+          "expected_size_return_rate": 0.2325
+        },
+        "rules": {
+          "top1_accuracy": 0.4407,
+          "within_one_size": 0.8892,
+          "expected_good_fit_rate": 0.6846,
+          "expected_size_return_rate": 0.2298
+        },
+        "size_chart": {
+          "top1_accuracy": 0.4228,
+          "within_one_size": 0.8611,
+          "expected_good_fit_rate": 0.6832,
+          "expected_size_return_rate": 0.2306
+        },
+        "oracle": {
+          "expected_good_fit_rate": 0.8595,
+          "expected_size_return_rate": 0.1301
+        }
+      },
+      "basic+usual_size": {
+        "fitiq": {
+          "top1_accuracy": 0.583,
+          "within_one_size": 0.9786,
+          "expected_good_fit_rate": 0.7939,
+          "expected_size_return_rate": 0.1675,
+          "top2_accuracy": 0.8882
+        },
+        "multiclass": {
+          "top1_accuracy": 0.5976,
+          "within_one_size": 0.9772,
+          "expected_good_fit_rate": 0.8001,
+          "expected_size_return_rate": 0.1639
+        },
+        "rules": {
+          "top1_accuracy": 0.5388,
+          "within_one_size": 0.9539,
+          "expected_good_fit_rate": 0.7709,
+          "expected_size_return_rate": 0.1806
+        },
+        "size_chart": {
+          "top1_accuracy": 0.4466,
+          "within_one_size": 0.8805,
+          "expected_good_fit_rate": 0.7056,
+          "expected_size_return_rate": 0.2178
+        },
+        "oracle": {
+          "expected_good_fit_rate": 0.869,
+          "expected_size_return_rate": 0.1247
+        }
+      }
+    }
+  },
+  "monotonicity": {
+    "perturbation": "+2 cm room on every region (ease features only)",
+    "p_small_increased_rate": 0.0,
+    "p_large_decreased_rate": 0.0
+  },
+  "return_risk": {
+    "n_train_orders": 10805,
+    "n_test_orders": 18074,
+    "base_return_rate": 0.2232,
+    "roc_auc": 0.6776,
+    "pr_auc": 0.3696,
+    "brier": 0.1614,
+    "ece": 0.0067,
+    "precision_at_top10pct": 0.4687,
+    "baseline_auc_1_minus_p_good": 0.6851,
+    "baseline_auc_product_rate": 0.6045,
+    "return_rate_followed_rec": 0.1838,
+    "return_rate_not_followed": 0.2893,
+    "_calibration_curve": [
+      {
+        "bin": 0.05,
+        "predicted": 0.0814,
+        "observed": 0.0818,
+        "n": 1564
+      },
+      {
+        "bin": 0.15,
+        "predicted": 0.1462,
+        "observed": 0.1471,
+        "n": 7428
+      },
+      {
+        "bin": 0.25,
+        "predicted": 0.2442,
+        "observed": 0.2411,
+        "n": 5085
+      },
+      {
+        "bin": 0.35,
+        "predicted": 0.3447,
+        "observed": 0.3313,
+        "n": 1956
+      },
+      {
+        "bin": 0.45,
+        "predicted": 0.4468,
+        "observed": 0.4404,
+        "n": 1258
+      },
+      {
+        "bin": 0.55,
+        "predicted": 0.538,
+        "observed": 0.4914,
+        "n": 582
+      },
+      {
+        "bin": 0.65,
+        "predicted": 0.6388,
+        "observed": 0.5205,
+        "n": 146
+      },
+      {
+        "bin": 0.75,
+        "predicted": 0.7384,
+        "observed": 0.439,
+        "n": 41
+      },
+      {
+        "bin": 0.85,
+        "predicted": 0.8273,
+        "observed": 0.3571,
+        "n": 14
+      }
+    ]
+  },
+  "feature_importance": {
+    "rule_pos_chest": 19.54,
+    "size_index": 12.21,
+    "rule_pos_waist": 6.06,
+    "body_waist": 5.75,
+    "rule_pos_hip": 4.88,
+    "body_chest": 4.14,
+    "body_hip": 3.95,
+    "stretch": 3.94,
+    "sig_chest": 3.7,
+    "body_shoulder": 3.66,
+    "sig_waist": 3.5,
+    "prod_small_rate": 3.48,
+    "sig_hip": 3.13,
+    "rule_pos_shoulder": 2.97,
+    "prod_large_rate": 2.95,
+    "brand": 2.64,
+    "preference": 2.53,
+    "sig_mean": 1.87,
+    "category": 1.32,
+    "rule_pos_inseam": 1.32
+  }
+}

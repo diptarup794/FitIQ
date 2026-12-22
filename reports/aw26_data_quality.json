@@ -1,0 +1,331 @@
+{
+  "cleaning_log": {
+    "chest: entered in cm, converted": 5,
+    "dropped: no primary measurement": 15,
+    "dropped: sizes not increasing": 1,
+    "hip: blank entered as 0": 23,
+    "hip: entered in cm, converted": 69,
+    "hip: out of range, dropped": 15,
+    "length: blank entered as 0": 12,
+    "length: out of range, dropped": 36,
+    "rows_adult": 21186,
+    "rows_in_fitiq_categories": 12329,
+    "rows_total": 30419,
+    "rows_unusable_size_label": 4,
+    "shoulder: blank entered as 0": 209,
+    "shoulder: out of range, dropped": 622,
+    "waist: blank entered as 0": 16,
+    "waist: entered in cm, converted": 3,
+    "waist: out of range, dropped": 2
+  },
+  "products": {
+    "unique_garment_specs": 867,
+    "colour_options_represented": 2349,
+    "by_category": {
+      "womens_dress": 238,
+      "womens_top": 347,
+      "mens_chinos": 42,
+      "mens_kurta": 4,
+      "mens_shirt": 46,
+      "womens_kurta": 95,
+      "mens_tshirt": 44,
+      "mens_jeans": 23,
+      "womens_jeans": 28
+    },
+    "by_brand": {
+      "Akkriti": 51,
+      "Indus Route": 9,
+      "Marigold Lane": 30,
+      "Rangmanch": 82,
+      "7 Alt": 16,
+      "Street 808": 33,
+      "Ajile": 52,
+      "People": 122,
+      "Peregrine": 26,
+      "SF Jeans": 155,
+      "Annabelle": 90,
+      "Dreamz": 20,
+      "Honey Curvytude": 33,
+      "Honey": 148
+    },
+    "fit_type_inferred": {
+      "regular": 511,
+      "relaxed": 150,
+      "oversized": 54,
+      "slim": 152
+    },
+    "fabric_inferred": {
+      "rib_knit": 78,
+      "cotton_jersey": 201,
+      "poly_crepe": 22,
+      "stretch_jersey": 228,
+      "viscose_elastane": 112,
+      "cotton_twill": 42,
+      "cotton_cambric": 4,
+      "cotton_poplin": 43,
+      "rayon": 83,
+      "stretch_denim": 34,
+      "cotton_stretch": 3,
+      "rigid_denim": 10,
+      "power_stretch_denim": 7
+    }
+  },
+  "shoulder_offset_cm (across-shoulder minus biacromial)": {
+    "male": 4.21,
+    "female": 1.66
+  },
+  "men_chart_vs_AI_Standard_file": {
+    "chest": {
+      "standard_file_cm": [
+        86.0,
+        91.0,
+        96.0,
+        101.5,
+        106.5,
+        111.5
+      ],
+      "aw26_house_cm": [
+        86.4,
+        91.4,
+        96.5,
+        101.6,
+        106.7,
+        111.8
+      ],
+      "max_abs_diff_cm": 0.5
+    },
+    "waist": {
+      "standard_file_cm": [
+        71.1,
+        76.2,
+        81.3,
+        86.4,
+        91.4,
+        96.5
+      ],
+      "aw26_house_cm": [
+        72.4,
+        77.5,
+        82.5,
+        87.6,
+        92.7,
+        97.8
+      ],
+      "max_abs_diff_cm": 1.3
+    },
+    "hip": {
+      "standard_file_cm": [
+        86.4,
+        91.4,
+        96.5,
+        101.6,
+        106.7,
+        111.8
+      ],
+      "aw26_house_cm": [
+        83.8,
+        88.9,
+        94.0,
+        99.1,
+        104.1,
+        109.2
+      ],
+      "max_abs_diff_cm": 2.6
+    },
+    "shoulder_across": {
+      "standard_file_cm": [
+        42.0,
+        43.2,
+        44.5,
+        45.8,
+        47.0,
+        48.5
+      ],
+      "aw26_house_cm": [
+        41.9,
+        43.2,
+        44.5,
+        45.7,
+        47.0,
+        48.3
+      ],
+      "max_abs_diff_cm": 0.2
+    }
+  },
+  "design_ease_by_category_cm": {
+    "womens_dress": {
+      "chest": {
+        "slim": -12.7,
+        "regular": -5.1,
+        "relaxed": 3.8,
+        "oversized": 11.4
+      },
+      "hip": {
+        "slim": -5.1,
+        "regular": 12.7,
+        "relaxed": 19.0,
+        "oversized": 21.6
+      },
+      "waist": {
+        "slim": -11.4,
+        "regular": -6.3,
+        "relaxed": 6.4,
+        "oversized": 3.8
+      }
+    },
+    "womens_top": {
+      "chest": {
+        "slim": -12.7,
+        "regular": -1.2,
+        "relaxed": 12.7,
+        "oversized": 22.9
+      },
+      "shoulder": {
+        "slim": -2.1,
+        "regular": 0.4,
+        "relaxed": 3.0,
+        "oversized": 2.3
+      },
+      "waist": {
+        "slim": -8.9,
+        "regular": 6.4,
+        "relaxed": 26.0,
+        "oversized": 31.8
+      }
+    },
+    "mens_chinos": {
+      "hip": {
+        "slim": 6.3,
+        "regular": 10.1,
+        "relaxed": 17.8,
+        "oversized": 27.3
+      },
+      "inseam": {
+        "slim": -6.3,
+        "regular": -6.4,
+        "relaxed": -2.6,
+        "oversized": -5.1
+      },
+      "waist": {
+        "slim": -2.5,
+        "regular": 3.8,
+        "relaxed": 5.1,
+        "oversized": 3.8
+      }
+    },
+    "mens_kurta": {
+      "chest": {
+        "regular": 15.2,
+        "slim": 12.2,
+        "relaxed": 18.2,
+        "oversized": 22.7
+      },
+      "shoulder": {
+        "regular": 6.1,
+        "slim": 3.1,
+        "relaxed": 9.1,
+        "oversized": 13.6
+      }
+    },
+    "mens_shirt": {
+      "chest": {
+        "slim": 11.5,
+        "regular": 14.0,
+        "relaxed": 20.4,
+        "oversized": 24.1
+      },
+      "shoulder": {
+        "slim": 8.0,
+        "regular": 8.0,
+        "relaxed": 14.4,
+        "oversized": 12.8
+      },
+      "waist": {
+        "slim": 14.0,
+        "regular": 20.3,
+        "relaxed": 22.9,
+        "oversized": 31.1
+      }
+    },
+    "womens_kurta": {
+      "chest": {
+        "slim": 2.5,
+        "regular": 7.6,
+        "relaxed": 10.2,
+        "oversized": 17.7
+      },
+      "hip": {
+        "slim": 41.9,
+        "regular": 21.6,
+        "relaxed": 17.8,
+        "oversized": 17.7
+      },
+      "shoulder": {
+        "slim": -2.4,
+        "regular": 1.1,
+        "relaxed": 1.7,
+        "oversized": 1.1
+      },
+      "waist": {
+        "slim": 33.7,
+        "regular": 16.6,
+        "relaxed": 26.7,
+        "oversized": 26.6
+      }
+    },
+    "mens_tshirt": {
+      "chest": {
+        "slim": 6.3,
+        "regular": 14.0,
+        "relaxed": 19.1,
+        "oversized": 22.8
+      },
+      "shoulder": {
+        "slim": 5.5,
+        "regular": 8.0,
+        "relaxed": 8.6,
+        "oversized": 17.5
+      }
+    },
+    "mens_jeans": {
+      "hip": {
+        "slim": 7.6,
+        "regular": 12.7,
+        "relaxed": 20.3,
+        "oversized": 20.2
+      },
+      "inseam": {
+        "slim": -7.6,
+        "regular": 0.0,
+        "relaxed": -5.1,
+        "oversized": 7.5
+      },
+      "waist": {
+        "slim": 3.8,
+        "regular": 3.8,
+        "relaxed": 5.1,
+        "oversized": 11.3
+      }
+    },
+    "womens_jeans": {
+      "hip": {
+        "slim": -5.8,
+        "regular": 2.5,
+        "relaxed": 7.6,
+        "oversized": 10.2
+      },
+      "inseam": {
+        "slim": -5.0,
+        "regular": -10.1,
+        "relaxed": -10.1,
+        "oversized": -8.9
+      },
+      "waist": {
+        "slim": -1.2,
+        "regular": 2.5,
+        "relaxed": 3.8,
+        "oversized": 3.1
+      }
+    }
+  }
+}

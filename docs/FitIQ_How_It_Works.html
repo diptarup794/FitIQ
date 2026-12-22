@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FitIQ: how it works, from photo to purchase</title>
+<style>
+  :root{
+    --ink:#1d2433; --muted:#5b6475; --line:#e3e7ee; --bg:#f6f8fb; --card:#fff;
+    --teal:#0f766e; --teal-l:#ccfbf1; --blue:#1d4ed8; --blue-l:#dbeafe;
+    --amber:#b45309; --amber-l:#fef3c7; --violet:#6d28d9; --violet-l:#ede9fe;
+    --rose:#be123c; --rose-l:#ffe4e6; --green:#15803d; --green-l:#dcfce7;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.55 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  .wrap{max-width:1080px;margin:0 auto;padding:40px 24px 80px}
+  h1{font-size:34px;margin:0 0 6px}
+  h2{font-size:22px;margin:56px 0 14px}
+  h3{margin:0 0 6px;font-size:17px}
+  p{margin:6px 0}
+  .lead{color:var(--muted);font-size:17px;max-width:760px}
+  small,.muted{color:var(--muted)}
+  code{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:13px}
+
+  /* journey strip */
+  .journey{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:22px}
+  .jstep{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 12px;text-align:center;position:relative}
+  .jstep .ico{font-size:28px}
+  .jstep b{display:block;margin-top:4px}
+  .jstep span{font-size:13px;color:var(--muted)}
+  .jstep:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:38%;color:#9aa3b2;font-weight:700}
+  .jstep .n{position:absolute;top:8px;left:10px;font-size:12px;color:#9aa3b2;font-weight:700}
+
+  /* legend */
+  .legend{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0 0;font-size:13px}
+  .chip{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12.5px;font-weight:600;margin:2px 4px 2px 0}
+  .c-data{background:var(--blue-l);color:var(--blue)}
+  .c-tech{background:var(--violet-l);color:var(--violet)}
+  .c-out{background:var(--green-l);color:var(--green)}
+  .c-rule{background:var(--amber-l);color:var(--amber)}
+
+  /* stage cards */
+  .stage{display:grid;grid-template-columns:64px 1fr;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:0 0 6px}
+  .badge{width:56px;height:56px;border-radius:14px;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800}
+  .down{text-align:center;color:#9aa3b2;font-size:22px;line-height:1;margin:2px 0 6px}
+  .flow{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+  .box{flex:1 1 150px;border-radius:12px;padding:10px 12px;font-size:13.5px;border:1px solid}
+  .box h4{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+  .box.in{background:#f5f8ff;border-color:#c7d7fb}
+  .box.in h4{color:var(--blue)}
+  .box.do{background:#f8f5ff;border-color:#d9cdf7}
+  .box.do h4{color:var(--violet)}
+  .box.out{background:#f2fbf5;border-color:#bfe8cd}
+  .box.out h4{color:var(--green)}
+  .arrow{align-self:center;color:#9aa3b2;font-weight:800;font-size:20px}
+  .example{margin-top:12px;background:#fbfaf6;border:1px dashed #e2d9b8;border-radius:12px;padding:10px 14px;font-size:14px}
+  .example b{color:var(--amber)}
+  .plain{margin-top:10px;font-size:14px;color:var(--muted)}
+
+  /* zone bars */
+  .zone{display:grid;grid-template-columns:90px 1fr 120px;gap:10px;align-items:center;font-size:13px;margin:6px 0}
+  .track{position:relative;height:14px;background:#eef1f6;border-radius:7px}
+  .win{position:absolute;top:0;bottom:0;background:#bbf7d0;border-radius:7px}
+  .dot{position:absolute;top:-3px;width:20px;height:20px;border-radius:50%;background:var(--teal);border:3px solid #fff;box-shadow:0 0 0 1px var(--teal);transform:translateX(-50%)}
+
+  /* probability bars */
+  .sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:10px}
+  .sz{border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center;background:#fff}
+  .sz.best{border:2px solid var(--teal);box-shadow:0 4px 14px rgba(15,118,110,.15)}
+  .sz .lbl{font-weight:800;font-size:18px}
+  .stack{display:flex;height:16px;border-radius:5px;overflow:hidden;margin:8px 0 4px;gap:2px;background:#fff}
+  .s{background:#f59e0b}.g{background:#10b981}.l{background:#6366f1}
+  .sz small{display:block}
+
+  /* loop */
+  .loop{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+  .lp{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13.5px;position:relative}
+  .lp:not(:last-child)::after{content:"→";position:absolute;right:-11px;top:40%;color:#9aa3b2;font-weight:800}
+
+  /* table */
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+  th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{background:#f1f4f8;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+  tr:last-child td{border-bottom:0}
+
+  /* backstage */
+  .back{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+  .bk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+  .bk .ico{font-size:24px}
+
+  /* results */
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+  .kpi .v{font-size:30px;font-weight:800;color:var(--teal)}
+  .kpi .v s{color:#9aa3b2;font-size:18px;font-weight:600;text-decoration:none;margin-right:6px}
+  .note{font-size:13px;color:var(--muted);margin-top:8px}
+
+  @media (max-width:820px){
+    .journey,.loop,.kpis,.back,.sizes{grid-template-columns:1fr 1fr}
+    .jstep::after,.lp::after{display:none}
+    .stage{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>FitIQ: from photo to the right size</h1>
+<p class="lead">This is the whole story in six steps: what the shopper does, what happens behind the screen, which technology does it, and what data it uses.</p>
+
+<!-- ============ JOURNEY STRIP ============ -->
+<div class="journey">
+  <div class="jstep"><span class="n">1</span><div class="ico">📸</div><b>Take photos</b><span>or enter height &amp; weight</span></div>
+  <div class="jstep"><span class="n">2</span><div class="ico">📏</div><b>Body measured</b><span>8 measurements + ranges</span></div>
+  <div class="jstep"><span class="n">3</span><div class="ico">👕</div><b>Open a product</b><span>each size has its own measurements</span></div>
+  <div class="jstep"><span class="n">4</span><div class="ico">🎯</div><b>Every size checked</b><span>chance it fits, small or large</span></div>
+  <div class="jstep"><span class="n">5</span><div class="ico">🛍️</div><b>Recommend &amp; buy</b><span>why, fit map, stock, reserve</span></div>
+  <div class="jstep"><span class="n">6</span><div class="ico">🔁</div><b>Feedback</b><span>next time is more accurate</span></div>
+</div>
+
+<div class="legend">
+  <span><span class="chip c-data">Data</span>what goes in</span>
+  <span><span class="chip c-tech">AI / tech</span>what does the work</span>
+  <span><span class="chip c-rule">Rules</span>tailoring knowledge</span>
+  <span><span class="chip c-out">Output</span>what the shopper sees</span>
+</div>
+
+<h2>Step by step</h2>
+
+<!-- ============ STEP 1 ============ -->
+<div class="stage">
+  <div class="badge">1</div>
+  <div>
+    <h3>📸 The shopper takes photos and FitIQ checks they're usable</h3>
+    <p>The shopper gives their height, then takes a front photo and a side photo (a back or 45° photo is optional). Shoppers who skip photos enter height and weight only.</p>
+    <div class="flow">
+      <div class="box in"><h4>Data in</h4>Photos · height · gender · (weight)</div>
+      <div class="arrow">→</div>
+      <div class="box do"><h4>Tech</h4><span class="chip c-tech">MediaPipe Pose</span> finds 33 body points (shoulders, hips, ankles)<br><span class="chip c-tech">MediaPipe Segmenter</span> cuts the body outline from the background</div>
+      <div class="arrow">→</div>
+      <div class="box do"><h4>Quality check</h4>Is it bright and sharp, one person, full body in frame, arms away from the body? If not, it gives a tip such as <i>"move back, your feet aren't visible"</i>.</div>
+      <div class="arrow">→</div>
+      <div class="box out"><h4>Output</h4>A body <b>outline</b> + widths and depths in cm at chest, waist and hip</div>
+    </div>
+    <div class="example">🔒 <b>Privacy:</b> photos are processed in memory and then thrown away. They are never saved. Only the outline and the numbers are kept.</div>
+    <p class="plain"><b>In plain words:</b> your height tells FitIQ how many cm one pixel is. It then measures how wide your body outline is from the front and how deep it is from the side.</p>
+  </div>
+</div>
+<div class="down">▼</div>
+
+<!-- ============ STEP 2 ============ -->
+<div class="stage">
+  <div class="badge">2</div>
+  <div>
+    <h3>📏 The body model turns the outline into tape-measure numbers</h3>
+    <p>Widths from a photo aren't tape measurements: clothes add bulk, and a body isn't a perfect oval. A trained model corrects for this.</p>
+    <div class="flow">
+      <div class="box in"><h4>Data in</h4>Widths &amp; depths from step 1 + height, weight, gender</div>
+      <div class="arrow">→</div>
+      <div class="box do"><h4>AI model 1</h4><span class="chip c-tech">Body Measurement Model</span><br>CatBoost, trained on <span class="chip c-data">ANSUR II</span>: 6,068 people measured with a tape</div>
+      <div class="arrow">→</div>
+      <div class="box out"><h4>Output: Fit Profile</h4>chest · waist · hip · shoulder · sleeve · inseam · neck · thigh<br><b>each with a range</b> ("97 cm, likely 92–101")</div>
+    </div>
+    <div class="example"><b>Example:</b> chest <b>97 cm</b> (likely 92–101) · waist <b>84 cm</b> (80–88) · shoulder <b>45 cm</b> (44–46)<br>
+      Accuracy: on average within <b>2–2.6 cm</b> for chest, waist and hip with two photos. With height &amp; weight only it's within 3.5–5.7 cm, so the range is wider.</div>
+    <p class="plain"><b>Why ranges?</b> FitIQ says honestly how sure it is. A blurry photo gives a wider range, and later steps take that uncertainty into account.</p>
+  </div>
+</div>
+<div class="down">▼</div>
+
+<!-- ============ STEP 3 ============ -->
+<div class="stage">
+  <div class="badge">3</div>
+  <div>
+    <h3>👕 The shopper opens a product, and each size has real measurements</h3>
+    <div class="flow">
+      <div class="box in"><h4>Data in: catalogue</h4>For <b>each size</b>: garment chest, waist, shoulder, sleeve… in cm<br>+ fabric stretch, cut (slim / regular / oversized), brand</div>
+      <div class="arrow">→</div>
+      <div class="box do"><h4>Rules</h4><span class="chip c-rule">Fit Rules Engine</span><br>Which zones matter for this item?<br>Shirt → chest, waist, shoulder, sleeve<br>Jeans → waist, hip, thigh, inseam</div>
+      <div class="arrow">→</div>
+      <div class="box out"><h4>Output</h4>A "comfort window" for each zone: how much spare room feels right</div>
+    </div>
+    <p class="plain"><b>Room (ease)</b> = garment measurement − body measurement. A regular shirt feels good with about <b>6–19 cm</b> of room at the chest. A slim-fit shopper wants less room and an oversized tee is meant to have more, so the window moves.</p>
+  </div>
+</div>
+<div class="down">▼</div>
+
+<!-- ============ STEP 4 ============ -->
+<div class="stage">
+  <div class="badge">4</div>
+  <div>
+    <h3>🎯 Every size is checked, zone by zone</h3>
+    <p><b>4a. Rules:</b> place the body in each size and measure the room in each zone. <span class="muted">(Example, size M shirt)</span></p>
+    <div class="zone"><span>Chest</span><div class="track"><div class="win" style="left:30%;width:45%"></div><div class="dot" style="left:52%"></div></div><span>+11 cm ✅ good</span></div>
+    <div class="zone"><span>Waist</span><div class="track"><div class="win" style="left:20%;width:65%"></div><div class="dot" style="left:45%"></div></div><span>+14 cm ✅ good</span></div>
+    <div class="zone"><span>Shoulder</span><div class="track"><div class="win" style="left:25%;width:40%"></div><div class="dot" style="left:30%"></div></div><span>+1.5 cm ⚠️ snug</span></div>
+    <div class="zone"><span>Sleeve</span><div class="track"><div class="win" style="left:35%;width:30%"></div><div class="dot" style="left:50%"></div></div><span>+0.5 cm ✅ good</span></div>
+    <p class="muted" style="font-size:12.5px">Green = comfort window · dot = this shopper's room in size M</p>
+
+    <p style="margin-top:14px"><b>4b. AI:</b> the garment fit model turns those positions into a probability for each size.</p>
+    <div class="flow">
+      <div class="box in"><h4>Data in (46 features)</h4>Room in each zone · body numbers + their uncertainty · fabric, cut, brand · how earlier buyers found this product · this shopper's own past feedback</div>
+      <div class="arrow">→</div>
+      <div class="box do"><h4>AI model 2</h4><span class="chip c-tech">Garment Fit Model</span><br>Two CatBoost models (too small? too large?) with physics guardrails: more room can never make a size "tighter"</div>
+      <div class="arrow">→</div>
+      <div class="box out"><h4>Output</h4>For each size: <b>P(too small) · P(good) · P(too large)</b></div>
+    </div>
+
+    <div class="sizes">
+      <div class="sz"><div class="lbl">S</div><div class="stack"><div class="s" style="width:62%"></div><div class="g" style="width:36%"></div><div class="l" style="width:2%"></div></div><small>36% good · mostly too small</small></div>
+      <div class="sz best"><div class="lbl">M ★</div><div class="stack"><div class="s" style="width:9%"></div><div class="g" style="width:86%"></div><div class="l" style="width:5%"></div></div><small><b>86% good</b></small></div>
+      <div class="sz"><div class="lbl">L</div><div class="stack"><div class="s" style="width:2%"></div><div class="g" style="width:52%"></div><div class="l" style="width:46%"></div></div><small>52% good · may be roomy</small></div>
+      <div class="sz"><div class="lbl">XL</div><div class="stack"><div class="s" style="width:1%"></div><div class="g" style="width:14%"></div><div class="l" style="width:85%"></div></div><small>14% good · too large</small></div>
+    </div>
+    <p class="muted" style="font-size:12.5px;margin-top:6px"><span class="chip" style="background:#fef3c7;color:#92400e">■ too small</span><span class="chip" style="background:#d1fae5;color:#065f46">■ good fit</span><span class="chip" style="background:#e0e7ff;color:#3730a3">■ too large</span> (illustrative example)</p>
+    <p class="plain"><b>Why rules + AI?</b> The rules give a physically sensible starting point. The AI learns what rules can't: a brand runs small, this shopper likes things loose, a photo was blurry.</p>
+  </div>
+</div>
+<div class="down">▼</div>
+
+<!-- ============ STEP 5 ============ -->
+<div class="stage">
+  <div class="badge">5</div>
+  <div>
+    <h3>🛍️ Recommend, explain, then shop</h3>
+    <div class="flow">
+      <div class="box do"><h4>Decision layer</h4><span class="chip c-tech">Size Ranking &amp; Confidence</span><br>Best size = highest P(good)<br>Confidence = high / medium / low<br>Between sizes? → offer the alternative</div>
+      <div class="arrow">→</div>
+      <div class="box out"><h4>Shopper sees</h4>⭐ <b>M · 86% likely to fit · High confidence</b><br>"Why M, not S / L?"<br>Fit map on a 3D model (shoulder slightly snug)<br>"Size up for a relaxed feel"</div>
+    </div>
+    <div class="flow">
+      <div class="box do"><h4>AI model 4</h4><span class="chip c-tech">Return-Risk Model</span><br>If the shopper picks a different size: "this size has a higher chance of coming back"</div>
+      <div class="arrow">→</div>
+      <div class="box do"><h4>Inventory</h4>Is size M in stock online or in a store nearby?</div>
+      <div class="arrow">→</div>
+      <div class="box out"><h4>Action</h4>Buy online, or <b>reserve in store</b> (the shopper confirms first)</div>
+    </div>
+    <div class="example"><b>In store:</b> scan the shelf QR and the shopper's size for that exact product shows on their phone. Store staff can look up a customer's Fit Profile (with consent).<br>
+    <b>Designer Showroom:</b> a 3D model built from the shopper's measurements wears the garment, with the fit map shown on the body.</div>
+  </div>
+</div>
+<div class="down">▼</div>
+
+<!-- ============ STEP 6 ============ -->
+<div class="stage">
+  <div class="badge">6</div>
+  <div>
+    <h3>🔁 Feedback makes the next recommendation better</h3>
+    <div class="loop">
+      <div class="lp">💬 Shopper says:<br><i>"M was a bit tight at the chest"</i></div>
+      <div class="lp">👤 <b>Personal learning</b><br>"Likes about +2 cm more room up top"<br><span class="chip c-tech">Bayesian update</span></div>
+      <div class="lp">🏷️ <b>Product learning</b><br>Many say tight → product flagged <b>"runs small"</b></div>
+      <div class="lp">🎯 Next time:<br>recommends <b>L</b> for this shopper, and others get a warning for that product</div>
+    </div>
+    <p class="plain">Feedback updates the numbers instantly; the model isn't retrained. It's used to improve the model only if the shopper gave consent.</p>
+  </div>
+</div>
+<div class="down">▼</div>
+
+<!-- ============ TAPU ============ -->
+<div class="stage">
+  <div class="badge" style="background:#6d28d9">🤖</div>
+  <div>
+    <h3>Tapu, the assistant, connects everything</h3>
+    <p>Tapu doesn't invent answers. It works out what you're asking and <b>calls the same models above</b> as tools.</p>
+    <div class="flow">
+      <div class="box in"><h4>Shopper asks</h4>"Kaunsa size lu, and is it in Mumbai?"</div>
+      <div class="arrow">→</div>
+      <div class="box do"><h4>Understands</h4><span class="chip c-tech">Intent router</span> (English + Hinglish)<br>→ 2 questions: size + stock</div>
+      <div class="arrow">→</div>
+      <div class="box do"><h4>Calls tools</h4>Fit model (step 4) · Ranking (step 5) · Inventory · Knowledge search (fabric, returns, privacy)</div>
+      <div class="arrow">→</div>
+      <div class="box out"><h4>Answers + acts</h4>"M, 86% fit. 3 in stock at Phoenix Mall." Moves the 3D camera, shows the fit map, offers to reserve (asks first)</div>
+    </div>
+    <p class="plain">Tech: <span class="chip c-tech">LangGraph agent</span> <span class="chip c-tech">TF-IDF search</span> <span class="chip c-tech">Browser voice (Hindi/English)</span>. No LLM is switched on; an Azure OpenAI hook is ready if needed.</p>
+  </div>
+</div>
+
+<!-- ============ BACKSTAGE ============ -->
+<h2>Backstage: how the AI was trained</h2>
+<p class="muted">The shopper never sees this part, but it's why the models work.</p>
+<div class="back">
+  <div class="bk"><div class="ico">📐</div><h3>ANSUR II body data</h3><p>6,068 people measured with a tape (a public US Army survey). It taught <b>Model 1</b> how photo widths relate to real measurements.</p><p><span class="chip c-data">foundation</span></p></div>
+  <div class="bk"><div class="ico">🧪</div><h3>Fit simulator</h3><p>No public data has body + garment + "did it fit?". So FitIQ simulated shoppers (ANSUR bodies) trying the catalogue, with hidden brand quirks and personal tastes. This trained <b>Models 2 and 4</b>.</p><p><span class="chip c-data">~590k tries</span></p></div>
+  <div class="bk"><div class="ico">🌍</div><h3>Real reviews check</h3><p>275k real fit reviews (RentTheRunway, ModCloth) confirmed that <b>"how others found this product"</b> is the strongest real signal. That's why step 6 exists.</p><p><span class="chip c-data">reality check</span></p></div>
+</div>
+<div class="example" style="margin-top:12px"><b>Phase 1:</b> Pantaloons' <b>WA2026</b> garment fit data, body fit data and catalogues replace the simulated parts and ground the body model in Indian body types.</div>
+
+<!-- ============ SUMMARY TABLE ============ -->
+<h2>Cheat sheet: every component in one table</h2>
+<table>
+  <tr><th>#</th><th>Component</th><th>Technology</th><th>Takes in</th><th>Gives out</th></tr>
+  <tr><td>0</td><td>Photo check &amp; outline</td><td>MediaPipe Pose + Segmenter</td><td>Photos, height</td><td>Body widths &amp; depths, quality score</td></tr>
+  <tr><td>1</td><td>Body Measurement Model</td><td>CatBoost (quantile) · ANSUR II</td><td>Widths, height, weight, gender</td><td>8 measurements + ranges</td></tr>
+  <tr><td>5</td><td>Fit Rules Engine</td><td>Tailoring rules</td><td>Body + garment size measurements</td><td>Room per zone vs comfort window</td></tr>
+  <tr><td>2</td><td>Garment Fit Model</td><td>CatBoost ×2 + calibration</td><td>Room per zone, uncertainty, brand, fabric, history</td><td>P(small / good / large) per size</td></tr>
+  <tr><td>3</td><td>Size Ranking &amp; Confidence</td><td>Decision rules</td><td>Probabilities for all sizes</td><td>Best size, confidence, alternative, "why not"</td></tr>
+  <tr><td>4</td><td>Return-Risk Model</td><td>CatBoost</td><td>Chosen size vs recommended, fit probability</td><td>Chance of a size return</td></tr>
+  <tr><td>6</td><td>Feedback Learning</td><td>Bayesian update</td><td>"Tight / loose / good" feedback</td><td>Personal offset · product "runs small / large"</td></tr>
+  <tr><td>9</td><td>Tapu assistant</td><td>LangGraph + TF-IDF search</td><td>Shopper's question</td><td>Answer + showroom actions</td></tr>
+</table>
+
+<!-- ============ RESULTS ============ -->
+<h2>What it achieved (on the simulated catalogue)</h2>
+<div class="kpis">
+  <div class="kpi"><div class="v"><s>67%</s>73%</div>good-fit rate vs. picking from the size chart</div>
+  <div class="kpi"><div class="v">2–2.6 cm</div>average body measurement error (chest, waist, hip; 2 photos)</div>
+  <div class="kpi"><div class="v">95%</div>recommended size is the right one or one size away</div>
+  <div class="kpi"><div class="v"><s>31%</s>20%</div>return rate: ignoring vs following the recommendation</div>
+</div>
+<p class="note">Results are on simulated shoppers and the demo catalogue. With height &amp; weight only (no photos, no usual size), FitIQ is weaker than the size chart, so the app pushes for photos or "your usual size".</p>
+
+</div>
+</body>
+</html>

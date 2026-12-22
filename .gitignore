@@ -1,0 +1,16 @@
+.venv/
+node_modules/
+frontend/dist/
+runtime/
+data/raw/
+__pycache__/
+*.pyc
+catboost_info/
+.DS_Store
+.env
+.venv-tryon/
+.claude/settings.local.json
+
+# personal voice recordings and Office lock files
+docs/*.m4a
+~$*

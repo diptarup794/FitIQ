@@ -1,0 +1,65 @@
+// Human model, swappable alternatives, Ask Tapu and phone layout. Usage: node scripts/showroom_v2_check.mjs <outdir>
+import { chromium } from 'playwright'
+const out = process.argv[2] || '.'
+const base = process.env.FITIQ_URL || 'http://localhost:8000'
+const login = async (name, phone) => (await (await fetch(`${base}/api/auth/customer`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name, phone }) })).json()).token
+const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] })
+const errors = []
+async function open(viewport, token, pid, extra = {}) {
+  const page = await browser.newPage({ viewport, ...extra })
+  page.on('pageerror', (e) => errors.push(e.message))
+  page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()) })
+  await page.goto(base + '/')
+  await page.evaluate((t) => { localStorage.setItem('fitiq_token', t); localStorage.setItem('fitiq.tour.done', '1'); localStorage.removeItem('fitiq.showroom.tier'); localStorage.removeItem('fitiq.showroom.finish') }, token)
+  await page.goto(`${base}/#/showroom/${pid}`); await page.reload({ waitUntil: 'domcontentloaded', timeout: 120000 })
+  await page.waitForSelector('.sr-name', { timeout: 90000 }); await page.waitForTimeout(6000)
+  return page
+}
+// desktop, male
+const t1 = await login('Aarav Sen', '9000000001')
+let page = await open({ width: 1440, height: 900 }, t1, 'PF-MSH-002')
+await page.screenshot({ path: `${out}/v2-desktop-male.png` })
+await page.getByRole('button', { name: 'Portrait', exact: true }).click(); await page.waitForTimeout(2000)
+await page.screenshot({ path: `${out}/v2-face-male.png` })
+await page.getByRole('button', { name: 'Full look', exact: true }).click(); await page.waitForTimeout(1600)
+const tags = await page.locator('.sr-alt-tag').allTextContents()
+console.log('alternatives:', tags.map((t) => t.split('₹')[0]))
+const before = await page.locator('.sr-name').textContent()
+await page.locator('.sr-alt-tag').first().dispatchEvent('click'); await page.waitForTimeout(2600)
+console.log('swap:', before, '->', await page.locator('.sr-name').textContent(), '| hash', await page.evaluate(() => location.hash))
+await page.screenshot({ path: `${out}/v2-after-swap.png` })
+await page.getByRole('button', { name: 'Fit map', exact: true }).click(); await page.waitForTimeout(2200)
+await page.screenshot({ path: `${out}/v2-fitmap.png` })
+console.log('fit legend rows:', await page.locator('.sr-fit-row').count(), '| numbered markers:', await page.locator('.sr-num-3d').count())
+await page.getByRole('button', { name: 'Garment', exact: true }).click(); await page.waitForTimeout(800)
+await page.getByRole('button', { name: 'Wardrobe' }).click(); await page.waitForTimeout(3200)
+await page.screenshot({ path: `${out}/v2-wardrobe-3d.png` })
+await page.getByRole('button', { name: 'See all', exact: true }).click(); await page.waitForTimeout(1800)
+await page.screenshot({ path: `${out}/v2-wardrobe.png` })
+const wdBefore = await page.locator('.sr-name').textContent()
+await page.locator('.wd-item').nth(2).click(); await page.waitForTimeout(2600)
+console.log('wardrobe try-on:', wdBefore, '->', await page.locator('.sr-name').textContent(), '| overlay gone:', (await page.locator('.wd-overlay').count()) === 0)
+await page.locator('.tour-buddy').click(); await page.waitForTimeout(400)
+await page.getByRole('button', { name: 'What size should I get?' }).click()
+await page.waitForSelector('.tapu-msg.bot >> nth=1', { timeout: 20000 }); await page.waitForTimeout(800)
+await page.screenshot({ path: `${out}/v2-tapu-chat.png` })
+console.log('ask fitiq fab visible:', await page.locator('.chat-fab').count())
+await page.close()
+// desktop, female
+const t2 = await login('Meera Iyer', '9000000002')
+page = await open({ width: 1440, height: 900 }, t2, 'PF-WKU-004')
+await page.getByRole('button', { name: 'Portrait', exact: true }).click(); await page.waitForTimeout(2000)
+await page.screenshot({ path: `${out}/v2-face-female.png` })
+await page.getByRole('button', { name: 'Back', exact: true }).click(); await page.waitForTimeout(2000)
+await page.screenshot({ path: `${out}/v2-back-female.png` })
+await page.getByRole('button', { name: 'Full look', exact: true }).click(); await page.waitForTimeout(1800)
+await page.screenshot({ path: `${out}/v2-desktop-female.png` })
+await page.close()
+// phone
+page = await open({ width: 390, height: 844 }, t2, 'PF-WKU-004', { isMobile: true, hasTouch: true, deviceScaleFactor: 2 })
+await page.screenshot({ path: `${out}/v2-phone.png` })
+await page.locator('.sr-toggle').click(); await page.waitForTimeout(700)
+await page.screenshot({ path: `${out}/v2-phone-panel-closed.png` })
+await page.close()
+console.log(errors.length ? errors.slice(0, 10).join('\n') : 'no errors')
+await browser.close()

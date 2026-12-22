@@ -1,0 +1,170 @@
+{
+  "rent_the_runway": {
+    "n_train": 154094,
+    "n_test": 38450,
+    "split": "temporal, cutoff 2017-07-01",
+    "label_distribution_test": {
+      "good": 0.7286,
+      "too_small": 0.1449,
+      "too_large": 0.1265
+    },
+    "ablation": {
+      "majority class ('always good fit')": {
+        "macro_f1": 0.281,
+        "balanced_accuracy": 0.3333,
+        "auc_ovr_macro": 0.5,
+        "per_class_f1": {
+          "too_small": 0.0,
+          "good": 0.843,
+          "too_large": 0.0
+        },
+        "per_class_recall": {
+          "too_small": 0.0,
+          "good": 1.0,
+          "too_large": 0.0
+        }
+      },
+      "body + chosen size": {
+        "macro_f1": 0.3659,
+        "balanced_accuracy": 0.4733,
+        "auc_ovr_macro": 0.6341,
+        "per_class_f1": {
+          "too_small": 0.33,
+          "good": 0.484,
+          "too_large": 0.283
+        },
+        "per_class_recall": {
+          "too_small": 0.547,
+          "good": 0.35,
+          "too_large": 0.524
+        }
+      },
+      "+ product fit history": {
+        "macro_f1": 0.4802,
+        "balanced_accuracy": 0.5925,
+        "auc_ovr_macro": 0.7492,
+        "per_class_f1": {
+          "too_small": 0.434,
+          "good": 0.612,
+          "too_large": 0.395
+        },
+        "per_class_recall": {
+          "too_small": 0.665,
+          "good": 0.484,
+          "too_large": 0.628
+        }
+      },
+      "+ product & customer history (full)": {
+        "macro_f1": 0.4935,
+        "balanced_accuracy": 0.6021,
+        "auc_ovr_macro": 0.7582,
+        "per_class_f1": {
+          "too_small": 0.442,
+          "good": 0.631,
+          "too_large": 0.407
+        },
+        "per_class_recall": {
+          "too_small": 0.664,
+          "good": 0.507,
+          "too_large": 0.636
+        }
+      }
+    },
+    "returning_customers": {
+      "macro_f1": 0.4968,
+      "balanced_accuracy": 0.6036,
+      "auc_ovr_macro": 0.7579,
+      "per_class_f1": {
+        "too_small": 0.446,
+        "good": 0.624,
+        "too_large": 0.42
+      },
+      "per_class_recall": {
+        "too_small": 0.65,
+        "good": 0.499,
+        "too_large": 0.662
+      },
+      "n": 22411
+    },
+    "new_customers": {
+      "macro_f1": 0.4875,
+      "balanced_accuracy": 0.5968,
+      "auc_ovr_macro": 0.7575,
+      "per_class_f1": {
+        "too_small": 0.436,
+        "good": 0.641,
+        "too_large": 0.385
+      },
+      "per_class_recall": {
+        "too_small": 0.682,
+        "good": 0.518,
+        "too_large": 0.59
+      },
+      "n": 16039
+    },
+    "feature_importance": {
+      "item_prev_large_rate": 12.87,
+      "item_prev_small_rate": 11.97,
+      "size_minus_item_mean": 7.84,
+      "item_prev_n": 7.44,
+      "size": 6.56,
+      "item_prev_mean_size": 5.56,
+      "age": 5.37,
+      "bmi": 4.82,
+      "occasion": 4.78,
+      "category": 4.61,
+      "body_type": 4.34,
+      "size_minus_user_mean": 4.31,
+      "weight": 4.23,
+      "height": 3.81,
+      "user_prev_mean_size": 2.87,
+      "cup": 2.27,
+      "bust_band": 1.93,
+      "user_prev_large_rate": 1.57,
+      "user_prev_n": 1.45,
+      "user_prev_small_rate": 1.41
+    }
+  },
+  "modcloth": {
+    "n_train": 66085,
+    "n_test": 16705,
+    "split": "grouped by customer (no customer in both)",
+    "label_distribution_test": {
+      "good": 0.6861,
+      "too_large": 0.1571,
+      "too_small": 0.1568
+    },
+    "ablation": {
+      "body + chosen size": {
+        "macro_f1": 0.452,
+        "balanced_accuracy": 0.4946,
+        "auc_ovr_macro": 0.6616,
+        "per_class_f1": {
+          "too_small": 0.332,
+          "good": 0.642,
+          "too_large": 0.381
+        },
+        "per_class_recall": {
+          "too_small": 0.446,
+          "good": 0.552,
+          "too_large": 0.486
+        }
+      },
+      "+ product fit history": {
+        "macro_f1": 0.4047,
+        "balanced_accuracy": 0.4265,
+        "auc_ovr_macro": 0.6464,
+        "per_class_f1": {
+          "too_small": 0.242,
+          "good": 0.647,
+          "too_large": 0.325
+        },
+        "per_class_recall": {
+          "too_small": 0.236,
+          "good": 0.594,
+          "too_large": 0.45
+        }
+      }
+    }
+  }
+}

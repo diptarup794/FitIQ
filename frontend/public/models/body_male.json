@@ -1,0 +1,75 @@
+{
+ "vertices": 13718,
+ "faces": 27420,
+ "labels": [
+  "torso",
+  "neck",
+  "head",
+  "upperarm_L",
+  "upperarm_R",
+  "forearm_L",
+  "forearm_R",
+  "hand_L",
+  "hand_R",
+  "thigh_L",
+  "thigh_R",
+  "calf_L",
+  "calf_R",
+  "foot_L",
+  "foot_R"
+ ],
+ "joints": [
+  "upperarm01.L",
+  "lowerarm01.L",
+  "wrist.L",
+  "upperarm01.R",
+  "lowerarm01.R",
+  "wrist.R",
+  "upperleg01.L",
+  "lowerleg01.L",
+  "foot.L",
+  "upperleg01.R",
+  "lowerleg01.R",
+  "foot.R",
+  "neck01",
+  "head"
+ ],
+ "source": "Anny (Apache-2.0), MakeHuman topology (CC0)",
+ "arrays": {
+  "position": {
+   "offset": 0,
+   "dtype": "float32",
+   "length": 41196
+  },
+  "morph:weight_lo": {
+   "offset": 164784,
+   "dtype": "float32",
+   "length": 41196
+  },
+  "morph:weight_hi": {
+   "offset": 329568,
+   "dtype": "float32",
+   "length": 41196
+  },
+  "morph:muscle_lo": {
+   "offset": 494352,
+   "dtype": "float32",
+   "length": 41196
+  },
+  "morph:muscle_hi": {
+   "offset": 659136,
+   "dtype": "float32",
+   "length": 41196
+  },
+  "index": {
+   "offset": 823920,
+   "dtype": "uint16",
+   "length": 82260
+  },
+  "label": {
+   "offset": 988440,
+   "dtype": "uint8",
+   "length": 13718
+  }
+ }
+}
