@@ -1,0 +1,41 @@
+{
+  "name": "Arjun Mehta",
+  "mobile": "9000000201",
+  "gender": "male",
+  "age": 29,
+  "height_cm": 178,
+  "weight_kg": 78,
+  "city": "Bengaluru",
+  "preference": "slim",
+  "ai_generated": true,
+  "provider": "Google Antigravity agent (gemini-4-neon-medium, built-in image tool)",
+  "note": "Fictitious person; photos are AI-generated (no real person). Sign up in FitIQ with this name, mobile, height and weight, then upload the four photos.",
+  "photos": {
+    "front": "front.jpg",
+    "side": "side.jpg",
+    "back": "back.jpg",
+    "angle45": "angle45.jpg"
+  },
+  "quality": {
+    "front": {
+      "ok": true,
+      "view_detected": "front",
+      "issues": []
+    },
+    "side": {
+      "ok": true,
+      "view_detected": "side",
+      "issues": []
+    },
+    "back": {
+      "ok": true,
+      "view_detected": "back",
+      "issues": []
+    },
+    "angle45": {
+      "ok": true,
+      "view_detected": "angle45",
+      "issues": []
+    }
+  }
+}

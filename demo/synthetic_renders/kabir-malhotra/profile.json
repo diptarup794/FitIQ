@@ -1,0 +1,34 @@
+{
+  "name": "Kabir Malhotra",
+  "mobile": "9000000104",
+  "gender": "male",
+  "height_cm": 183.4,
+  "weight_kg": 78.7,
+  "city": "Delhi",
+  "preference": "regular",
+  "true_measurements_cm": {
+    "chest": 99.6,
+    "waist": 85.9,
+    "hip": 98.2,
+    "shoulder": 42.7,
+    "sleeve": 66.5,
+    "inseam": 91.7,
+    "neck": 43.1,
+    "thigh": 59.0
+  },
+  "look": {
+    "skin": "#f1c27d",
+    "hair": "#3b2a1f",
+    "hairStyle": "short",
+    "top": "#e8e4da",
+    "bottom": "#303846",
+    "lips": "#b06a5c"
+  },
+  "photos": {
+    "front": "front.jpg",
+    "side": "side.jpg",
+    "back": "back.jpg",
+    "angle45": "angle45.jpg"
+  },
+  "note": "Fictitious demo person. Body measurements copied from an anonymous ANSUR II survey participant (public domain); photos are synthetic 3D renders, not a real person."
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Arjun Mehta",
+  "mobile": "9000000101",
+  "gender": "male",
+  "height_cm": 178.0,
+  "weight_kg": 81.6,
+  "city": "Bengaluru",
+  "preference": "slim",
+  "true_measurements_cm": {
+    "chest": 104.5,
+    "waist": 87.8,
+    "hip": 102.1,
+    "shoulder": 42.1,
+    "sleeve": 60.5,
+    "inseam": 85.8,
+    "neck": 43.2,
+    "thigh": 62.4
+  },
+  "look": {
+    "skin": "#c68642",
+    "hair": "#1b1410",
+    "hairStyle": "short",
+    "top": "#1f3a5f",
+    "bottom": "#2b2b2e",
+    "lips": "#8a4d42"
+  },
+  "photos": {
+    "front": "front.jpg",
+    "side": "side.jpg",
+    "back": "back.jpg",
+    "angle45": "angle45.jpg"
+  },
+  "note": "Fictitious demo person. Body measurements copied from an anonymous ANSUR II survey participant (public domain); photos are synthetic 3D renders, not a real person."
+}

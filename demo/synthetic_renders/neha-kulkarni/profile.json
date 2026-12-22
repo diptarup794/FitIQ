@@ -1,0 +1,34 @@
+{
+  "name": "Neha Kulkarni",
+  "mobile": "9000000107",
+  "gender": "female",
+  "height_cm": 166.9,
+  "weight_kg": 59.3,
+  "city": "Pune",
+  "preference": "slim",
+  "true_measurements_cm": {
+    "chest": 84.1,
+    "waist": 69.4,
+    "hip": 94.7,
+    "shoulder": 36.6,
+    "sleeve": 57.1,
+    "inseam": 79.4,
+    "neck": 37.7,
+    "thigh": 59.2
+  },
+  "look": {
+    "skin": "#8d5524",
+    "hair": "#0f0b09",
+    "hairStyle": "long",
+    "top": "#d9a521",
+    "bottom": "#232a35",
+    "lips": "#6b3530"
+  },
+  "photos": {
+    "front": "front.jpg",
+    "side": "side.jpg",
+    "back": "back.jpg",
+    "angle45": "angle45.jpg"
+  },
+  "note": "Fictitious demo person. Body measurements copied from an anonymous ANSUR II survey participant (public domain); photos are synthetic 3D renders, not a real person."
+}

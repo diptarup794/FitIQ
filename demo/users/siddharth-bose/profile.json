@@ -1,0 +1,15 @@
+{
+  "name": "Siddharth Bose",
+  "mobile": "9000000203",
+  "gender": "male",
+  "age": 24,
+  "height_cm": 172,
+  "weight_kg": 61,
+  "city": "Kolkata",
+  "preference": "regular",
+  "ai_generated": true,
+  "provider": "Google Antigravity agent (gemini-4-neon-medium, built-in image tool)",
+  "note": "Fictitious person; photos are AI-generated (no real person). Sign up in FitIQ with this name, mobile, height and weight, then upload the four photos.",
+  "photos": {},
+  "quality": {}
+}

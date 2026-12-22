@@ -1,0 +1,15 @@
+{
+  "name": "Neha Kulkarni",
+  "mobile": "9000000207",
+  "gender": "female",
+  "age": 23,
+  "height_cm": 169,
+  "weight_kg": 55,
+  "city": "Pune",
+  "preference": "slim",
+  "ai_generated": true,
+  "provider": "Google Antigravity agent (gemini-4-neon-medium, built-in image tool)",
+  "note": "Fictitious person; photos are AI-generated (no real person). Sign up in FitIQ with this name, mobile, height and weight, then upload the four photos.",
+  "photos": {},
+  "quality": {}
+}

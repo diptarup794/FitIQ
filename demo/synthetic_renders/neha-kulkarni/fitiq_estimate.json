@@ -1,0 +1,19 @@
+{
+  "views": [
+    "front:ok(front)",
+    "side:ok(side)",
+    "back:ok(front)",
+    "angle45:ok(front)"
+  ],
+  "variant": "photo_fs",
+  "estimate_cm": {
+    "chest": 85.5,
+    "waist": 72.6,
+    "hip": 95.7,
+    "shoulder": 37.3,
+    "sleeve": 55.2,
+    "inseam": 80.3,
+    "neck": 36.6,
+    "thigh": 58.7
+  }
+}

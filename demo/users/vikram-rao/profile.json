@@ -1,0 +1,23 @@
+{
+  "name": "Vikram Rao",
+  "mobile": "9000000202",
+  "gender": "male",
+  "age": 41,
+  "height_cm": 168,
+  "weight_kg": 88,
+  "city": "Hyderabad",
+  "preference": "relaxed",
+  "ai_generated": true,
+  "provider": "Google Antigravity agent (gemini-4-neon-medium, built-in image tool)",
+  "note": "Fictitious person; photos are AI-generated (no real person). Sign up in FitIQ with this name, mobile, height and weight, then upload the four photos.",
+  "photos": {
+    "front": "front.jpg"
+  },
+  "quality": {
+    "front": {
+      "ok": true,
+      "view_detected": "front",
+      "issues": []
+    }
+  }
+}

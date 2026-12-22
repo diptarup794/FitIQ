@@ -1,0 +1,34 @@
+{
+  "name": "Ishita Chatterjee",
+  "mobile": "9000000106",
+  "gender": "female",
+  "height_cm": 158.4,
+  "weight_kg": 62.0,
+  "city": "Kolkata",
+  "preference": "relaxed",
+  "true_measurements_cm": {
+    "chest": 95.5,
+    "waist": 82.2,
+    "hip": 98.9,
+    "shoulder": 35.4,
+    "sleeve": 54.1,
+    "inseam": 76.8,
+    "neck": 35.7,
+    "thigh": 61.3
+  },
+  "look": {
+    "skin": "#c68642",
+    "hair": "#160f0c",
+    "hairStyle": "bun",
+    "top": "#2f7f86",
+    "bottom": "#2c2c2c",
+    "lips": "#8f4a46"
+  },
+  "photos": {
+    "front": "front.jpg",
+    "side": "side.jpg",
+    "back": "back.jpg",
+    "angle45": "angle45.jpg"
+  },
+  "note": "Fictitious demo person. Body measurements copied from an anonymous ANSUR II survey participant (public domain); photos are synthetic 3D renders, not a real person."
+}

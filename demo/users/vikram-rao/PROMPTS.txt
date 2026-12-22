@@ -1,0 +1,10 @@
+Vikram Rao (vikram-rao)
+
+[side] save as vikram-rao_side.png
+Using the photo above as the reference, create ONE new photorealistic image of EXACTLY the same person - same face, hair, skin tone, body shape and height, same clothes and white sneakers, same grey wall, wooden floor, lighting and camera distance - but standing in a strict side profile: whole body turned 90 degrees so he faces the LEFT edge of the frame. Arms hang relaxed and straight by the sides, hands open, not in pockets. Vertical 9:16 portrait. Full body from the top of the hair to the soles of the sneakers inside the frame, with empty wall above the head and empty floor below the feet, nothing cropped. Single person, no text.
+
+[back] save as vikram-rao_back.png
+Using the photo above as the reference, create ONE new photorealistic image of EXACTLY the same person - same face, hair, skin tone, body shape and height, same clothes and white sneakers, same grey wall, wooden floor, lighting and camera distance - but standing with the back to the camera, facing the wall, so we see the back of the head, back and legs. Same A-pose: arms straight and slightly away from the body with a visible gap at the waist, feet hip-width apart. Vertical 9:16 portrait. Full body from the top of the hair to the soles of the sneakers inside the frame, with empty wall above the head and empty floor below the feet, nothing cropped. Single person, no text.
+
+[angle45] save as vikram-rao_angle45.png
+Using the photo above as the reference, create ONE new photorealistic image of EXACTLY the same person - same face, hair, skin tone, body shape and height, same clothes and white sneakers, same grey wall, wooden floor, lighting and camera distance - but with the whole body turned 45 degrees (three-quarter view), so we see the front and one side. Arms relaxed and slightly away from the body, feet hip-width apart. Vertical 9:16 portrait. Full body from the top of the hair to the soles of the sneakers inside the frame, with empty wall above the head and empty floor below the feet, nothing cropped. Single person, no text.

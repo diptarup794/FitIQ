@@ -1,0 +1,15 @@
+{
+  "name": "Ananya Gupta",
+  "mobile": "9000000205",
+  "gender": "female",
+  "age": 27,
+  "height_cm": 163,
+  "weight_kg": 58,
+  "city": "Mumbai",
+  "preference": "regular",
+  "ai_generated": true,
+  "provider": "Google Antigravity agent (gemini-4-neon-medium, built-in image tool)",
+  "note": "Fictitious person; photos are AI-generated (no real person). Sign up in FitIQ with this name, mobile, height and weight, then upload the four photos.",
+  "photos": {},
+  "quality": {}
+}

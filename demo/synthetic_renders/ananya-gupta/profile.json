@@ -1,0 +1,34 @@
+{
+  "name": "Ananya Gupta",
+  "mobile": "9000000105",
+  "gender": "female",
+  "height_cm": 163.9,
+  "weight_kg": 62.1,
+  "city": "Mumbai",
+  "preference": "regular",
+  "true_measurements_cm": {
+    "chest": 90.2,
+    "waist": 75.8,
+    "hip": 94.9,
+    "shoulder": 33.9,
+    "sleeve": 54.0,
+    "inseam": 80.8,
+    "neck": 35.0,
+    "thigh": 57.3
+  },
+  "look": {
+    "skin": "#f1c27d",
+    "hair": "#2b1b12",
+    "hairStyle": "long",
+    "top": "#c94f6d",
+    "bottom": "#2a2a33",
+    "lips": "#b0565c"
+  },
+  "photos": {
+    "front": "front.jpg",
+    "side": "side.jpg",
+    "back": "back.jpg",
+    "angle45": "angle45.jpg"
+  },
+  "note": "Fictitious demo person. Body measurements copied from an anonymous ANSUR II survey participant (public domain); photos are synthetic 3D renders, not a real person."
+}

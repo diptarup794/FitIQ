@@ -1,0 +1,34 @@
+{
+  "name": "Vikram Rao",
+  "mobile": "9000000102",
+  "gender": "male",
+  "height_cm": 168.2,
+  "weight_kg": 96.0,
+  "city": "Hyderabad",
+  "preference": "relaxed",
+  "true_measurements_cm": {
+    "chest": 109.8,
+    "waist": 104.2,
+    "hip": 109.3,
+    "shoulder": 42.3,
+    "sleeve": 55.1,
+    "inseam": 79.8,
+    "neck": 43.9,
+    "thigh": 72.6
+  },
+  "look": {
+    "skin": "#8d5524",
+    "hair": "#121010",
+    "hairStyle": "short",
+    "top": "#7a2f3a",
+    "bottom": "#26303a",
+    "lips": "#6e3a32"
+  },
+  "photos": {
+    "front": "front.jpg",
+    "side": "side.jpg",
+    "back": "back.jpg",
+    "angle45": "angle45.jpg"
+  },
+  "note": "Fictitious demo person. Body measurements copied from an anonymous ANSUR II survey participant (public domain); photos are synthetic 3D renders, not a real person."
+}

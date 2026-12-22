@@ -1,0 +1,15 @@
+{
+  "name": "Ishita Chatterjee",
+  "mobile": "9000000206",
+  "gender": "female",
+  "age": 35,
+  "height_cm": 158,
+  "weight_kg": 64,
+  "city": "Kolkata",
+  "preference": "relaxed",
+  "ai_generated": true,
+  "provider": "Google Antigravity agent (gemini-4-neon-medium, built-in image tool)",
+  "note": "Fictitious person; photos are AI-generated (no real person). Sign up in FitIQ with this name, mobile, height and weight, then upload the four photos.",
+  "photos": {},
+  "quality": {}
+}

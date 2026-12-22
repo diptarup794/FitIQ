@@ -1,0 +1,15 @@
+{
+  "name": "Kabir Malhotra",
+  "mobile": "9000000204",
+  "gender": "male",
+  "age": 34,
+  "height_cm": 184,
+  "weight_kg": 82,
+  "city": "Delhi",
+  "preference": "regular",
+  "ai_generated": true,
+  "provider": "Google Antigravity agent (gemini-4-neon-medium, built-in image tool)",
+  "note": "Fictitious person; photos are AI-generated (no real person). Sign up in FitIQ with this name, mobile, height and weight, then upload the four photos.",
+  "photos": {},
+  "quality": {}
+}

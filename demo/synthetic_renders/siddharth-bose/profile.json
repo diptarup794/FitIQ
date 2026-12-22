@@ -1,0 +1,34 @@
+{
+  "name": "Siddharth Bose",
+  "mobile": "9000000103",
+  "gender": "male",
+  "height_cm": 171.7,
+  "weight_kg": 62.0,
+  "city": "Kolkata",
+  "preference": "regular",
+  "true_measurements_cm": {
+    "chest": 91.8,
+    "waist": 78.0,
+    "hip": 89.3,
+    "shoulder": 39.6,
+    "sleeve": 59.8,
+    "inseam": 84.1,
+    "neck": 43.2,
+    "thigh": 51.4
+  },
+  "look": {
+    "skin": "#e0ac69",
+    "hair": "#2a1c12",
+    "hairStyle": "short",
+    "top": "#3f6b4f",
+    "bottom": "#2d2d30",
+    "lips": "#a05f52"
+  },
+  "photos": {
+    "front": "front.jpg",
+    "side": "side.jpg",
+    "back": "back.jpg",
+    "angle45": "angle45.jpg"
+  },
+  "note": "Fictitious demo person. Body measurements copied from an anonymous ANSUR II survey participant (public domain); photos are synthetic 3D renders, not a real person."
+}
